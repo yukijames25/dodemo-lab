@@ -134,6 +134,27 @@ test("「このまま X にポストする」に、雑学・ページのリン�
   await ctx.close();
 });
 
+test("ふりがなは、漢字の真上にのっていて、漢字にかぶらない", async () => {
+  const { ctx, page } = await phone({ viewport: { width: 360, height: 740 }, reducedMotion: "reduce" });
+  const check = async (where) => {
+    const bad = await page.$$eval(".rb", (els) => els.map((rb) => {
+      const rt = rb.querySelector(".rt");
+      const a = rb.getBoundingClientRect(), b = rt.getBoundingClientRect();
+      if (!a.width) return null; // 見えていないもの
+      const centerGap = Math.abs((a.left + a.right) / 2 - (b.left + b.right) / 2);
+      const overlap = b.bottom - (a.top + a.height * 0.12); // 漢字の上の方に少しでもかぶったらだめ
+      return centerGap > 1.5 || overlap > 0 ? `${rb.textContent}: ずれ ${centerGap.toFixed(1)}px / かぶり ${overlap.toFixed(1)}px` : null;
+    }).filter(Boolean));
+    assert.deepEqual(bad, [], where);
+  };
+  for (let i = 0; i < 10; i++) { await page.click("#lever"); await check(`トップ ${i}`); }
+  for (const p of ["r/animal-032.html", "r/word-001.html", "g/space.html"]) {
+    await page.goto(new URL(p, base).href);
+    await check(p);
+  }
+  await ctx.close();
+});
+
 test("一度ひらけば、オフラインでも動く", async () => {
   const { ctx, page } = await phone();
   await page.evaluate(() => navigator.serviceWorker.ready);

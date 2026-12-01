@@ -1,0 +1,566 @@
+[
+  {
+    "id": "japan-e001",
+    "genre": "japan",
+    "text": "{北海道|ほっかいどう}の広さは{東京都|とうきょうと}の37.9{倍|ばい}。ヨーロッパの国オーストリアと同じくらいある（2025年）。",
+    "source": {
+      "url": "https://www.pref.hokkaido.lg.jp/ss/tkk/databook/223724.html",
+      "title": "北海道データブック2025 地勢",
+      "publisher": "北海道",
+      "checked": "2026-12-01",
+      "quote": "都道府県の中では最も広く、東京都の37.9倍、オーストリア1国の面積に匹敵します"
+    }
+  },
+  {
+    "id": "japan-e002",
+    "genre": "japan",
+    "text": "日本でいちばん大きいカルデラ{湖|こ}は、{北海道|ほっかいどう}の「{屈斜路湖|くっしゃろこ}」。",
+    "source": {
+      "url": "https://www.pref.hokkaido.lg.jp/ss/tkk/databook/223724.html",
+      "title": "北海道データブック2025 地勢",
+      "publisher": "北海道",
+      "checked": "2026-12-01",
+      "quote": "日本一大きいカルデラ湖「屈斜路湖」"
+    }
+  },
+  {
+    "id": "japan-e003",
+    "genre": "japan",
+    "text": "{北海道|ほっかいどう}の{石狩川|いしかりがわ}は、雨水が集まる{範囲|はんい}の広さが全国2{位|い}。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0109_ishikari/0109_ishikari_00.html",
+      "title": "日本の川 石狩川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "流域面積14,330km2（全国第2位）"
+    }
+  },
+  {
+    "id": "japan-e004",
+    "genre": "japan",
+    "text": "日本でとれるりんごの{約|やく}6{割|わり}は、{青森県|あおもりけん}のりんご。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-02.pdf",
+      "title": "青森県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "りんごは、国内生産量の約６割を占めており"
+    }
+  },
+  {
+    "id": "japan-e005",
+    "genre": "japan",
+    "text": "いかがいちばんたくさんとれる県は、{青森県|あおもりけん}（2024年）。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-02.pdf",
+      "title": "青森県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "水産業（令和６年）では、いか類の漁獲量が全国１位"
+    }
+  },
+  {
+    "id": "japan-e006",
+    "genre": "japan",
+    "text": "花の「りんどう」の{産地|さんち}として、{岩手県|いわてけん}は全国一。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-03.pdf",
+      "title": "岩手県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "岩手県の農業は、米、畜産に加え、全国一のりんどうや夏秋ほうれん草等"
+    }
+  },
+  {
+    "id": "japan-e007",
+    "genre": "japan",
+    "text": "{岩手県|いわてけん}を流れる{北上川|きたかみがわ}は長さ249km。東北でいちばんの大きな川。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0204_kitakami/0204_kitakami_00.html",
+      "title": "日本の川 北上川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "幹川流路延長は 249km、流域面積は 10,150km2で、東北第一の大河"
+    }
+  },
+  {
+    "id": "japan-e008",
+    "genre": "japan",
+    "text": "{宮城県|みやぎけん}の「{白石|しろいし}{温麺|うーめん}」は長さ9cm。日本一短いめん。",
+    "source": {
+      "url": "https://www.pref.miyagi.jp/documents/4477/03hyakusensanbutu.pdf",
+      "title": "みやぎ・仙台 日本一！百選 第2章 みやぎの産物",
+      "publisher": "宮城県",
+      "checked": "2026-12-01",
+      "quote": "が多いが、白石温麺の長さ9cm は日本一短い"
+    }
+  },
+  {
+    "id": "japan-e009",
+    "genre": "japan",
+    "text": "{石巻市|いしのまきし}{雄勝|おがつ}は日本一の{硯|すずり}の{産地|さんち}。{東京駅|とうきょうえき}の{屋根|やね}にも雄勝の石が使われている。",
+    "source": {
+      "url": "https://www.pref.miyagi.jp/documents/4477/03hyakusensanbutu.pdf",
+      "title": "みやぎ・仙台 日本一！百選 第2章 みやぎの産物",
+      "publisher": "宮城県",
+      "checked": "2026-12-01",
+      "quote": "石巻市雄勝地区は日本一の硯生産地、東京駅の屋根にも雄勝石が"
+    }
+  },
+  {
+    "id": "japan-e010",
+    "genre": "japan",
+    "text": "{冷|ひ}やし中{華|か}も牛タン{焼|や}きも、{宮城県|みやぎけん}の{仙台|せんだい}で生まれた食べもの。",
+    "source": {
+      "url": "https://www.pref.miyagi.jp/documents/4477/03hyakusensanbutu.pdf",
+      "title": "みやぎ・仙台 日本一！百選 第2章 みやぎの産物",
+      "publisher": "宮城県",
+      "checked": "2026-12-01",
+      "quote": "仙台は、牛タン焼き、冷し中華、笹かまぼこの発祥の地である"
+    }
+  },
+  {
+    "id": "japan-e011",
+    "genre": "japan",
+    "text": "{秋田|あきた}のふきは、葉っぱの{直径|ちょっけい}が{約|やく}1.5m。大きさは日本一。",
+    "source": {
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000005099_00/R7%E7%A7%8B%E7%94%B0%E7%9C%8C%E3%81%AE%E6%97%A5%E6%9C%AC%E4%B8%80%E3%81%A8%E5%85%A8%E5%9B%BD%E3%83%99%E3%82%B9%E3%83%88%EF%BC%93.pdf",
+      "title": "秋田県の日本一と全国ベスト３（令和７年１２月２６日改訂版）",
+      "publisher": "秋田県",
+      "checked": "2026-12-01",
+      "quote": "秋田蕗は、茎が約１～２ｍ、葉の直径が約１．５ｍで大きさは日本一です"
+    }
+  },
+  {
+    "id": "japan-e012",
+    "genre": "japan",
+    "text": "{秋田県|あきたけん}{大館市|おおだてし}の{樹海|じゅかい}ドームは長さ178m。世界でいちばん長い木の{建物|たてもの}。",
+    "source": {
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000005099_00/R7%E7%A7%8B%E7%94%B0%E7%9C%8C%E3%81%AE%E6%97%A5%E6%9C%AC%E4%B8%80%E3%81%A8%E5%85%A8%E5%9B%BD%E3%83%99%E3%82%B9%E3%83%88%EF%BC%93.pdf",
+      "title": "秋田県の日本一と全国ベスト３（令和７年１２月２６日改訂版）",
+      "publisher": "秋田県",
+      "checked": "2026-12-01",
+      "quote": "長径178m （世界最長の木造建築）"
+    }
+  },
+  {
+    "id": "japan-e013",
+    "genre": "japan",
+    "text": "{秋田県|あきたけん}の{八郎潟|はちろうがた}を{干拓|かんたく}してできた土地は、日本でいちばん大きな{干拓地|かんたくち}。",
+    "source": {
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000005099_00/R7%E7%A7%8B%E7%94%B0%E7%9C%8C%E3%81%AE%E6%97%A5%E6%9C%AC%E4%B8%80%E3%81%A8%E5%85%A8%E5%9B%BD%E3%83%99%E3%82%B9%E3%83%88%EF%BC%93.pdf",
+      "title": "秋田県の日本一と全国ベスト３（令和７年１２月２６日改訂版）",
+      "publisher": "秋田県",
+      "checked": "2026-12-01",
+      "quote": "郎潟を干拓して作った日本最大の干拓地"
+    }
+  },
+  {
+    "id": "japan-e014",
+    "genre": "japan",
+    "text": "冬にさく桜「{啓翁桜|けいおうざくら}」の{出荷量|しゅっかりょう}は、{山形県|やまがたけん}が日本一。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-06.pdf",
+      "title": "山形県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "ざくら）は、山形県が日本一の出荷量を誇っており、冬に咲く桜として海外"
+    }
+  },
+  {
+    "id": "japan-e015",
+    "genre": "japan",
+    "text": "{山形県|やまがたけん}を流れる{最上川|もがみがわ}は、日本三大{急流|きゅうりゅう}のひとつ。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0211_mogami/0211_mogami_00.html",
+      "title": "日本の川 最上川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "日本三大急流の一つに数えられる最上川"
+    }
+  },
+  {
+    "id": "japan-e016",
+    "genre": "japan",
+    "text": "さくらんぼの{収穫量|しゅうかくりょう}が日本一なのは{山形県|やまがたけん}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-06.pdf",
+      "title": "山形県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "が大きく、収穫量日本一を誇るおうとう（さくらんぼ）や西洋なし等の果樹"
+    }
+  },
+  {
+    "id": "japan-e017",
+    "genre": "japan",
+    "text": "{福島県|ふくしまけん}は、全国で3番目に広い県。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-07.pdf",
+      "title": "福島県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "手県に次いで全国第３位の広さを有している"
+    }
+  },
+  {
+    "id": "japan-e018",
+    "genre": "japan",
+    "text": "{福島県|ふくしまけん}には{温泉地|おんせんち}が125か所。全国で4番目に多い。",
+    "source": {
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/753140.pdf",
+      "title": "データで見る福島県（令和８年３月版）",
+      "publisher": "福島県",
+      "checked": "2026-12-01",
+      "quote": "福島には温泉地が全国で 4 番目に多い 125 か所存在する"
+    }
+  },
+  {
+    "id": "japan-e019",
+    "genre": "japan",
+    "text": "{茨城県|いばらきけん}の{霞ヶ浦|かすみがうら}のまわりは、レンコンの{出荷量|しゅっかりょう}が日本一。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0302_kasumi/0302_kasumi_00.html",
+      "title": "日本の川 霞ヶ浦",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "茨城県は水稲栽培で全国第５位となっています。さらに、湖周辺では特産品のレンコンの出荷量が日本一を誇る"
+    }
+  },
+  {
+    "id": "japan-e020",
+    "genre": "japan",
+    "text": "メロンをいちばんたくさん作っている県は、{茨城県|いばらきけん}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-08.pdf",
+      "title": "茨城県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "日本一のメロン生産県の地位"
+    }
+  },
+  {
+    "id": "japan-e021",
+    "genre": "japan",
+    "text": "東京の市場で売れた野菜やくだものの金{額|がく}は、{茨城県|いばらきけん}産が22年連続で日本一（2025年）。",
+    "source": {
+      "url": "https://www.pref.ibaraki.jp/shiru/annai/others.html",
+      "title": "その他の施策",
+      "publisher": "茨城県",
+      "checked": "2026-12-01",
+      "quote": "本県は628億円（シェア10.7%）を記録し、22年連続で全国首位となりました"
+    }
+  },
+  {
+    "id": "japan-e022",
+    "genre": "japan",
+    "text": "{栃木県|とちぎけん}の{日光|にっこう}{杉並木|すぎなみき}は、37kmに12,000本{余|あま}り。ギネスにのった世界一長い{並木道|なみきみち}。",
+    "source": {
+      "url": "https://www.pref.tochigi.lg.jp/c05/intro/tochigiken/hakken/mamechishiki5.html",
+      "title": "とちぎの自慢",
+      "publisher": "栃木県",
+      "checked": "2026-12-01",
+      "quote": "総延長37キロメートルわたり、12,000本余りが連なる日光杉並木街道はギネスブック認定の世界一長い並木道"
+    }
+  },
+  {
+    "id": "japan-e023",
+    "genre": "japan",
+    "text": "{栃木県|とちぎけん}の「山あげ祭り」では、道路に{奥行|おくゆ}き100mもの{舞台|ぶたい}が作られる。",
+    "source": {
+      "url": "https://www.pref.tochigi.lg.jp/c05/intro/tochigiken/hakken/mamechishiki5.html",
+      "title": "とちぎの自慢",
+      "publisher": "栃木県",
+      "checked": "2026-12-01",
+      "quote": "道路の幅いっぱいに奥行き100メートルにも及ぶ舞台が設置されます"
+    }
+  },
+  {
+    "id": "japan-e024",
+    "genre": "japan",
+    "text": "こんにゃくいもの{収穫量|しゅうかくりょう}のうち、96%は{群馬県|ぐんまけん}でとれる。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-10.pdf",
+      "title": "群馬県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "特産物のこんにゃくいもは、全国収穫量の96％を占め"
+    }
+  },
+  {
+    "id": "japan-e025",
+    "genre": "japan",
+    "text": "ほうれんそうの{収穫量|しゅうかくりょう}が全国1{位|い}なのは{群馬県|ぐんまけん}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-10.pdf",
+      "title": "群馬県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "うれんそう（東部・利根沼田地域）の収穫量が全国１位"
+    }
+  },
+  {
+    "id": "japan-e026",
+    "genre": "japan",
+    "text": "日本でいちばん東にある島「{南鳥島|みなみとりしま}」は、{東京都|とうきょうと}。",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm",
+      "title": "日本の東西南北端点の経度緯度",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "最東端 東京都 南鳥島"
+    }
+  },
+  {
+    "id": "japan-e027",
+    "genre": "japan",
+    "text": "日本でいちばん南にある島「{沖ノ鳥島|おきのとりしま}」も、{東京都|とうきょうと}。",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm",
+      "title": "日本の東西南北端点の経度緯度",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "最南端 東京都 沖ノ鳥島"
+    }
+  },
+  {
+    "id": "japan-e028",
+    "genre": "japan",
+    "text": "{東京都|とうきょうと}の広さは、小さいほうから数えて全国3番目。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-13.pdf",
+      "title": "東京都の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "面積は小さい方から全国３位となっている"
+    }
+  },
+  {
+    "id": "japan-e029",
+    "genre": "japan",
+    "text": "{神奈川県|かながわけん}の人の{通勤|つうきん}・{通学|つうがく}時間は100分。全国でいちばん長い（2021年）。",
+    "source": {
+      "url": "https://www.pref.kanagawa.jp/docs/x6z/tc20/ran_kana/kenbetsu/data.html",
+      "title": "ランキングかながわ［統計指標でみる神奈川］指標数値一覧",
+      "publisher": "神奈川県",
+      "checked": "2026-12-01",
+      "quote": "3-01 通勤・通学時間 100分 1 2021"
+    }
+  },
+  {
+    "id": "japan-e030",
+    "genre": "japan",
+    "text": "{神奈川県|かながわけん}のごみのリサイクル{率|りつ}は24.5%で、全国1{位|い}（2021年）。",
+    "source": {
+      "url": "https://www.pref.kanagawa.jp/docs/x6z/tc20/ran_kana/kenbetsu/data.html",
+      "title": "ランキングかながわ［統計指標でみる神奈川］指標数値一覧",
+      "publisher": "神奈川県",
+      "checked": "2026-12-01",
+      "quote": "3-30 ごみのリサイクル率 24.5％ 1 2021"
+    }
+  },
+  {
+    "id": "japan-e031",
+    "genre": "japan",
+    "text": "{相模川|さがみがわ}は{富士山|ふじさん}から流れ出す川。{山梨県|やまなしけん}では「{桂川|かつらがわ}」という名前。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0309_sagami/0309_sagami_00.html",
+      "title": "日本の川 相模川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "相模川は、その源を富士山(標高3,776m)に発し、山梨県内では「桂川」と呼ばれ"
+    }
+  },
+  {
+    "id": "japan-e032",
+    "genre": "japan",
+    "text": "神社の数がいちばん多い県は{新潟県|にいがたけん}。4,656社もある（2024年末）。",
+    "source": {
+      "url": "https://www.pref.niigata.lg.jp/uploaded/attachment/513232.pdf",
+      "title": "新潟県あれこれ 全国ベスト５ ～新潟県の日本一～（令和８年10月30日更新）",
+      "publisher": "新潟県",
+      "checked": "2026-12-01",
+      "quote": "神社の数（宗教法人数） 4,656 社"
+    }
+  },
+  {
+    "id": "japan-e033",
+    "genre": "japan",
+    "text": "{新潟県|にいがたけん}は、えだまめ畑の広さが日本一。{新潟市|にいがたし}は、えだまめなどを買う{量|りょう}も日本一。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-15.pdf",
+      "title": "新潟県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "新潟県のえだまめ作付面積は日本一であると同時に、新潟市における「さやまめ（えだまめなどさやのある豆）」の購入量も日本一"
+    }
+  },
+  {
+    "id": "japan-e034",
+    "genre": "japan",
+    "text": "お米のたね「{種|たね}もみ」の{出荷|しゅっか}が全国一なのは{富山県|とやまけん}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-16.pdf",
+      "title": "富山県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "全国一の種もみ出荷県として"
+    }
+  },
+  {
+    "id": "japan-e035",
+    "genre": "japan",
+    "text": "{富山県|とやまけん}の{常願寺川|じょうがんじがわ}は、3,000m{級|きゅう}の山から海までの56kmを一気に流れ下る。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0410_joganji/0410_joganji_00.html",
+      "title": "日本の川 常願寺川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "3,000m級の立山連峰から日本海までの56kmを一気に流れ下り"
+    }
+  },
+  {
+    "id": "japan-e036",
+    "genre": "japan",
+    "text": "日本の{金箔|きんぱく}の99%{以上|いじょう}は、{石川県|いしかわけん}の{金沢|かなざわ}で作られている。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R1-01429.html",
+      "title": "石川の伝統工芸（地域観光資源の多言語解説文データベース）",
+      "publisher": "観光庁",
+      "checked": "2026-12-01",
+      "quote": "日本の金箔の99％以上は、金沢で生産されている"
+    }
+  },
+  {
+    "id": "japan-e037",
+    "genre": "japan",
+    "text": "{金箔|きんぱく}は味はしないけど食べられる。{金沢|かなざわ}では金箔をのせたソフトクリームが人気。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R1-01429.html",
+      "title": "石川の伝統工芸（地域観光資源の多言語解説文データベース）",
+      "publisher": "観光庁",
+      "checked": "2026-12-01",
+      "quote": "金箔は、（風味はないが）食すことができ、光る金箔がトッピングされたソフトクリームは、金沢を訪れる人達に人気だ"
+    }
+  },
+  {
+    "id": "japan-e038",
+    "genre": "japan",
+    "text": "めがねのフレームの{約|やく}90%は、{福井県|ふくいけん}で作られている。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-18.pdf",
+      "title": "福井県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "眼鏡産業(眼鏡枠は全国生産の約90％)"
+    }
+  },
+  {
+    "id": "japan-e039",
+    "genre": "japan",
+    "text": "{皇室|こうしつ}に{献上|けんじょう}されているカニは、全国で{福井県|ふくいけん}の「{越前|えちぜん}がに」だけ。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-18.pdf",
+      "title": "福井県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "全国で唯一、皇室へ献上している越前がに"
+    }
+  },
+  {
+    "id": "japan-e040",
+    "genre": "japan",
+    "text": "{山梨県|やまなしけん}は、人口10万人あたりのおすし屋さんの数が25.1けんで日本一（2021年）。",
+    "source": {
+      "url": "https://www.pref.yamanashi.jp/toukei/nippon_ichi.html",
+      "title": "山梨県の日本一",
+      "publisher": "山梨県",
+      "checked": "2026-12-01",
+      "quote": "山梨県のすし店数は、人口10万人当たり25.1事業所（2021年）で日本一です"
+    }
+  },
+  {
+    "id": "japan-e041",
+    "genre": "japan",
+    "text": "日本で2番目に高い山「{北岳|きただけ}」（3,193m）は、{山梨県|やまなしけん}にある。",
+    "source": {
+      "url": "https://www.pref.yamanashi.jp/toukei/nippon_ichi.html",
+      "title": "山梨県の日本一",
+      "publisher": "山梨県",
+      "checked": "2026-12-01",
+      "quote": "2位 北岳 3,193m(山梨)"
+    }
+  },
+  {
+    "id": "japan-e042",
+    "genre": "japan",
+    "text": "1日の食事の時間がいちばん長いのは{山梨県|やまなしけん}。1時間45分（2021年）。",
+    "source": {
+      "url": "https://www.pref.yamanashi.jp/toukei/nippon_ichi.html",
+      "title": "山梨県の日本一",
+      "publisher": "山梨県",
+      "checked": "2026-12-01",
+      "quote": "1日当たりの食事時間（2021年、10歳以上、土日を含む週全体の平均）は、1時間45分で山梨県が日本一です"
+    }
+  },
+  {
+    "id": "japan-e043",
+    "genre": "japan",
+    "text": "{岐阜県|ぎふけん}には、3,000m{級|きゅう}の山もあれば、{海抜|かいばつ}0mの土地もある。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-21.pdf",
+      "title": "岐阜県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "3,000m級の山々を抱える飛騨地方と、海抜０mの水郷地帯まで広がる美濃地"
+    }
+  },
+  {
+    "id": "japan-e044",
+    "genre": "japan",
+    "text": "{富山県|とやまけん}を流れる{神通川|じんづうがわ}は、{岐阜県|ぎふけん}では「{宮川|みやがわ}」という名前。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0411_jintsu/0411_jintsu_00.html",
+      "title": "日本の川 神通川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "岐阜県内では宮川と呼ばれ"
+    }
+  },
+  {
+    "id": "japan-e045",
+    "genre": "japan",
+    "text": "うずらのたまごの{産出額|さんしゅつがく}は、{愛知県|あいちけん}が全国の62.3%（2024年）。",
+    "source": {
+      "url": "https://www.pref.aichi.jp/soshiki/toukei/0000083704.html",
+      "title": "ポケット情報あいち あいちばん、あいちの1日",
+      "publisher": "愛知県",
+      "checked": "2026-12-01",
+      "quote": "うずら卵 33億円 62.3%"
+    }
+  },
+  {
+    "id": "japan-e046",
+    "genre": "japan",
+    "text": "{愛知県|あいちけん}は、工場で作ったものの{出荷額|しゅっかがく}が47年{連続|れんぞく}で日本一（2023年）。",
+    "source": {
+      "url": "https://www.pref.aichi.jp/soshiki/toukei/0000083701.html",
+      "title": "ポケット情報あいち 工業、商業・貿易、経済・財政、運輸・通信",
+      "publisher": "愛知県",
+      "checked": "2026-12-01",
+      "quote": "製造品出荷額等 58兆218億円（47年連続日本一）"
+    }
+  },
+  {
+    "id": "japan-e047",
+    "genre": "japan",
+    "text": "{愛知県|あいちけん}を流れる{庄内川|しょうないがわ}は、{岐阜県|ぎふけん}では「{土岐川|ときがわ}」という名前。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0508_shonai/0508_shonai_00.html",
+      "title": "日本の川 庄内川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "岐阜県内では土岐川と呼ばれ"
+    }
+  }
+]

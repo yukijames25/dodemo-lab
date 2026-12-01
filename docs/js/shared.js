@@ -16,12 +16,12 @@ export const GENRES = {
 export const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
-/** {漢字|よみ} を <ruby> にする（中身はエスケープする） */
+/** {漢字|よみ} をふりがなつきの HTML にする（中身はエスケープする）。<ruby> タグはブラウザで描き方がちがうので使わない */
 export const ruby = (s) =>
   esc(s).replace(
     /([「『（〔［【]*)\{([^|}]+)\|([^}]+)\}([、。，．」』）〕］】！？!?…〜]*)/g,
     (_, pre, base, yomi, post) => {
-      const r = `<ruby>${base}<rt>${yomi}</rt></ruby>`;
+      const r = `<span class="rb">${base}<span class="rt" aria-hidden="true">${yomi}</span></span>`;
       // ふりがなのかたまりと、となりの「。」「」」などは同じ行にする（行の頭に「。」が来ないように）
       return pre || post ? `<span class="nb">${pre}${r}${post}</span>` : r;
     },

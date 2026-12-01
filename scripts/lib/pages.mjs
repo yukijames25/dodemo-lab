@@ -30,13 +30,13 @@ ${canonical ? `<meta property="og:url" content="${esc(canonical)}">\n` : ""}<met
 <body class="static-page">
 <div class="page">
 <header class="site-head small-head">
-  <p class="logo"><a href="../"><span class="logo-main phrase">どうでもいい<wbr><ruby>研究所<rt>けんきゅうじょ</rt></ruby></span></a></p>
+  <p class="logo"><a href="../"><span class="logo-main phrase">どうでもいい<wbr><span class="rb">研究所<span class="rt" aria-hidden="true">けんきゅうじょ</span></span></span></a></p>
 </header>
 <main>
 ${body}
 </main>
 <footer class="site-foot">
-  <p class="phrase">ぜんぶの雑学に<wbr><ruby>出典<rt>しゅってん</rt></ruby>があります。<wbr>生成AIは<wbr>使っていません。</p>
+  <p class="phrase">ぜんぶの雑学に<wbr><span class="rb">出典<span class="rt" aria-hidden="true">しゅってん</span></span>があります。<wbr>生成AIは<wbr>使っていません。</p>
   <p class="credit phrase">イラスト：<a href="https://www.irasutoya.com/">いらすとや</a>／<wbr>文字：M PLUS Rounded 1c</p>
 </footer>
 </div>
@@ -66,7 +66,7 @@ export function triviaPage(t, { prev, next, siteUrl }) {
       <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(t.id))}</p></div>
     <div class="stamp" id="stamp" aria-label="出典確認済"><span class="stamp-top">出典</span><span class="stamp-main">確認済</span></div>
     <footer class="card-refs">
-      <h2 class="refs-title"><ruby>参考文献<rt>さんこうぶんけん</rt></ruby></h2>
+      <h2 class="refs-title"><span class="rb">参考文献<span class="rt" aria-hidden="true">さんこうぶんけん</span></span></h2>
       ${refsHtml(t.source)}
       <blockquote class="quote" cite="${esc(t.source.url)}">出典の原文：<wbr>「${esc(t.source.quote)}」</blockquote>
       <p class="card-brand">どうでもいい研究所</p>
