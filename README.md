@@ -47,6 +47,7 @@ npm test                # 単体テスト
 npm run e2e             # 画面のテスト（Playwright が必要）
 npm run check-sources   # 出典ページを全部開いて原文を確かめる（ネットが必要）
 npm run import          # 比べっこの材料を一次データから取りこみなおす（ネットが必要）
+python3 scripts/make-font.py   # 雑学をふやしたら、フォントに文字を足す（fonttools が必要）
 ```
 
 公開先は GitHub Pages です（main ブランチの `docs/` フォルダ）。
@@ -75,4 +76,4 @@ tests/           単体テストと E2E テスト
 
 ## ライセンス
 
-コードは MIT ライセンスです。雑学の事実と数字は各出典のもので、出典元の利用条件にしたがって出典を表示しています。
+コードは MIT ライセンスです。絵は [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji)（MIT）、文字は [M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c)（SIL OFL 1.1、使う文字だけに絞って同梱）を使っています。雑学の事実と数字は各出典のもので、出典元の利用条件にしたがって出典を表示しています。

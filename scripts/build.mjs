@@ -21,6 +21,15 @@ if (errors.length) {
 
 const SITE = join(ROOT, "docs");
 
+// ---- フォントに入っていない文字がないか（雑学をふやしたら python3 scripts/make-font.py）
+const charset = new Set(readFileSync(join(SITE, "fonts", "charset.txt"), "utf8"));
+const shown = [...trivia.map((t) => t.text), ...materials.flatMap((m) => [m.name, m.dim, m.note ?? ""])].join("");
+const missing = [...new Set([...shown.replace(/[{}|]/g, "")])].filter((c) => !charset.has(c));
+if (missing.length) {
+  console.error(`フォントに入っていない文字があります: ${missing.join("")}\n→ python3 scripts/make-font.py を動かしてから、もう一度 build してください。`);
+  process.exit(1);
+}
+
 // ---- 検索エンジン向けの静的ページ（手書き雑学1こずつ＋ジャンル一覧）
 // 公開URL（package.json の homepage。SITE_URL で上書きできる）があるときは、絶対URLが必要な
 // canonical・sitemap.xml・robots.txt も作る。SITE_URL="" にすると作らない。
@@ -65,7 +74,7 @@ function walk(dir) {
 }
 const files = walk(SITE)
   .map((p) => relative(SITE, p).split("\\").join("/"))
-  .filter((f) => !["sw.js", "CNAME", "sitemap.xml", "robots.txt"].includes(f) && !f.startsWith("."))
+  .filter((f) => !["sw.js", "CNAME", "sitemap.xml", "robots.txt"].includes(f) && !f.startsWith(".") && !f.endsWith(".txt"))
   .sort();
 const hash = createHash("sha256");
 for (const f of files) hash.update(f).update(readFileSync(join(SITE, f)));

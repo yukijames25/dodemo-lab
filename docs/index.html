@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>どうでもいい研究所</title>
 <meta name="description" content="レバーをひくと、出典つきの「どうでもいい雑学」が1つ出てくる研究所。中身はどうでもいい、出典はガチ。">
-<meta name="theme-color" content="#ffd23f">
+<meta name="theme-color" content="#18b5a4">
 <meta property="og:title" content="どうでもいい研究所">
 <meta property="og:description" content="出典はガチ、中身はどうでもいい。レバーをひいて雑学を1つ。">
 <meta property="og:image" content="https://yukijames25.github.io/dodemo-lab/icons/og.png">
@@ -16,116 +16,124 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preload" href="fonts/mplus-rounded-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/mplus-rounded-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="site-head">
-  <h1 class="logo"><span class="logo-sub">ためにならない</span>どうでもいい<ruby>研究所<rt>けんきゅうじょ</rt></ruby></h1>
-  <p class="tagline">中身はどうでもいい。<ruby>出典<rt>しゅってん</rt></ruby>はガチ。</p>
-</header>
+<div class="page" id="page">
+  <header class="site-head">
+    <h1 class="logo">
+      <span class="logo-sub">ためにならない</span>
+      <span class="logo-main">どうでもいい<ruby>研究所<rt>けんきゅうじょ</rt></ruby></span>
+    </h1>
+    <p class="tagline">中身はどうでもいい。<ruby>出典<rt>しゅってん</rt></ruby>はガチ。</p>
+  </header>
 
-<main>
-  <section class="lab" aria-label="けんきゅうマシン">
-    <div class="hakase" id="hakase" aria-hidden="true">
-      <svg viewBox="0 0 120 150" class="hakase-svg">
-        <!-- かみの毛（ぼさぼさ） -->
-        <g class="hair">
-          <path d="M22 52 C10 40 18 22 30 26 C30 10 50 6 58 18 C66 4 88 8 88 24 C102 18 112 36 98 50 Z" fill="#e9e9ef" stroke="#1d3557" stroke-width="3" stroke-linejoin="round"/>
-        </g>
-        <!-- 顔 -->
-        <ellipse cx="60" cy="58" rx="30" ry="32" fill="#ffe0c2" stroke="#1d3557" stroke-width="3"/>
-        <!-- めがね -->
-        <g fill="#fff" stroke="#1d3557" stroke-width="3">
-          <circle cx="47" cy="56" r="10"/><circle cx="73" cy="56" r="10"/>
-          <path d="M57 56 h6" fill="none"/>
-        </g>
-        <g class="eyes" fill="#1d3557"><circle cx="47" cy="57" r="3"/><circle cx="73" cy="57" r="3"/></g>
-        <g class="eyes-x" stroke="#1d3557" stroke-width="2.5" stroke-linecap="round">
-          <path d="M43 53 l8 8 M51 53 l-8 8 M69 53 l8 8 M77 53 l-8 8"/>
-        </g>
-        <!-- ひげ・口 -->
-        <path class="mouth" d="M50 76 q10 8 20 0" fill="none" stroke="#1d3557" stroke-width="3" stroke-linecap="round"/>
-        <ellipse class="mouth-o" cx="60" cy="78" rx="5" ry="6" fill="#1d3557"/>
-        <!-- すす -->
-        <g class="soot" fill="#4a4a55" opacity="0.75">
-          <circle cx="38" cy="70" r="6"/><circle cx="82" cy="44" r="5"/><circle cx="66" cy="84" r="4"/><circle cx="50" cy="38" r="4"/>
-        </g>
-        <!-- 白衣 -->
-        <path d="M24 150 L30 104 Q60 88 90 104 L96 150 Z" fill="#fff" stroke="#1d3557" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M60 96 L60 150" stroke="#1d3557" stroke-width="2"/>
-        <path d="M50 96 L60 118 L70 96" fill="#ff5a5f" stroke="#1d3557" stroke-width="2" stroke-linejoin="round"/>
-        <rect x="72" y="118" width="12" height="10" rx="2" fill="#fff" stroke="#1d3557" stroke-width="2"/>
-        <path d="M76 116 v8" stroke="#2ec4b6" stroke-width="3" stroke-linecap="round"/>
-      </svg>
-      <p class="hakase-say" id="hakase-say">レバーをひいてみたまえ。</p>
-    </div>
+  <main>
+    <section class="machine" aria-label="けんきゅうマシン">
+      <div class="machine-label">けんきゅうマシン <span class="model">DD-01</span></div>
 
-    <div class="machine">
-      <div class="machine-top">けんきゅうマシン <span class="model">DD-01</span></div>
+      <div class="window">
+        <div class="hakase" id="hakase" aria-hidden="true">
+          <img class="hakase-img" src="img/hakase.webp" width="128" height="128" alt="">
+          <span class="soot"></span>
+          <img class="hakase-badge" id="hakase-badge" src="img/dizzy.webp" width="44" height="44" alt="">
+        </div>
+        <p class="say" id="hakase-say">レバーをひいてみたまえ。</p>
+      </div>
+
       <div class="reels" aria-hidden="true">
         <div class="reel"><div class="reel-strip" id="reel0"></div></div>
         <div class="reel"><div class="reel-strip" id="reel1"></div></div>
         <div class="reel"><div class="reel-strip" id="reel2"></div></div>
       </div>
-      <div class="flask-stage">
-        <svg viewBox="0 0 100 120" class="flask" id="flask" aria-hidden="true">
-          <path d="M38 8 h24 M42 8 v34 L14 100 Q10 112 22 112 H78 Q90 112 86 100 L58 42 V8" fill="#fff" stroke="#1d3557" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-          <path class="liquid" d="M26 76 Q40 70 50 76 T74 76 L84 100 Q88 108 78 108 H22 Q12 108 16 100 Z" fill="#2ec4b6"/>
-          <g class="bubbles" fill="#fff"><circle cx="40" cy="94" r="4"/><circle cx="58" cy="88" r="3"/><circle cx="50" cy="100" r="2.5"/></g>
+
+      <div class="flask-stage" aria-hidden="true">
+        <svg viewBox="0 0 120 130" class="flask" id="flask">
+          <defs>
+            <linearGradient id="glass" x1="0" x2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+              <stop offset=".55" stop-color="#eaf6fb" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#cfe6f2" stop-opacity=".95"/>
+            </linearGradient>
+            <linearGradient id="potion" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#7cf0dc"/>
+              <stop offset="1" stop-color="#14a594"/>
+            </linearGradient>
+            <clipPath id="flask-clip">
+              <path d="M49 12 V48 L18 108 Q13 120 27 120 H93 Q107 120 102 108 L71 48 V12 Z"/>
+            </clipPath>
+          </defs>
+          <path d="M49 12 V48 L18 108 Q13 120 27 120 H93 Q107 120 102 108 L71 48 V12 Z" fill="url(#glass)"/>
+          <g clip-path="url(#flask-clip)">
+            <path class="wave" d="M-40 80 Q-25 74 -10 80 T20 80 T50 80 T80 80 T110 80 T140 80 T170 80 V130 H-40 Z" fill="url(#potion)"/>
+            <g class="bubbles" fill="#fff" fill-opacity=".85">
+              <circle class="b b1" cx="44" cy="112" r="4"/><circle class="b b2" cx="62" cy="116" r="3"/>
+              <circle class="b b3" cx="76" cy="112" r="2.5"/><circle class="b b4" cx="54" cy="118" r="2"/>
+              <circle class="b b5" cx="68" cy="110" r="3.5"/>
+            </g>
+          </g>
+          <path d="M49 12 V48 L18 108 Q13 120 27 120 H93 Q107 120 102 108 L71 48 V12" fill="none" stroke="#1b2a4a" stroke-width="5" stroke-linejoin="round"/>
+          <rect x="43" y="6" width="34" height="9" rx="4.5" fill="#fff" stroke="#1b2a4a" stroke-width="5"/>
+          <path d="M30 100 Q34 90 40 84" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".8"/>
         </svg>
       </div>
+
       <button class="lever" id="lever" type="button">
         <span class="lever-knob" aria-hidden="true"></span>
         <span class="lever-label">レバーをひく！</span>
       </button>
-    </div>
-  </section>
+    </section>
 
-  <section class="result" aria-live="polite">
-    <div class="smoke" id="smoke" aria-hidden="true">
-      <span class="puff p1"></span><span class="puff p2"></span><span class="puff p3"></span>
-      <span class="puff p4"></span><span class="puff p5"></span><span class="puff p6"></span>
-      <span class="bon">ボンッ！</span>
-    </div>
-    <article class="card empty" id="card">
-      <header class="card-head">
-        <span class="card-no" id="card-no">研究報告 No.----</span>
-        <span class="card-genre" id="card-genre">まだない</span>
-      </header>
-      <div class="card-body" id="card-body"><p class="fact">レバーをひくと、ここに<br><ruby>研究<rt>けんきゅう</rt></ruby>報告が出るぞ。</p></div>
-      <div class="stamp" aria-label="出典確認済">
-        <span class="stamp-top">出典</span><span class="stamp-main">確認済</span>
+    <section class="result" aria-live="polite">
+      <div class="smoke" id="smoke" aria-hidden="true">
+        <img class="puff" src="img/cloud.webp" alt=""><img class="puff" src="img/cloud.webp" alt="">
+        <img class="puff" src="img/cloud.webp" alt=""><img class="puff" src="img/cloud.webp" alt="">
+        <img class="puff" src="img/cloud.webp" alt=""><img class="puff" src="img/cloud.webp" alt="">
+        <img class="puff" src="img/cloud.webp" alt=""><img class="boom" src="img/boom.webp" alt="">
+        <span class="bon">ボンッ！</span>
       </div>
-      <footer class="card-refs">
-        <h2 class="refs-title"><ruby>参考文献<rt>さんこうぶんけん</rt></ruby></h2>
-        <ol class="refs" id="refs"></ol>
-        <p class="card-brand">どうでもいい研究所</p>
-      </footer>
-    </article>
-    <div class="card-actions" id="card-actions" hidden>
-      <button type="button" class="btn-sub" id="share">ひとに教える</button>
-      <button type="button" class="btn-sub" id="again">もういっかい！</button>
-    </div>
-  </section>
-</main>
+      <article class="card empty" id="card">
+        <header class="card-head">
+          <span class="card-no" id="card-no">研究報告 No.----</span>
+          <span class="card-genre" id="card-genre">まだない</span>
+        </header>
+        <div class="card-body" id="card-body"><p class="fact">レバーをひくと、ここに<br><ruby>研究<rt>けんきゅう</rt></ruby>報告が出るぞ。</p></div>
+        <div class="stamp" id="stamp" aria-label="出典確認済">
+          <span class="stamp-top">出典</span><span class="stamp-main">確認済</span>
+        </div>
+        <footer class="card-refs">
+          <h2 class="refs-title"><ruby>参考文献<rt>さんこうぶんけん</rt></ruby></h2>
+          <ol class="refs" id="refs"></ol>
+          <p class="card-brand">どうでもいい研究所</p>
+        </footer>
+      </article>
+      <div class="card-actions" id="card-actions" hidden>
+        <button type="button" class="btn" id="share">ひとに教える</button>
+        <button type="button" class="btn" id="again">もういっかい！</button>
+      </div>
+    </section>
 
-<nav class="genre-nav" aria-label="ジャンルべつ 研究報告いちらん">
-  <h2><ruby>研究<rt>けんきゅう</rt></ruby>報告いちらん</h2>
-  <ul>
-    <li><a href="g/animal.html">🐘 どうぶつ</a></li>
-    <li><a href="g/food.html">🍙 たべもの</a></li>
-    <li><a href="g/body.html">💪 からだ</a></li>
-    <li><a href="g/space.html">🪐 うちゅう</a></li>
-    <li><a href="g/ride.html">🚄 のりもの・たてもの</a></li>
-    <li><a href="g/word.html">📏 ことば・もの</a></li>
-  </ul>
-</nav>
+    <nav class="genre-nav" aria-label="ジャンルべつ 研究報告いちらん">
+      <h2><ruby>研究<rt>けんきゅう</rt></ruby>報告いちらん</h2>
+      <ul>
+        <li><a href="g/animal.html"><img src="img/animal.webp" alt="" width="40" height="40">どうぶつ</a></li>
+        <li><a href="g/food.html"><img src="img/food.webp" alt="" width="40" height="40">たべもの</a></li>
+        <li><a href="g/body.html"><img src="img/body.webp" alt="" width="40" height="40">からだ</a></li>
+        <li><a href="g/space.html"><img src="img/space.webp" alt="" width="40" height="40">うちゅう</a></li>
+        <li><a href="g/ride.html"><img src="img/ride.webp" alt="" width="40" height="40">のりもの・たてもの</a></li>
+        <li><a href="g/word.html"><img src="img/word.webp" alt="" width="40" height="40">ことば・もの</a></li>
+      </ul>
+    </nav>
+  </main>
 
-<footer class="site-foot">
-  <p>ぜんぶの雑学に<ruby>出典<rt>しゅってん</rt></ruby>があります。数字は<ruby>出典<rt>しゅってん</rt></ruby>のページで確かめた日のものです。</p>
-  <p>収録：<span id="count-trivia">-</span>この雑学 ＋ <span id="count-pairs">-</span>通りの比べっこ</p>
-  <p class="small">生成AIは使っていません。見るときに外部のサービスへ通信しません。</p>
-</footer>
+  <footer class="site-foot">
+    <p>ぜんぶの雑学に<ruby>出典<rt>しゅってん</rt></ruby>があります。数字は<ruby>出典<rt>しゅってん</rt></ruby>のページで確かめた日のものです。</p>
+    <p>収録：<span id="count-trivia">-</span>この雑学 ＋ <span id="count-pairs">-</span>通りの比べっこ</p>
+    <p class="credit">生成AIは使っていません。絵：<a href="https://github.com/microsoft/fluentui-emoji">Fluent Emoji</a>（MIT）／文字：M PLUS Rounded 1c（OFL）</p>
+  </footer>
+</div>
 
 <script type="module" src="js/app.js"></script>
 </body>

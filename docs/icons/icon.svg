@@ -1,10 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#ffd23f"/>
-  <g stroke="#1d3557" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M206 70 h100 M222 70 v130 L110 400 Q92 446 140 446 H372 Q420 446 402 400 L290 200 V70" fill="#fff"/>
+  <defs>
+    <linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cf0dc"/><stop offset="1" stop-color="#14a594"/></linearGradient>
+    <clipPath id="c"><path d="M212 84 V214 L100 404 Q84 446 132 446 H380 Q428 446 412 404 L300 214 V84 Z"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#18b5a4"/>
+  <path d="M212 84 V214 L100 404 Q84 446 132 446 H380 Q428 446 412 404 L300 214 V84 Z" fill="#fff"/>
+  <g clip-path="url(#c)">
+    <path d="M60 318 Q120 292 180 318 T300 318 T420 318 T540 318 V470 H60 Z" fill="url(#p)"/>
+    <circle cx="210" cy="392" r="18" fill="#fff" opacity=".9"/><circle cx="292" cy="364" r="12" fill="#fff" opacity=".9"/>
   </g>
-  <path d="M160 320 Q210 296 256 320 T352 320 L392 400 Q404 428 372 428 H140 Q108 428 120 400 Z" fill="#2ec4b6"/>
-  <circle cx="220" cy="380" r="16" fill="#fff"/><circle cx="292" cy="356" r="11" fill="#fff"/>
-  <circle cx="170" cy="150" r="34" fill="#fff" stroke="#1d3557" stroke-width="10"/>
-  <circle cx="360" cy="120" r="44" fill="#fff" stroke="#1d3557" stroke-width="10"/>
+  <path d="M212 84 V214 L100 404 Q84 446 132 446 H380 Q428 446 412 404 L300 214 V84" fill="none" stroke="#1b2a4a" stroke-width="24" stroke-linejoin="round"/>
+  <rect x="188" y="62" width="136" height="36" rx="18" fill="#ffcc2e" stroke="#1b2a4a" stroke-width="20"/>
 </svg>

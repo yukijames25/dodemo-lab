@@ -1,12 +1,13 @@
 // 画面（app.js）とビルド（scripts/build.mjs）の両方で使う部品
 
+// icon はサイトのルートから見た絵のパス（Fluent Emoji 3D・MIT）
 export const GENRES = {
-  animal: { label: "どうぶつ", icon: "🐘" },
-  food: { label: "たべもの", icon: "🍙" },
-  body: { label: "からだ", icon: "💪" },
-  space: { label: "うちゅう", icon: "🪐" },
-  ride: { label: "のりもの・たてもの", icon: "🚄" },
-  word: { label: "ことば・もの", icon: "📏" },
+  animal: { label: "どうぶつ", icon: "img/animal.webp" },
+  food: { label: "たべもの", icon: "img/food.webp" },
+  body: { label: "からだ", icon: "img/body.webp" },
+  space: { label: "うちゅう", icon: "img/space.webp" },
+  ride: { label: "のりもの・たてもの", icon: "img/ride.webp" },
+  word: { label: "ことば・もの", icon: "img/word.webp" },
 };
 
 export const esc = (s) =>
