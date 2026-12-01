@@ -1,0 +1,410 @@
+[
+  {
+    "id": "japan-001",
+    "genre": "japan",
+    "text": "日本でいちばん雨が多いのは{屋久島|やくしま}。1年に4477.2ミリもの雨がふる。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a1_18.html",
+      "title": "一番、多く雨が降るところは？（はれるんランド）",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "1年間に4477.2ミリもの雨が降ります"
+    }
+  },
+  {
+    "id": "japan-002",
+    "genre": "japan",
+    "text": "{雷|かみなり}がいちばん多く{観測|かんそく}されるのは{金沢|かなざわ}。1年に37.4日（1971〜2000年）。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a3_28.html",
+      "title": "雷の多いところは？（はれるんランド）",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "雷がもっとも多く観測されているのは金沢です"
+    }
+  },
+  {
+    "id": "japan-003",
+    "genre": "japan",
+    "text": "日本の{最高|さいこう}気温の{記録|きろく}は{群馬県|ぐんまけん}{伊勢崎|いせさき}の41.8度（2025年8月5日）。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+      "title": "歴代全国ランキング",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "群馬県 伊勢崎 41.8 2025年8月5日"
+    }
+  },
+  {
+    "id": "japan-004",
+    "genre": "japan",
+    "text": "日本でいちばん寒かった{記録|きろく}は{北海道|ほっかいどう}{旭川|あさひかわ}のマイナス41.0度。1902年のこと。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+      "title": "歴代全国ランキング",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "旭川 * -41.0 1902年1月25日"
+    }
+  },
+  {
+    "id": "japan-005",
+    "genre": "japan",
+    "text": "{富士山|ふじさん}には、1日でいちばん暑いときでもマイナス32.0度だった日がある（1936年）。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+      "title": "歴代全国ランキング",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "静岡県 富士山 * -32.0 1936年1月31日"
+    }
+  },
+  {
+    "id": "japan-006",
+    "genre": "japan",
+    "text": "{新潟県|にいがたけん}{糸魚川|いといがわ}では、1日でいちばん{涼|すず}しいときでも31.4度の日があった（2023年）。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+      "title": "歴代全国ランキング",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "新潟県 糸魚川 31.4 2023年8月10日"
+    }
+  },
+  {
+    "id": "japan-007",
+    "genre": "japan",
+    "text": "{滋賀県|しがけん}の{伊吹山|いぶきやま}では、雪が1182cmもつもったことがある（1927年）。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+      "title": "歴代全国ランキング",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "滋賀県 伊吹山 * 1182 1927年2月14日"
+    }
+  },
+  {
+    "id": "japan-008",
+    "genre": "japan",
+    "text": "{国土地理院|こくどちりいん}が数えたら、日本の島は14,125{島|とう}あった。",
+    "source": {
+      "url": "https://www.gsi.go.jp/kohokocho/FAQ2.html",
+      "title": "よくある質問（地図・地名・面積等）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "14,125島となっています"
+    }
+  },
+  {
+    "id": "japan-009",
+    "genre": "japan",
+    "text": "日本でいちばん{低|ひく}い山は、{国土地理院|こくどちりいん}も{把握|はあく}していない。",
+    "source": {
+      "url": "https://www.gsi.go.jp/kohokocho/FAQ2.html",
+      "title": "よくある質問（地図・地名・面積等）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "日本で一番低い山は把握しておりません"
+    }
+  },
+  {
+    "id": "japan-010",
+    "genre": "japan",
+    "text": "日本でいちばん長い川は{信濃川|しなのがわ}。長さは367km。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0405_shinano/0405_shinano_00.html",
+      "title": "日本の川 信濃川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "367kmと日本で最も長い川です"
+    }
+  },
+  {
+    "id": "japan-011",
+    "genre": "japan",
+    "text": "{信濃川|しなのがわ}は、{長野県|ながのけん}では「{千曲川|ちくまがわ}」という名前でよばれている。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0405_shinano/0405_shinano_00.html",
+      "title": "日本の川 信濃川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "「千曲川」から「信濃川」と名を変え"
+    }
+  },
+  {
+    "id": "japan-012",
+    "genre": "japan",
+    "text": "{信濃川|しなのがわ}に水が集まる{範囲|はんい}は、{新潟県|にいがたけん}の広さとほぼ同じ。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0405_shinano/0405_shinano_00.html",
+      "title": "日本の川 信濃川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "水系全体の流域面積は新潟県の面積とほぼ等しい11,900km2"
+    }
+  },
+  {
+    "id": "japan-013",
+    "genre": "japan",
+    "text": "{利根川|とねがわ}には「{坂東太郎|ばんどうたろう}」というあだ名がある。",
+    "source": {
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0316_tonegawa/0316_tonegawa_00.html",
+      "title": "日本の川 利根川",
+      "publisher": "国土交通省 水管理・国土保全局",
+      "checked": "2026-12-01",
+      "quote": "「坂東太郎」と呼ばれて人々に親しまれてきた"
+    }
+  },
+  {
+    "id": "japan-014",
+    "genre": "japan",
+    "text": "{荒川|あらかわ}の川はばは、いちばん広いところで2,537m。日本一広い。",
+    "source": {
+      "url": "https://www.pref.saitama.lg.jp/a0314/saitamakennomiryoku/zimannbanasi.html",
+      "title": "すごいぞ！埼玉",
+      "publisher": "埼玉県",
+      "checked": "2026-12-01",
+      "quote": "荒川の鴻巣市・吉見町間の川幅は2,537mで全国1位です"
+    }
+  },
+  {
+    "id": "japan-015",
+    "genre": "japan",
+    "text": "{埼玉県|さいたまけん}{加須市|かぞし}では、長さ100mの日本一大きなこいのぼりが空をおよぐ。",
+    "source": {
+      "url": "https://www.pref.saitama.lg.jp/a0314/saitamakennomiryoku/zimannbanasi.html",
+      "title": "すごいぞ！埼玉",
+      "publisher": "埼玉県",
+      "checked": "2026-12-01",
+      "quote": "全長100メートルの日本一大きなこいのぼり"
+    }
+  },
+  {
+    "id": "japan-016",
+    "genre": "japan",
+    "text": "{埼玉県|さいたまけん}は、さといもとねぎの{産出額|さんしゅつがく}が全国1{位|い}（2024年）。",
+    "source": {
+      "url": "https://www.pref.saitama.lg.jp/a0314/saitamakennomiryoku/zimannbanasi.html",
+      "title": "すごいぞ！埼玉",
+      "publisher": "埼玉県",
+      "checked": "2026-12-01",
+      "quote": "【全国1位】さといも、ねぎ、パンジー"
+    }
+  },
+  {
+    "id": "japan-017",
+    "genre": "japan",
+    "text": "ピアノの{出荷量|しゅっかりょう}が日本一なのは{静岡県|しずおかけん}。",
+    "source": {
+      "url": "https://www.pref.shizuoka.jp/kensei/information/myshizuoka/1011209.html",
+      "title": "Myしずおか日本一一覧表",
+      "publisher": "静岡県",
+      "checked": "2026-12-01",
+      "quote": "ピアノの出荷量・出荷額 日本一"
+    }
+  },
+  {
+    "id": "japan-018",
+    "genre": "japan",
+    "text": "プラモデルの{出荷額|しゅっかがく}が日本一なのは{静岡県|しずおかけん}。",
+    "source": {
+      "url": "https://www.pref.shizuoka.jp/kensei/information/myshizuoka/1011209.html",
+      "title": "Myしずおか日本一一覧表",
+      "publisher": "静岡県",
+      "checked": "2026-12-01",
+      "quote": "プラモデルの出荷額 日本一"
+    }
+  },
+  {
+    "id": "japan-019",
+    "genre": "japan",
+    "text": "大きなカニ「タカアシガニ」がいちばんたくさんとれるのは{静岡県|しずおかけん}。",
+    "source": {
+      "url": "https://www.pref.shizuoka.jp/kensei/information/myshizuoka/1011209.html",
+      "title": "Myしずおか日本一一覧表",
+      "publisher": "静岡県",
+      "checked": "2026-12-01",
+      "quote": "タカアシガニの漁獲量 日本一"
+    }
+  },
+  {
+    "id": "japan-020",
+    "genre": "japan",
+    "text": "{静岡県|しずおかけん}の「{蓬莱橋|ほうらいばし}」は、世界一長い木の歩道{橋|きょう}。",
+    "source": {
+      "url": "https://www.pref.shizuoka.jp/kensei/information/myshizuoka/1011209.html",
+      "title": "Myしずおか日本一一覧表",
+      "publisher": "静岡県",
+      "checked": "2026-12-01",
+      "quote": "蓬莱橋（ほうらいばし） 世界一長い木造歩道橋"
+    }
+  },
+  {
+    "id": "japan-021",
+    "genre": "japan",
+    "text": "{湖|みずうみ}の上をわたるロープウェイは、日本で{静岡県|しずおかけん}の「かんざんじロープウェイ」だけ。",
+    "source": {
+      "url": "https://www.pref.shizuoka.jp/kensei/information/myshizuoka/1011209.html",
+      "title": "Myしずおか日本一一覧表",
+      "publisher": "静岡県",
+      "checked": "2026-12-01",
+      "quote": "かんざんじロープウェイ 日本で唯一湖上を渡るロープウェイ"
+    }
+  },
+  {
+    "id": "japan-022",
+    "genre": "japan",
+    "text": "{千葉|ちば}モノレールは、ぶら下がって走るモノレールとして世界一長い。15.2kmある。",
+    "source": {
+      "url": "https://www.city.chiba.jp/keizainosei/keizai/promotion/sekaiichi.html",
+      "title": "千葉市の世界一",
+      "publisher": "千葉市",
+      "checked": "2026-12-01",
+      "quote": "懸垂型モノレールとしては世界一の長さ"
+    }
+  },
+  {
+    "id": "japan-023",
+    "genre": "japan",
+    "text": "{千葉市|ちばし}の「いなげの{浜|はま}」は、人が作った{砂浜|すなはま}として日本で{最初|さいしょ}、世界で2番目。",
+    "source": {
+      "url": "https://www.city.chiba.jp/keizainosei/keizai/promotion/nihonichi.html",
+      "title": "千葉市の日本一・日本初",
+      "publisher": "千葉市",
+      "checked": "2026-12-01",
+      "quote": "モナコ公国のモンテカルロ・ラルポット海岸に次いで世界で2番目、国内初の人工海浜"
+    }
+  },
+  {
+    "id": "japan-024",
+    "genre": "japan",
+    "text": "{千葉市|ちばし}の「{加曽利貝塚|かそりかいづか}」は、上から見ると「8」の字の形をしている。",
+    "source": {
+      "url": "https://www.city.chiba.jp/keizainosei/keizai/promotion/sekaiichi.html",
+      "title": "千葉市の世界一",
+      "publisher": "千葉市",
+      "checked": "2026-12-01",
+      "quote": "8字形をした日本最大級の貝塚"
+    }
+  },
+  {
+    "id": "japan-025",
+    "genre": "japan",
+    "text": "日本で{初|はじ}めての{移動|いどう}図書館は、{千葉県|ちばけん}の「ひかり号」。1949年に走りはじめた。",
+    "source": {
+      "url": "https://www.pref.chiba.lg.jp/kouhou/kids/chi-bakun/sorakara/ichiban/hajimete.html",
+      "title": "千葉県のいちばん はじめて編（チーバくんと行く千葉！）",
+      "publisher": "千葉県",
+      "checked": "2026-12-01",
+      "quote": "「訪問図書館（ほうもんとしょかん）ひかり号」が、日本で初めての移動図書館"
+    }
+  },
+  {
+    "id": "japan-026",
+    "genre": "japan",
+    "text": "{青木昆陽|あおきこんよう}がサツマイモのためし作りに{初|はじ}めて{成功|せいこう}したのは、いまの{千葉市|ちばし}{幕張|まくはり}（1735年）。",
+    "source": {
+      "url": "https://www.pref.chiba.lg.jp/kouhou/kids/chi-bakun/sorakara/ichiban/hajimete.html",
+      "title": "千葉県のいちばん はじめて編（チーバくんと行く千葉！）",
+      "publisher": "千葉県",
+      "checked": "2026-12-01",
+      "quote": "かんしょ(サツマイモ)の試作に初めて成功し"
+    }
+  },
+  {
+    "id": "japan-027",
+    "genre": "japan",
+    "text": "{長野県|ながのけん}は8つの県ととなりあっている。となりの{都道府県|とどうふけん}の数は全国でいちばん多い。",
+    "source": {
+      "url": "https://www.pref.nagano.lg.jp/koho/kids/menu02/ookisa.html",
+      "title": "長野県のいち、大きさ（キッズチャンネル・ながの）",
+      "publisher": "長野県",
+      "checked": "2026-12-01",
+      "quote": "となりあっている都道府県の数が全国でもっとも多い県です"
+    }
+  },
+  {
+    "id": "japan-028",
+    "genre": "japan",
+    "text": "{北海道|ほっかいどう}の食べものの自{給|きゅう}{率|りつ}（カロリーで計算）は213%。全国1{位|い}（2023年度）。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-01.pdf",
+      "title": "北海道の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "食料自給率（令和５年度概算値）は213％（全国第１位）"
+    }
+  },
+  {
+    "id": "japan-029",
+    "genre": "japan",
+    "text": "ブルーベリーのとれる{量|りょう}が日本一なのは、{東京都|とうきょうと}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-13.pdf",
+      "title": "東京都の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "ブルーベリーの収穫量が日本一の東京都"
+    }
+  },
+  {
+    "id": "japan-030",
+    "genre": "japan",
+    "text": "{山梨県|やまなしけん}は、ぶどうやももだけでなく、クレソンも{生産|せいさん}全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-19.pdf",
+      "title": "山梨県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "ぶどう、もも、すもも、クレソンが全国１位"
+    }
+  },
+  {
+    "id": "japan-031",
+    "genre": "japan",
+    "text": "らっきょうの{生産|せいさん}が全国1{位|い}なのは{鳥取県|とっとりけん}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-31.pdf",
+      "title": "鳥取県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "らっきょうが全国１位"
+    }
+  },
+  {
+    "id": "japan-032",
+    "genre": "japan",
+    "text": "ゴーヤー（にがうり）の{生産|せいさん}が全国1{位|い}なのは{沖縄県|おきなわけん}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-47.pdf",
+      "title": "沖縄県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "マンゴー、にがうり、とうがんが全国１位"
+    }
+  },
+  {
+    "id": "japan-033",
+    "genre": "japan",
+    "text": "{栃木県|とちぎけん}は、いちごと「かんぴょう」の{生産|せいさん}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-09.pdf",
+      "title": "栃木県の農林水産業の概要（2026年）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "いちご、かんぴょうが全国１位"
+    }
+  },
+  {
+    "id": "japan-034",
+    "genre": "japan",
+    "text": "10円玉にえがかれている{建物|たてもの}は「{平等院鳳凰堂|びょうどういんほうおうどう}」。",
+    "source": {
+      "url": "https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm",
+      "title": "通常貨幣一覧",
+      "publisher": "財務省",
+      "checked": "2026-12-01",
+      "quote": "十円青銅貨幣 昭和34年～ <表>平等院鳳凰堂"
+    }
+  }
+]

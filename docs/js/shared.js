@@ -15,7 +15,15 @@ export const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 /** {漢字|よみ} を <ruby> にする（中身はエスケープする） */
-export const ruby = (s) => esc(s).replace(/\{([^|}]+)\|([^}]+)\}/g, "<ruby>$1<rt>$2</rt></ruby>");
+export const ruby = (s) =>
+  esc(s).replace(
+    /([「『（〔［【]*)\{([^|}]+)\|([^}]+)\}([、。，．」』）〕］】！？!?…〜]*)/g,
+    (_, pre, base, yomi, post) => {
+      const r = `<ruby>${base}<rt>${yomi}</rt></ruby>`;
+      // ふりがなのかたまりと、となりの「。」「」」などは同じ行にする（行の頭に「。」が来ないように）
+      return pre || post ? `<span class="nb">${pre}${r}${post}</span>` : r;
+    },
+  );
 
 /** {漢字|よみ} から漢字だけを残す */
 export const plain = (s) => String(s).replace(/\{([^|}]+)\|([^}]+)\}/g, "$1").replace(/\u200B/g, "");

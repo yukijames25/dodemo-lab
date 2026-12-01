@@ -61,6 +61,8 @@ rt {
   pointer-events: none;
 }
 
+.nb { white-space: nowrap; }
+
 /* 文節の切れ目（ゼロ幅スペース・<wbr>）でだけ改行する */
 .phrase { word-break: keep-all; overflow-wrap: anywhere; line-break: strict; text-wrap: pretty; }
 a { color: inherit; }

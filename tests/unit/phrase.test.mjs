@@ -16,3 +16,11 @@ test("短い言葉や空の文はそのまま", () => {
   assert.equal(addPhraseBreaks(""), "");
   assert.equal(addPhraseBreaks("ゾウ"), "ゾウ");
 });
+
+test("ふりがなのとなりの「。」や「」」は、ふりがなと同じ行になる", async () => {
+  const { ruby } = await import("../../docs/js/shared.js");
+  assert.match(ruby("{屋久島|やくしま}。1年"), /<span class="nb"><ruby>屋久島<rt>やくしま<\/rt><\/ruby>。<\/span>1年/);
+  assert.match(ruby("「{週末|しゅうまつ}」という"), /<span class="nb">「<ruby>週末.*<\/ruby>」<\/span>という/);
+  assert.equal(ruby("{金星|きんせい}の"), "<ruby>金星<rt>きんせい</rt></ruby>の");
+  assert.equal(ruby("<b>&"), "&lt;b&gt;&amp;"); // エスケープはそのまま
+});
