@@ -1,0 +1,553 @@
+[
+  {
+    "id": "nasa-mercury-length",
+    "name": "{水星|すいせい}",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 4879000,
+    "unit": "m",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Diameter (km)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "4879"
+    }
+  },
+  {
+    "id": "nasa-venus-length",
+    "name": "{金星|きんせい}",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 12104000,
+    "unit": "m",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Diameter (km)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "12,104"
+    }
+  },
+  {
+    "id": "nasa-earth-length",
+    "name": "{地球|ちきゅう}",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 12756000,
+    "unit": "m",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Diameter (km)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "12,756"
+    }
+  },
+  {
+    "id": "nasa-moon-length",
+    "name": "{月|つき}",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 3475000,
+    "unit": "m",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Diameter (km)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "3475"
+    }
+  },
+  {
+    "id": "nasa-mars-length",
+    "name": "{火星|かせい}",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 6792000,
+    "unit": "m",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Diameter (km)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "6792"
+    }
+  },
+  {
+    "id": "nasa-jupiter-length",
+    "name": "{木星|もくせい}",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 142984000,
+    "unit": "m",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Diameter (km)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "142,984"
+    }
+  },
+  {
+    "id": "nasa-saturn-length",
+    "name": "{土星|どせい}",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 120536000,
+    "unit": "m",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Diameter (km)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "120,536"
+    }
+  },
+  {
+    "id": "nasa-uranus-length",
+    "name": "{天王星|てんのうせい}",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 51118000,
+    "unit": "m",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Diameter (km)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "51,118"
+    }
+  },
+  {
+    "id": "nasa-neptune-length",
+    "name": "{海王星|かいおうせい}",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 49528000,
+    "unit": "m",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Diameter (km)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "49,528"
+    }
+  },
+  {
+    "id": "nasa-pluto-length",
+    "name": "{冥王星|めいおうせい}",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 2376000,
+    "unit": "m",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "冥王星は今は「準惑星」",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Diameter (km)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "2376"
+    }
+  },
+  {
+    "id": "nasa-mercury-mass",
+    "name": "{水星|すいせい}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 3.3e+23,
+    "unit": "kg",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "0.330"
+    }
+  },
+  {
+    "id": "nasa-venus-mass",
+    "name": "{金星|きんせい}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 4.87e+24,
+    "unit": "kg",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "4.87"
+    }
+  },
+  {
+    "id": "nasa-earth-mass",
+    "name": "{地球|ちきゅう}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 5.969999999999999e+24,
+    "unit": "kg",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "5.97"
+    }
+  },
+  {
+    "id": "nasa-moon-mass",
+    "name": "{月|つき}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 7.3e+22,
+    "unit": "kg",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "0.073"
+    }
+  },
+  {
+    "id": "nasa-mars-mass",
+    "name": "{火星|かせい}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 6.42e+23,
+    "unit": "kg",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "0.642"
+    }
+  },
+  {
+    "id": "nasa-jupiter-mass",
+    "name": "{木星|もくせい}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 1.898e+27,
+    "unit": "kg",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "1898"
+    }
+  },
+  {
+    "id": "nasa-saturn-mass",
+    "name": "{土星|どせい}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 5.68e+26,
+    "unit": "kg",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "568"
+    }
+  },
+  {
+    "id": "nasa-uranus-mass",
+    "name": "{天王星|てんのうせい}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 8.68e+25,
+    "unit": "kg",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "86.8"
+    }
+  },
+  {
+    "id": "nasa-neptune-mass",
+    "name": "{海王星|かいおうせい}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 1.0199999999999999e+26,
+    "unit": "kg",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "102"
+    }
+  },
+  {
+    "id": "nasa-pluto-mass",
+    "name": "{冥王星|めいおうせい}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 1.3e+22,
+    "unit": "kg",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "冥王星は今は「準惑星」",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "0.0130"
+    }
+  },
+  {
+    "id": "nasa-mercury-speed",
+    "name": "{水星|すいせい}",
+    "kind": "speed",
+    "dim": "{公転|こうてん}の速さ",
+    "value": 170640,
+    "unit": "km/h",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Orbital Velocity (km/s)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "47.4"
+    }
+  },
+  {
+    "id": "nasa-venus-speed",
+    "name": "{金星|きんせい}",
+    "kind": "speed",
+    "dim": "{公転|こうてん}の速さ",
+    "value": 126000,
+    "unit": "km/h",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Orbital Velocity (km/s)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "35.0"
+    }
+  },
+  {
+    "id": "nasa-earth-speed",
+    "name": "{地球|ちきゅう}",
+    "kind": "speed",
+    "dim": "{公転|こうてん}の速さ",
+    "value": 107280,
+    "unit": "km/h",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Orbital Velocity (km/s)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "29.8"
+    }
+  },
+  {
+    "id": "nasa-mars-speed",
+    "name": "{火星|かせい}",
+    "kind": "speed",
+    "dim": "{公転|こうてん}の速さ",
+    "value": 86760,
+    "unit": "km/h",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Orbital Velocity (km/s)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "24.1"
+    }
+  },
+  {
+    "id": "nasa-jupiter-speed",
+    "name": "{木星|もくせい}",
+    "kind": "speed",
+    "dim": "{公転|こうてん}の速さ",
+    "value": 47160,
+    "unit": "km/h",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Orbital Velocity (km/s)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "13.1"
+    }
+  },
+  {
+    "id": "nasa-saturn-speed",
+    "name": "{土星|どせい}",
+    "kind": "speed",
+    "dim": "{公転|こうてん}の速さ",
+    "value": 34920,
+    "unit": "km/h",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Orbital Velocity (km/s)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "9.7"
+    }
+  },
+  {
+    "id": "nasa-uranus-speed",
+    "name": "{天王星|てんのうせい}",
+    "kind": "speed",
+    "dim": "{公転|こうてん}の速さ",
+    "value": 24480,
+    "unit": "km/h",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Orbital Velocity (km/s)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "6.8"
+    }
+  },
+  {
+    "id": "nasa-neptune-speed",
+    "name": "{海王星|かいおうせい}",
+    "kind": "speed",
+    "dim": "{公転|こうてん}の速さ",
+    "value": 19440,
+    "unit": "km/h",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Orbital Velocity (km/s)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "5.4"
+    }
+  },
+  {
+    "id": "nasa-pluto-speed",
+    "name": "{冥王星|めいおうせい}",
+    "kind": "speed",
+    "dim": "{公転|こうてん}の速さ",
+    "value": 16920,
+    "unit": "km/h",
+    "group": "planet",
+    "counter": "こ",
+    "approx": false,
+    "note": "冥王星は今は「準惑星」",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "title": "Planetary Fact Sheet - Metric（Orbital Velocity (km/s)）",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "4.7"
+    }
+  }
+]

@@ -1,0 +1,8 @@
+# 一部の公的サイト（国土地理院など）は古い TLS 再ネゴシエーションを使うため、取得時だけ許可する
+openssl_conf = openssl_init
+[openssl_init]
+ssl_conf = ssl_sect
+[ssl_sect]
+system_default = system_default_sect
+[system_default_sect]
+Options = UnsafeLegacyServerConnect

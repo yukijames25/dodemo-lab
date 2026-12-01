@@ -1,0 +1,386 @@
+[
+  {
+    "id": "food-001",
+    "genre": "food",
+    "text": "メロン、いちご、スイカは、{農林水産省|のうりんすいさんしょう}では「{野菜|やさい}」としてあつかわれている。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/sodan/1205/05a.html",
+      "title": "野菜の区分について教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "果物と呼ばれることのあるメロン、苺、スイカ（いずれも一年生草本植物）などは 野菜として取り扱っています"
+    }
+  },
+  {
+    "id": "food-002",
+    "genre": "food",
+    "text": "サケの身は赤いけれど、じつは「白身の魚」のなかま。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/sodan/1203/03.html",
+      "title": "サケは赤身の魚ですか、白身の魚ですか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "サケは身の色が赤く見えるため赤身の魚と思われがちですが、白身の魚に分類されます"
+    }
+  },
+  {
+    "id": "food-003",
+    "genre": "food",
+    "text": "{岡山|おかやま}の名物「ママカリ」の本当の名前は「サッパ」という魚。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/sodan/1302/02.html",
+      "title": "ママカリの正式名称は何ですか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "「ママカリ」の正式名称は、「サッパ」です"
+    }
+  },
+  {
+    "id": "food-004",
+    "genre": "food",
+    "text": "{砂糖|さとう}のつぶは、本当は{無色透明|むしょくとうめい}。白く見えるのは光が当たるから。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/sodan/1301/03.html",
+      "title": "砂糖が白い理由を教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "砂糖が白く見えるのは、無色透明な結晶に光が当たるからです"
+    }
+  },
+  {
+    "id": "food-005",
+    "genre": "food",
+    "text": "{焼肉|やきにく}をまいて食べるサンチュは、レタスのなかま（くきレタス）。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/sodan/1405/01.html",
+      "title": "レタスの種類について教えてください。サンチュもレタスの一種ですか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "焼肉などを巻いて食べるサンチュは茎レタスの一種です"
+    }
+  },
+  {
+    "id": "food-006",
+    "genre": "food",
+    "text": "生のカニは黒っぽい色。ゆでると赤い色の{成分|せいぶん}が目立って、赤くなる。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/sodan/1208/02.html",
+      "title": "カニを茹でたり蒸したりすると赤くなるのは、どうしてですか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "黒っぽい色をしていますが、 加熱処理をすると、その結合が切れてアスタキサンチンが分離し、 アスタキサンチンの赤色が目立つためです"
+    }
+  },
+  {
+    "id": "food-007",
+    "genre": "food",
+    "text": "みかんのつぶつぶは、どれも{必|かなら}ず{袋|ふくろ}の外の白いすじとつながっている。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/sodan/2111/01.html",
+      "title": "みかんの皮をむくと白い筋があるが、これは何ですか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "どのつぶも必ず袋の外側の白い維管束とつながっています"
+    }
+  },
+  {
+    "id": "food-008",
+    "genre": "food",
+    "text": "白いお米は、もともと赤いお米（{赤米|あかまい}）から生まれた。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0206/03.html",
+      "title": "古代米について教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "日本で食べられている白米は、もともと赤米から生まれたものです"
+    }
+  },
+  {
+    "id": "food-009",
+    "genre": "food",
+    "text": "色が{変|か}わったりんごは、オレンジジュースに{約|やく}10分ひたすと、きれいな色にもどる。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0108/06.html",
+      "title": "りんごの皮をむいて時間がたつと、変色する理由を教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "果汁100%のオレンジジュースに 約10分間ひたしておくと、きれいな色に戻ります"
+    }
+  },
+  {
+    "id": "food-010",
+    "genre": "food",
+    "text": "タコのすみは取り出しにくいので、{料理|りょうり}にはほとんど使われない。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0210/05.html",
+      "title": "イカの墨（すみ）とタコの墨の違いを教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "タコの墨は、墨袋が肝臓に埋（う）まったように存在していて簡単に取り出せないため、 ほとんど使われません"
+    }
+  },
+  {
+    "id": "food-011",
+    "genre": "food",
+    "text": "かたくり{粉|こ}は、もともと「カタクリ」という花の{球根|きゅうこん}から作っていた。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0207/03.html",
+      "title": "いつごろかたくり粉の原料がジャガイモのデンプンに変わりましたか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "ユリ科の「カタクリ」の球根からとれるデンプンを使ってつくられていたため、 「かたくり粉」とよばれます"
+    }
+  },
+  {
+    "id": "food-012",
+    "genre": "food",
+    "text": "{凍|こお}り{豆腐|どうふ}は、とうふを{凍|こお}らせたまま20日間ねかせて作る。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0109/03.html",
+      "title": "凍り豆腐（こおりどうふ）について教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "凍らせて、凍ったまま 20 日間熟成させ"
+    }
+  },
+  {
+    "id": "food-013",
+    "genre": "food",
+    "text": "カボチャのなかまの「{金糸|きんし}ウリ」は、{種|たね}のまわりがそうめんのようになっている。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0304/02.html",
+      "title": "カボチャの品種について教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "種の周りがそうめんのようになっている金糸ウリ"
+    }
+  },
+  {
+    "id": "food-014",
+    "genre": "food",
+    "text": "「フルーツトマト」という{品種|ひんしゅ}はない。とくべつな育て方であまくしたトマトのこと。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0006/11.html",
+      "title": "フルーツトマトについて教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "フルーツトマトは品種名でなく、特別な栽培（さいばい）方法でつくられた 高糖度（こうとうど）なトマトとされています"
+    }
+  },
+  {
+    "id": "food-015",
+    "genre": "food",
+    "text": "{神戸|こうべ}ビーフのような「ブランド牛」は、日本中に320{種類|しゅるい}{以上|いじょう}ある。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0112/04.html",
+      "title": "銘柄牛（めいがらぎゅう）について教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "神戸ビーフや松阪牛などの銘柄牛は、全国で 320 種類以上あります"
+    }
+  },
+  {
+    "id": "food-016",
+    "genre": "food",
+    "text": "{黒豚|くろぶた}の本当の名前は「バークシャー{種|しゅ}」。イギリス生まれのブタ。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0006/21.html",
+      "title": "黒豚（くろぶた）の特徴（とくちょう）について教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "イギリスのバークシャー州を原産地とするバークシャー種"
+    }
+  },
+  {
+    "id": "food-017",
+    "genre": "food",
+    "text": "きな{粉|こ}は、大豆を220℃くらいで{約|やく}30秒いって、くだいて作る。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0110/06.html",
+      "title": "きな粉のつくり方を教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "220℃ 前後で 約 30 秒間、焙煎した後に砕いて"
+    }
+  },
+  {
+    "id": "food-018",
+    "genre": "food",
+    "text": "{洪水|こうずい}で水がふえると、くきをのばして{穂先|ほさき}だけ水の上に出すイネがある。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0211/01.html",
+      "title": "世界のお米の地域ごとの特徴（とくちょう）を教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "河川の氾濫（はんらん）で水田の水位が 上昇（じょうしょう）すると節間（せっかん）が伸びて穂先だけが水面上に 出る"
+    }
+  },
+  {
+    "id": "food-019",
+    "genre": "food",
+    "text": "アイガモ{農法|のうほう}では、田んぼ10アールに15〜20羽のアイガモを入れる。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0107/08.html",
+      "title": "なぜ田んぼにアイガモを入れるのですか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "アイガモを田んぼに入れる（10アール当たり15～20羽程度）"
+    }
+  },
+  {
+    "id": "food-020",
+    "genre": "food",
+    "text": "イネの{穂|ほ}1本には、お米が{約|やく}50〜70{粒|つぶ}なる。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0105/05.html",
+      "title": "1本のイネの穂には、何粒くらいお米が実りますか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "1 本の穂には、約 50 ～ 70 粒のお米が実ります"
+    }
+  },
+  {
+    "id": "food-021",
+    "genre": "food",
+    "text": "{枝豆|えだまめ}は、まだ{若|わか}い大豆をとったもの。じつは同じ豆。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0008/05.html",
+      "title": "枝豆と大豆は同じものですか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "枝豆は、未成熟な大豆を収穫（しゅうかく）したものです"
+    }
+  },
+  {
+    "id": "food-022",
+    "genre": "food",
+    "text": "メロンのあみ目は、実が大きくなるときに皮がはじけてできた「ひび」のあと。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0107/05.html",
+      "title": "メロンの線は人工的なものですか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "メロンの果肉が大きくなるときに、皮がはじけてできたひび"
+    }
+  },
+  {
+    "id": "food-023",
+    "genre": "food",
+    "text": "みかんの木1本から、600〜700{個|こ}ものみかんをとる。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0105/16.html",
+      "title": "みかんは、1本の木に何個くらいつきますか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "1 本の木から約 60 ～ 70 キロ（みかん 1 個約 100 グラム： 600 ～ 700 個）のみかんを 収穫できるよう調節します"
+    }
+  },
+  {
+    "id": "food-024",
+    "genre": "food",
+    "text": "みかんは{花粉|かふん}が{退化|たいか}しているので、ふつうは{種|たね}がない。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0006/17.html",
+      "title": "みかんは、種から実になるまで何年かかりますか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "みかんは花粉が退化（たいか）しているため、実に種がないのが普通です"
+    }
+  },
+  {
+    "id": "food-025",
+    "genre": "food",
+    "text": "にわとり1羽は、1年間に{約|やく}300{個|こ}の{卵|たまご}を{産|う}む。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0006/22.html",
+      "title": "にわとりは1年間に卵を何個産みますか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "にわとり 1 羽は 1 年間に平均して約 300 個くらい卵を産みます"
+    }
+  },
+  {
+    "id": "food-026",
+    "genre": "food",
+    "text": "{種|たね}なしぶどうの研究は、世界にさきがけて日本で始まった。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0208/04.html",
+      "title": "なぜ種のあるぶどうと種のないぶどうがあるのですか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "種のないぶどうの研究は世界に先がけて日本で始まりました"
+    }
+  },
+  {
+    "id": "food-027",
+    "genre": "food",
+    "text": "こんにゃく100gのうち、97.3gは水。ほとんど水でできている。",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02003_7",
+      "title": "食品成分データベース いも及びでん粉類/こんにゃく/板こんにゃく/精粉こんにゃく",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "kJ 水分 97.3 g"
+    }
+  },
+  {
+    "id": "food-028",
+    "genre": "food",
+    "text": "きゅうり100gのうち、95.4gは水。",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06065_7",
+      "title": "食品成分データベース 野菜類/きゅうり/果実/生",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "kJ 水分 95.4 g"
+    }
+  },
+  {
+    "id": "food-029",
+    "genre": "food",
+    "text": "ジャガイモは、さむい場所でしまっておくほど、あまくなる。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0111/06.html",
+      "title": "ジャガイモを貯蔵（ちょぞう）するとあまくなる理由を教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "これを糖化（とうか）といい、この糖化は、貯蔵温度が低いほど進みます"
+    }
+  },
+  {
+    "id": "food-030",
+    "genre": "food",
+    "text": "あまい{柿|かき}も、もともとはしぶい。とるころに、しぶさが消えている。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0411/01.html",
+      "title": "甘柿と渋柿（しぶがき）の違いについて教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "甘柿はもともとしぶみがありますが、収穫（しゅうかく）するときには タンニンが水溶性から不溶性（ふようせい）に変わるため、しぶみがなくなります"
+    }
+  },
+  {
+    "id": "food-031",
+    "genre": "food",
+    "text": "パプリカは、カラフルで大きなピーマンのなかま。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/sodan/1908/02.html",
+      "title": "パプリカとピーマンの違いについて教えてください。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "パプリカはカラフルで大型のピーマンの一種です"
+    }
+  },
+  {
+    "id": "food-032",
+    "genre": "food",
+    "text": "りんごの「みつ」は、葉から送られた「ソルビトール」が実の中にしみ出したもの。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/heya/sodan/1612/02.html",
+      "title": "蜜入りりんごの蜜は何ですか。",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "葉から送られるソルビトールが細胞の間に染み出して、水浸状になります"
+    }
+  }
+]

@@ -1,0 +1,1845 @@
+[
+  {
+    "id": "mext-food-01088",
+    "name": "ごはん（白いごはん）",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 156,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「うるち米」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01088_7",
+      "title": "食品成分データベース（食品番号 01088）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 156 kcal"
+    }
+  },
+  {
+    "id": "mext-food-01026",
+    "name": "{食|しょく}パン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 248,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「食パン」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01026_7",
+      "title": "食品成分データベース（食品番号 01026）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 248 kcal"
+    }
+  },
+  {
+    "id": "mext-food-01209",
+    "name": "クロワッサン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 406,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「レギュラータイプ」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01209_7",
+      "title": "食品成分データベース（食品番号 01209）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 406 kcal"
+    }
+  },
+  {
+    "id": "mext-food-01148",
+    "name": "ベーグル",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 270,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ベーグル」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01148_7",
+      "title": "食品成分データベース（食品番号 01148）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 270 kcal"
+    }
+  },
+  {
+    "id": "mext-food-01037",
+    "name": "ナン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 257,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ナン」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01037_7",
+      "title": "食品成分データベース（食品番号 01037）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 257 kcal"
+    }
+  },
+  {
+    "id": "mext-food-01039",
+    "name": "ゆでたうどん",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 95,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ゆで」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01039_7",
+      "title": "食品成分データベース（食品番号 01039）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 95 kcal"
+    }
+  },
+  {
+    "id": "mext-food-01048",
+    "name": "ゆでた{中華|ちゅうか}めん",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 133,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ゆで」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01048_7",
+      "title": "食品成分データベース（食品番号 01048）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 133 kcal"
+    }
+  },
+  {
+    "id": "mext-food-01136",
+    "name": "ポップコーン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 472,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ポップコーン」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01136_7",
+      "title": "食品成分データベース（食品番号 01136）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 472 kcal"
+    }
+  },
+  {
+    "id": "mext-food-01137",
+    "name": "コーンフレーク",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 380,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「コーンフレーク」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01137_7",
+      "title": "食品成分データベース（食品番号 01137）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 380 kcal"
+    }
+  },
+  {
+    "id": "mext-food-02017",
+    "name": "じゃがいも",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 59,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02017_7",
+      "title": "食品成分データベース（食品番号 02017）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 59 kcal"
+    }
+  },
+  {
+    "id": "mext-food-02006",
+    "name": "さつまいも",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 126,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02006_7",
+      "title": "食品成分データベース（食品番号 02006）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 126 kcal"
+    }
+  },
+  {
+    "id": "mext-food-03003",
+    "name": "{砂糖|さとう}（{上白糖|じょうはくとう}）",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 391,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「上白糖」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=3_03003_7",
+      "title": "食品成分データベース（食品番号 03003）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 391 kcal"
+    }
+  },
+  {
+    "id": "mext-food-03022",
+    "name": "はちみつ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 329,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「はちみつ」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=3_03022_7",
+      "title": "食品成分データベース（食品番号 03022）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 329 kcal"
+    }
+  },
+  {
+    "id": "mext-food-04046",
+    "name": "{納豆|なっとう}",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 184,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「糸引き納豆」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=4_04046_7",
+      "title": "食品成分データベース（食品番号 04046）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 184 kcal"
+    }
+  },
+  {
+    "id": "mext-food-04032",
+    "name": "{木綿|もめん}どうふ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 73,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「木綿豆腐」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=4_04032_7",
+      "title": "食品成分データベース（食品番号 04032）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 73 kcal"
+    }
+  },
+  {
+    "id": "mext-food-05018",
+    "name": "いりごま",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 605,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「いり」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=5_05018_7",
+      "title": "食品成分データベース（食品番号 05018）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 605 kcal"
+    }
+  },
+  {
+    "id": "mext-food-05035",
+    "name": "ピーナッツ（いったもの）",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 613,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「いり」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=5_05035_7",
+      "title": "食品成分データベース（食品番号 05035）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 613 kcal"
+    }
+  },
+  {
+    "id": "mext-food-05040",
+    "name": "アーモンド（いったもの）",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 608,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「無塩」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=5_05040_7",
+      "title": "食品成分データベース（食品番号 05040）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 608 kcal"
+    }
+  },
+  {
+    "id": "mext-food-05010",
+    "name": "くり",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 147,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=5_05010_7",
+      "title": "食品成分データベース（食品番号 05010）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 147 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06015",
+    "name": "えだまめ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 125,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06015_7",
+      "title": "食品成分データベース（食品番号 06015）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 125 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06048",
+    "name": "かぼちゃ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 78,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06048_7",
+      "title": "食品成分データベース（食品番号 06048）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 78 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06061",
+    "name": "キャベツ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 23,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06061_7",
+      "title": "食品成分データベース（食品番号 06061）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 23 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06065",
+    "name": "きゅうり",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 13,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06065_7",
+      "title": "食品成分データベース（食品番号 06065）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 13 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06153",
+    "name": "たまねぎ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 33,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06153_7",
+      "title": "食品成分データベース（食品番号 06153）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 33 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06182",
+    "name": "トマト",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 20,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06182_7",
+      "title": "食品成分データベース（食品番号 06182）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 20 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06183",
+    "name": "ミニトマト",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 30,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06183_7",
+      "title": "食品成分データベース（食品番号 06183）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 30 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06191",
+    "name": "なす",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 18,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06191_7",
+      "title": "食品成分データベース（食品番号 06191）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 18 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06205",
+    "name": "ゴーヤ（にがうり）",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 15,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06205_7",
+      "title": "食品成分データベース（食品番号 06205）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 15 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06214",
+    "name": "にんじん",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 32,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06214_7",
+      "title": "食品成分データベース（食品番号 06214）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 32 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06134",
+    "name": "だいこん",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 15,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06134_7",
+      "title": "食品成分データベース（食品番号 06134）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 15 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06245",
+    "name": "ピーマン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 20,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06245_7",
+      "title": "食品成分データベース（食品番号 06245）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 20 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06263",
+    "name": "ブロッコリー",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 37,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06263_7",
+      "title": "食品成分データベース（食品番号 06263）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 37 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06267",
+    "name": "ほうれんそう",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 18,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06267_7",
+      "title": "食品成分データベース（食品番号 06267）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 18 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06291",
+    "name": "もやし",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 15,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06291_7",
+      "title": "食品成分データベース（食品番号 06291）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 15 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06312",
+    "name": "レタス",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 11,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06312_7",
+      "title": "食品成分データベース（食品番号 06312）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 11 kcal"
+    }
+  },
+  {
+    "id": "mext-food-06032",
+    "name": "オクラ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 26,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06032_7",
+      "title": "食品成分データベース（食品番号 06032）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 26 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07012",
+    "name": "いちご",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 31,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07012_7",
+      "title": "食品成分データベース（食品番号 07012）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 31 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07027",
+    "name": "みかん",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 49,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07027_7",
+      "title": "食品成分データベース（食品番号 07027）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 49 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07054",
+    "name": "キウイフルーツ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 51,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07054_7",
+      "title": "食品成分データベース（食品番号 07054）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 51 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07077",
+    "name": "すいか",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 41,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07077_7",
+      "title": "食品成分データベース（食品番号 07077）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 41 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07097",
+    "name": "パイナップル",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 54,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07097_7",
+      "title": "食品成分データベース（食品番号 07097）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 54 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07107",
+    "name": "バナナ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 93,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07107_7",
+      "title": "食品成分データベース（食品番号 07107）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 93 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07116",
+    "name": "ぶどう",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 58,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07116_7",
+      "title": "食品成分データベース（食品番号 07116）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 58 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07134",
+    "name": "メロン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 40,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07134_7",
+      "title": "食品成分データベース（食品番号 07134）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 40 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07148",
+    "name": "りんご",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 53,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07148_7",
+      "title": "食品成分データベース（食品番号 07148）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 53 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07136",
+    "name": "もも",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 38,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07136_7",
+      "title": "食品成分データベース（食品番号 07136）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 38 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07088",
+    "name": "なし",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 38,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07088_7",
+      "title": "食品成分データベース（食品番号 07088）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 38 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07049",
+    "name": "かき",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 63,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07049_7",
+      "title": "食品成分データベース（食品番号 07049）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 63 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07006",
+    "name": "アボカド",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 176,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07006_7",
+      "title": "食品成分データベース（食品番号 07006）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 176 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07124",
+    "name": "ブルーベリー",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 48,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07124_7",
+      "title": "食品成分データベース（食品番号 07124）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 48 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07132",
+    "name": "マンゴー",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 68,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07132_7",
+      "title": "食品成分データベース（食品番号 07132）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 68 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07070",
+    "name": "さくらんぼ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 64,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07070_7",
+      "title": "食品成分データベース（食品番号 07070）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 64 kcal"
+    }
+  },
+  {
+    "id": "mext-food-07155",
+    "name": "レモン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 43,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07155_7",
+      "title": "食品成分データベース（食品番号 07155）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 43 kcal"
+    }
+  },
+  {
+    "id": "mext-food-08016",
+    "name": "しめじ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 26,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08016_7",
+      "title": "食品成分データベース（食品番号 08016）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 26 kcal"
+    }
+  },
+  {
+    "id": "mext-food-08001",
+    "name": "えのきたけ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 34,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08001_7",
+      "title": "食品成分データベース（食品番号 08001）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 34 kcal"
+    }
+  },
+  {
+    "id": "mext-food-08025",
+    "name": "エリンギ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 31,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08025_7",
+      "title": "食品成分データベース（食品番号 08025）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 31 kcal"
+    }
+  },
+  {
+    "id": "mext-food-09004",
+    "name": "{焼|や}きのり",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 297,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「焼きのり」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=9_09004_7",
+      "title": "食品成分データベース（食品番号 09004）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 297 kcal"
+    }
+  },
+  {
+    "id": "mext-food-10134",
+    "name": "さけ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 124,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10134_7",
+      "title": "食品成分データベース（食品番号 10134）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 124 kcal"
+    }
+  },
+  {
+    "id": "mext-food-10311",
+    "name": "ほたて",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 66,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10311_7",
+      "title": "食品成分データベース（食品番号 10311）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 66 kcal"
+    }
+  },
+  {
+    "id": "mext-food-10381",
+    "name": "ちくわ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 107,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「焼き竹輪」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10381_7",
+      "title": "食品成分データベース（食品番号 10381）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 107 kcal"
+    }
+  },
+  {
+    "id": "mext-food-11015",
+    "name": "{和牛|わぎゅう}サーロイン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 460,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11015_7",
+      "title": "食品成分データベース（食品番号 11015）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 460 kcal"
+    }
+  },
+  {
+    "id": "mext-food-11123",
+    "name": "ぶたロース",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 248,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11123_7",
+      "title": "食品成分データベース（食品番号 11123）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 248 kcal"
+    }
+  },
+  {
+    "id": "mext-food-11219",
+    "name": "とりむね{肉|にく}",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 133,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11219_7",
+      "title": "食品成分データベース（食品番号 11219）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 133 kcal"
+    }
+  },
+  {
+    "id": "mext-food-11186",
+    "name": "ウインナーソーセージ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 319,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ウインナーソーセージ」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11186_7",
+      "title": "食品成分データベース（食品番号 11186）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 319 kcal"
+    }
+  },
+  {
+    "id": "mext-food-11176",
+    "name": "ロースハム",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 211,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ロースハム」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11176_7",
+      "title": "食品成分データベース（食品番号 11176）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 211 kcal"
+    }
+  },
+  {
+    "id": "mext-food-12004",
+    "name": "たまご",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 142,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「生」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=12_12004_7",
+      "title": "食品成分データベース（食品番号 12004）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 142 kcal"
+    }
+  },
+  {
+    "id": "mext-food-13003",
+    "name": "{牛乳|ぎゅうにゅう}",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 61,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「普通牛乳」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=13_13003_7",
+      "title": "食品成分データベース（食品番号 13003）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 61 kcal"
+    }
+  },
+  {
+    "id": "mext-food-13025",
+    "name": "ヨーグルト（{無糖|むとう}）",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 56,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「全脂無糖」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=13_13025_7",
+      "title": "食品成分データベース（食品番号 13025）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 56 kcal"
+    }
+  },
+  {
+    "id": "mext-food-13040",
+    "name": "チーズ（プロセスチーズ）",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 313,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「プロセスチーズ」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=13_13040_7",
+      "title": "食品成分データベース（食品番号 13040）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 313 kcal"
+    }
+  },
+  {
+    "id": "mext-food-13043",
+    "name": "アイスクリーム",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 178,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「普通脂肪」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=13_13043_7",
+      "title": "食品成分データベース（食品番号 13043）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 178 kcal"
+    }
+  },
+  {
+    "id": "mext-food-14017",
+    "name": "バター",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 700,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「有塩バター」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=14_14017_7",
+      "title": "食品成分データベース（食品番号 14017）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 700 kcal"
+    }
+  },
+  {
+    "id": "mext-food-14001",
+    "name": "オリーブオイル",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 894,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「オリーブ油」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=14_14001_7",
+      "title": "食品成分データベース（食品番号 14001）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 894 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15009",
+    "name": "カステラ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 313,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「カステラ」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15009_7",
+      "title": "食品成分データベース（食品番号 15009）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 313 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15023",
+    "name": "{大福|だいふく}もち",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 223,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「こしあん入り」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15023_7",
+      "title": "食品成分データベース（食品番号 15023）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 223 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15027",
+    "name": "どら{焼|や}き",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 292,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「つぶしあん入り」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15027_7",
+      "title": "食品成分データベース（食品番号 15027）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 292 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15038",
+    "name": "ようかん",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 289,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「練りようかん」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15038_7",
+      "title": "食品成分データベース（食品番号 15038）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 289 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15041",
+    "name": "あめ{玉|だま}",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 385,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「あめ玉」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15041_7",
+      "title": "食品成分データベース（食品番号 15041）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 385 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15132",
+    "name": "メロンパン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 349,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「メロンパン」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15132_7",
+      "title": "食品成分データベース（食品番号 15132）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 349 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15069",
+    "name": "あんパン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 267,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「こしあん入り」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15069_7",
+      "title": "食品成分データベース（食品番号 15069）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 267 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15073",
+    "name": "シュークリーム",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 211,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「シュークリーム」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15073_7",
+      "title": "食品成分データベース（食品番号 15073）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 211 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15170",
+    "name": "いちごのショートケーキ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 314,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「いちご」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15170_7",
+      "title": "食品成分データベース（食品番号 15170）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 314 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15077",
+    "name": "ドーナツ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 379,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「プレーン」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15077_7",
+      "title": "食品成分データベース（食品番号 15077）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 379 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15086",
+    "name": "プリン",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 116,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「カスタードプリン」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15086_7",
+      "title": "食品成分データベース（食品番号 15086）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 116 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15087",
+    "name": "オレンジゼリー",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 80,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「オレンジ」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15087_7",
+      "title": "食品成分データベース（食品番号 15087）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 80 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15097",
+    "name": "ビスケット",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 422,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ハードビスケット」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15097_7",
+      "title": "食品成分データベース（食品番号 15097）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 422 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15103",
+    "name": "ポテトチップス",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 541,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ポテトチップス」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15103_7",
+      "title": "食品成分データベース（食品番号 15103）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 541 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15105",
+    "name": "キャラメル",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 426,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「キャラメル」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15105_7",
+      "title": "食品成分データベース（食品番号 15105）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 426 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15113",
+    "name": "マシュマロ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 324,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「マシュマロ」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15113_7",
+      "title": "食品成分データベース（食品番号 15113）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 324 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15106",
+    "name": "ラムネ（おかし）",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 373,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ラムネ」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15106_7",
+      "title": "食品成分データベース（食品番号 15106）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 373 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15116",
+    "name": "ミルクチョコレート",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 550,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ミルクチョコレート」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15116_7",
+      "title": "食品成分データベース（食品番号 15116）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 550 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15118",
+    "name": "ガム",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 388,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「板ガム」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15118_7",
+      "title": "食品成分データベース（食品番号 15118）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 388 kcal"
+    }
+  },
+  {
+    "id": "mext-food-15035",
+    "name": "{肉|にく}まん",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 242,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「肉まん」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=15_15035_7",
+      "title": "食品成分データベース（食品番号 15035）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 242 kcal"
+    }
+  },
+  {
+    "id": "mext-food-16053",
+    "name": "コーラ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 46,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「コーラ」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16053_7",
+      "title": "食品成分データベース（食品番号 16053）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 46 kcal"
+    }
+  },
+  {
+    "id": "mext-food-16054",
+    "name": "サイダー",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 41,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「サイダー」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16054_7",
+      "title": "食品成分データベース（食品番号 16054）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 41 kcal"
+    }
+  },
+  {
+    "id": "mext-food-17036",
+    "name": "ケチャップ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 116,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「トマトケチャップ」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17036_7",
+      "title": "食品成分データベース（食品番号 17036）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 116 kcal"
+    }
+  },
+  {
+    "id": "mext-food-17042",
+    "name": "マヨネーズ",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 668,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「＜調味料類＞」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17042_7",
+      "title": "食品成分データベース（食品番号 17042）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 668 kcal"
+    }
+  },
+  {
+    "id": "mext-food-16048",
+    "name": "ココア（{粉|こな}）",
+    "kind": "energy",
+    "dim": "100gあたりのエネルギー",
+    "value": 386,
+    "unit": "kcal/100g",
+    "group": "food",
+    "counter": "こ",
+    "approx": false,
+    "note": "成分表の名前は「ピュアココア」",
+    "source": {
+      "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=16_16048_7",
+      "title": "食品成分データベース（食品番号 16048）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "エネルギー 386 kcal"
+    }
+  }
+]

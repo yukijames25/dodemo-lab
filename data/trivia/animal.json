@@ -1,0 +1,386 @@
+[
+  {
+    "id": "animal-001",
+    "genre": "animal",
+    "text": "ジャイアントパンダが竹を食べるとき、頭のてっぺんがベコベコ動く。かむための{筋肉|きんにく}が頭の上までついている。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/giant-panda/index.html",
+      "title": "ジャイアントパンダ | 上野動物園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "あごの動きに合わせてベコベコと動いています"
+    }
+  },
+  {
+    "id": "animal-002",
+    "genre": "animal",
+    "text": "フラミンゴの長い首には、{骨|ほね}が19{個|こ}もならんでいる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/greater-flamingo/index.html",
+      "title": "ヨーロッパフラミンゴ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "首は19個の頸椎からなり"
+    }
+  },
+  {
+    "id": "animal-003",
+    "genre": "animal",
+    "text": "生まれたばかりのアカカンガルーの赤ちゃんは、体長{約|やく}2cm、体重{約|やく}0.8gしかない。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/red-kangaroo/index.html",
+      "title": "アカカンガルー | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "生まれたばかりのこどもの体長は約2cm、体重は約0.8gです"
+    }
+  },
+  {
+    "id": "animal-004",
+    "genre": "animal",
+    "text": "タスマニアデビルは、2km先のにおいもかぎ分けられる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/tasmanian-devil/index.html",
+      "title": "タスマニアデビル | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "2km先のにおいも分かります"
+    }
+  },
+  {
+    "id": "animal-005",
+    "genre": "animal",
+    "text": "{岩|いわ}場にすむ小さなケープハイラックスは、ゾウに近いなかまだと考えられている。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/cape-hyrax/index.html",
+      "title": "ケープハイラックス | 上野動物園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "ゾウに近い仲間だと考えられています"
+    }
+  },
+  {
+    "id": "animal-006",
+    "genre": "animal",
+    "text": "ハヤブサはワシやタカに{似|に}ているけど、じつはインコやオウムに近いなかま。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/inokashira/encyclopedia/peregrine-falcon/index.html",
+      "title": "ハヤブサ | 井の頭自然文化園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "インコやオウムに近い仲間だということがわかりました"
+    }
+  },
+  {
+    "id": "animal-007",
+    "genre": "animal",
+    "text": "モルモットの赤ちゃんは、生まれた日にもう口の中に歯がそろっている。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/inokashira/encyclopedia/domestic-guinea-pig/index.html",
+      "title": "モルモット | 井の頭自然文化園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "生まれた日にすでに口の中に歯がそろい"
+    }
+  },
+  {
+    "id": "animal-008",
+    "genre": "animal",
+    "text": "インドサイの角は一生のびつづけて、{最大|さいだい}で60〜70cmにもなる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/greater-one-horned-rhinoceros/index.html",
+      "title": "インドサイ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "一生伸び続け、最大で60～70cmにもなります"
+    }
+  },
+  {
+    "id": "animal-009",
+    "genre": "animal",
+    "text": "アフリカゾウは、鼻の先でピーナッツ1つぶでもつまむことができる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/african-bush-elephant/index.html",
+      "title": "アフリカゾウ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "ピーナッツ１粒でもつまむことができます"
+    }
+  },
+  {
+    "id": "animal-010",
+    "genre": "animal",
+    "text": "ゾウの足は、かかとまで地面についているように見えて、じつはつま先で歩いている。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/african-bush-elephant/index.html",
+      "title": "アフリカゾウ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "実はつま先で歩いています"
+    }
+  },
+  {
+    "id": "animal-011",
+    "genre": "animal",
+    "text": "ハリモグラは、カモノハシと同じように{卵|たまご}を{産|う}む{哺乳類|ほにゅうるい}。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/short-beaked-echidna/index.html",
+      "title": "ハリモグラ | 上野動物園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "カモノハシとともに卵生の哺乳類として有名で"
+    }
+  },
+  {
+    "id": "animal-012",
+    "genre": "animal",
+    "text": "ハリセンボンという名前だけど、{針|はり}の数はじっさいには{約|やく}400本。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/188.html",
+      "title": "ハリセンボン | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-01",
+      "quote": "実際の針の数は約400本"
+    }
+  },
+  {
+    "id": "animal-013",
+    "genre": "animal",
+    "text": "マンボウは、見かけによらずフグのなかま。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/82.html",
+      "title": "マンボウ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-01",
+      "quote": "見かけによらず、実はフグの仲間です"
+    }
+  },
+  {
+    "id": "animal-014",
+    "genre": "animal",
+    "text": "名前に「タイ」がつく魚は{約|やく}200{種|しゅ}いるけど、本当のタイのなかまは日本に13{種|しゅ}だけ。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/72.html",
+      "title": "マダイ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-01",
+      "quote": "名前に“タイ”とつく種は約200ほどいますが、分類学的にタイ類といえるのは日本に13種です"
+    }
+  },
+  {
+    "id": "animal-015",
+    "genre": "animal",
+    "text": "イガグリガニは、名前に「カニ」とつくけどヤドカリのなかま。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/98.html",
+      "title": "イガグリガニ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-01",
+      "quote": "名前に「カニ」とありますが、ヤドカリの仲間です"
+    }
+  },
+  {
+    "id": "animal-016",
+    "genre": "animal",
+    "text": "コバンザメの{小判|こばん}の形をした{吸盤|きゅうばん}は、{背|せ}びれが{変|か}わったもの。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/149.html",
+      "title": "コバンザメ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-01",
+      "quote": "小判型の吸盤は背ビレが変化したものです"
+    }
+  },
+  {
+    "id": "animal-017",
+    "genre": "animal",
+    "text": "「おしどり{夫婦|ふうふ}」のオシドリは、{繁殖期|はんしょくき}ごとに{別|べつ}の相手とペアになる。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/180.html",
+      "title": "オシドリ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-01",
+      "quote": "繁殖期ごとに別の相手とペアになります"
+    }
+  },
+  {
+    "id": "animal-018",
+    "genre": "animal",
+    "text": "アカハナグマは、名前に「クマ」とつくけどクマのなかまではない。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/187.html",
+      "title": "アカハナグマ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-01",
+      "quote": "クマの仲間ではありません"
+    }
+  },
+  {
+    "id": "animal-019",
+    "genre": "animal",
+    "text": "マダコは、目玉くらいのはばのすき間でも通りぬけられる。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/67.html",
+      "title": "マダコ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-01",
+      "quote": "眼球の幅ほどのすき間を通り抜けることができます"
+    }
+  },
+  {
+    "id": "animal-020",
+    "genre": "animal",
+    "text": "オジサンという魚は、あごのひげで味がわかる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/kasai/encyclopedia/manybar-goatfish/index.html",
+      "title": "オジサン | 葛西臨海水族園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "このひげには人間の舌にある味蕾（みらい）と似た構造があり、ふれたものの味がわかるのです"
+    }
+  },
+  {
+    "id": "animal-021",
+    "genre": "animal",
+    "text": "「オジサン」という名前の魚はいるけど、「オバサン」という名前の魚はいない。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/kasai/encyclopedia/manybar-goatfish/index.html",
+      "title": "オジサン | 葛西臨海水族園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "ちなみに「オバサン」という和名（正式な名前）をもつ魚はいません"
+    }
+  },
+  {
+    "id": "animal-022",
+    "genre": "animal",
+    "text": "はちまきをしたタコの絵。はちまきの所は頭ではなく、じつは{胴|どう}。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/kasai/encyclopedia/common-octopus/index.html",
+      "title": "マダコ | 葛西臨海水族園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "じつははち巻きをしている部分は内臓が詰まっている胴で"
+    }
+  },
+  {
+    "id": "animal-023",
+    "genre": "animal",
+    "text": "タコの{吸盤|きゅうばん}は{脱皮|だっぴ}をして、いつもきれいにしている。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/kasai/encyclopedia/common-octopus/index.html",
+      "title": "マダコ | 葛西臨海水族園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "脱皮をして、接着面を常にきれいにしておくことが大事なのです"
+    }
+  },
+  {
+    "id": "animal-024",
+    "genre": "animal",
+    "text": "オウサマペンギンのくちばしのオレンジ色の部分は、1年に1度はがれて生えかわる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/kasai/encyclopedia/king-penguin/index.html",
+      "title": "オウサマペンギン | 葛西臨海水族園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "１年に１度、この部分の表面がはがれて生え変わります"
+    }
+  },
+  {
+    "id": "animal-025",
+    "genre": "animal",
+    "text": "ミズクラゲの花びらのようなもようは、じつは{胃袋|いぶくろ}と{生殖腺|せいしょくせん}。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/kasai/encyclopedia/moon-jellyfish/index.html",
+      "title": "ミズクラゲ | 葛西臨海水族園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "じつはこの部分はミズクラゲの胃袋と生殖腺（せいしょくせん）です"
+    }
+  },
+  {
+    "id": "animal-026",
+    "genre": "animal",
+    "text": "コアラは1日に19〜20時間、木の上でねたり休んだりしている。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/koala/index.html",
+      "title": "コアラ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "1日19～20時間は木の上で眠ったり休んだりして過ごします"
+    }
+  },
+  {
+    "id": "animal-027",
+    "genre": "animal",
+    "text": "キリンの{舌|した}は45〜50cmもあって、黒っぽい色をしている。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/giraffe/index.html",
+      "title": "キリン | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "舌は、長さが45～50cmあり、黒っぽい色をしています"
+    }
+  },
+  {
+    "id": "animal-028",
+    "genre": "animal",
+    "text": "クモザルのしっぽの先のうらには、{指紋|しもん}のような細かいみぞがある。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/black-handed-spider-monkey/index.html",
+      "title": "ジェフロイクモザル | 上野動物園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "しっぽの先の裏側には毛が生えておらず、しわや指紋のような細かいみぞがあり"
+    }
+  },
+  {
+    "id": "animal-029",
+    "genre": "animal",
+    "text": "サーバルのジャンプは、高さ{最大|さいだい}3.6mにもなる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/serval/index.html",
+      "title": "サーバル | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "高さは最大3.6mにもなります"
+    }
+  },
+  {
+    "id": "animal-030",
+    "genre": "animal",
+    "text": "ウィーディシードラゴンの葉っぱのような部分は、ひれではなく皮ふが{変|か}わったもの。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/kasai/encyclopedia/weedy-seadragon/index.html",
+      "title": "ウィーディシードラゴン | 葛西臨海水族園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "ひれではなく皮ふが変化したものです"
+    }
+  },
+  {
+    "id": "animal-031",
+    "genre": "animal",
+    "text": "アカハライモリのおなかのもようは、どれもちがっていて同じものがない。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/inokashira/encyclopedia/japanese-newt/index.html",
+      "title": "アカハライモリ | 井の頭自然文化園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-01",
+      "quote": "実はこのおなかの模様は、個体ごとにすべて異なっています"
+    }
+  },
+  {
+    "id": "animal-032",
+    "genre": "animal",
+    "text": "タコには{心臓|しんぞう}が3つあって、血は青い。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+      "title": "Octopuses keep surprising us – here are eight examples how",
+      "publisher": "Natural History Museum (London)",
+      "checked": "2026-12-01",
+      "quote": "Octopuses have blue blood, three hearts and a doughnut-shaped brain"
+    }
+  }
+]

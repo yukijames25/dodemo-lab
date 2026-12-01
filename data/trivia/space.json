@@ -1,0 +1,386 @@
+[
+  {
+    "id": "space-001",
+    "genre": "space",
+    "text": "{金星|きんせい}の1日は{約|やく}243日。1年の225日よりも長い。",
+    "source": {
+      "url": "https://science.nasa.gov/venus/venus-facts/",
+      "title": "Venus: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "would be 243 Earth days long — longer even than a Venus year (one trip around the Sun), which takes only 225 Earth days"
+    }
+  },
+  {
+    "id": "space-002",
+    "genre": "space",
+    "text": "{金星|きんせい}では、太陽が西からのぼって東にしずむ。",
+    "source": {
+      "url": "https://science.nasa.gov/venus/venus-facts/",
+      "title": "Venus: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "the Sun would rise in the west and set in the east"
+    }
+  },
+  {
+    "id": "space-003",
+    "genre": "space",
+    "text": "{金星|きんせい}では、日の出から日の入りまで117日もかかる。",
+    "source": {
+      "url": "https://science.nasa.gov/venus/venus-facts/",
+      "title": "Venus: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "sunrise to sunset would take 117 Earth days"
+    }
+  },
+  {
+    "id": "space-004",
+    "genre": "space",
+    "text": "{天王星|てんのうせい}は{横|よこ}だおしで回っていて、ころがるボールのように太陽のまわりを回る。",
+    "source": {
+      "url": "https://science.nasa.gov/uranus/facts/",
+      "title": "Uranus: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "This unique tilt makes Uranus appear to spin sideways, orbiting the Sun like a rolling ball"
+    }
+  },
+  {
+    "id": "space-005",
+    "genre": "space",
+    "text": "{天王星|てんのうせい}では、星の半分が21年も{続|つづ}く{暗|くら}い冬になる。",
+    "source": {
+      "url": "https://science.nasa.gov/uranus/facts/",
+      "title": "Uranus: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "plunging the other half of the planet into a 21-year-long, dark winter"
+    }
+  },
+  {
+    "id": "space-006",
+    "genre": "space",
+    "text": "{天王星|てんのうせい}の{衛星|えいせい}の名前は、シェイクスピアなどのお話の{登場人物|とうじょうじんぶつ}からとっている。",
+    "source": {
+      "url": "https://science.nasa.gov/uranus/facts/",
+      "title": "Uranus: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Uranus' moons are unique in being named for characters from the works of William Shakespeare and Alexander Pope"
+    }
+  },
+  {
+    "id": "space-007",
+    "genre": "space",
+    "text": "{天王星|てんのうせい}を見つけたハーシェルは、イギリスの王さまの名前をつけようとしたけど、だめだった。",
+    "source": {
+      "url": "https://science.nasa.gov/uranus/facts/",
+      "title": "Uranus: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "William Herschel tried unsuccessfully to name his discovery Georgium Sidus after King George III"
+    }
+  },
+  {
+    "id": "space-008",
+    "genre": "space",
+    "text": "{冥王星|めいおうせい}の名前を考えたのは、11{歳|さい}の女の子。",
+    "source": {
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+      "title": "Pluto: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Pluto was named by an 11-year-old girl."
+    }
+  },
+  {
+    "id": "space-009",
+    "genre": "space",
+    "text": "{冥王星|めいおうせい}の{衛星|えいせい}ケルベロスの名前は、{神話|しんわ}に出てくる頭が3つある犬からとった。",
+    "source": {
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+      "title": "Pluto: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Kerberos is named after the three-headed dog of Greek mythology"
+    }
+  },
+  {
+    "id": "space-010",
+    "genre": "space",
+    "text": "{冥王星|めいおうせい}から見ると、{衛星|えいせい}カロンはのぼりもしずみもせず、同じ場所にうかんだまま。",
+    "source": {
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+      "title": "Pluto: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "This means Charon neither rises nor sets, but hovers over the same spot on Pluto's surface"
+    }
+  },
+  {
+    "id": "space-011",
+    "genre": "space",
+    "text": "{水星|すいせい}のある場所では、太陽がのぼって、しずんで、またのぼる。",
+    "source": {
+      "url": "https://science.nasa.gov/mercury/facts/",
+      "title": "Mercury: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "The morning Sun appears to rise briefly, set, and rise again from some parts of the planet's surface"
+    }
+  },
+  {
+    "id": "space-012",
+    "genre": "space",
+    "text": "{海王星|かいおうせい}は、空をさがす前に{計算|けいさん}で{場所|ばしょ}を{予想|よそう}されて見つかった、はじめての{惑星|わくせい}。",
+    "source": {
+      "url": "https://science.nasa.gov/neptune/neptune-facts/",
+      "title": "Neptune: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "the first planet located through mathematical predictions rather than through regular observations of the sky"
+    }
+  },
+  {
+    "id": "space-013",
+    "genre": "space",
+    "text": "{太陽系|たいようけい}の{惑星|わくせい}で、目だけでは見えないのは{海王星|かいおうせい}だけ。",
+    "source": {
+      "url": "https://science.nasa.gov/neptune/neptune-facts/",
+      "title": "Neptune: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Neptune is the only planet in our solar system not visible to the naked eye"
+    }
+  },
+  {
+    "id": "space-014",
+    "genre": "space",
+    "text": "{土星|どせい}の{衛星|えいせい}は274{個|こ}も{確認|かくにん}されている（2025年3月時点）。",
+    "source": {
+      "url": "https://science.nasa.gov/saturn/facts/",
+      "title": "Saturn: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "As of March 2025, Saturn had 274 confirmed moons in its orbit"
+    }
+  },
+  {
+    "id": "space-015",
+    "genre": "space",
+    "text": "{土星|どせい}の{輪|わ}のつぶには、家くらい大きいかたまりもある。",
+    "source": {
+      "url": "https://science.nasa.gov/saturn/facts/",
+      "title": "Saturn: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "The ring particles mostly range from tiny, dust-sized icy grains to chunks as big as a house"
+    }
+  },
+  {
+    "id": "space-016",
+    "genre": "space",
+    "text": "いちばん大きな{惑星|わくせい}の{木星|もくせい}は、1日がいちばん{短|みじか}い。{約|やく}9.9時間で1回転する。",
+    "source": {
+      "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "title": "Jupiter: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "But it has the shortest day in the solar system, taking about 9.9 hours to spin around once on its axis"
+    }
+  },
+  {
+    "id": "space-017",
+    "genre": "space",
+    "text": "{地球|ちきゅう}の{英語|えいご}の名前「アース」は、ただ「{地面|じめん}」という{意味|いみ}。",
+    "source": {
+      "url": "https://science.nasa.gov/earth/facts/",
+      "title": "Earth: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "The name was taken from Old English and Germanic. It simply means \"the ground.\""
+    }
+  },
+  {
+    "id": "space-018",
+    "genre": "space",
+    "text": "月は1年に{約|やく}1インチずつ、{地球|ちきゅう}からはなれている。",
+    "source": {
+      "url": "https://science.nasa.gov/moon/facts/",
+      "title": "Earth's Moon: Facts",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "The Moon is slowly moving away from Earth, getting about an inch farther away each year."
+    }
+  },
+  {
+    "id": "space-019",
+    "genre": "space",
+    "text": "{宇宙|うちゅう}に行くと、{背|せ}がだいたい1〜2センチのびる。{地球|ちきゅう}にもどると元にもどる。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/224.html",
+      "title": "宇宙に行くと背が伸びるって本当ですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA",
+      "checked": "2026-12-01",
+      "quote": "数センチ（だいたい1～2センチ）身長が伸びる、という現象がおこります"
+    }
+  },
+  {
+    "id": "space-020",
+    "genre": "space",
+    "text": "{宇宙服|うちゅうふく}の{手袋|てぶくろ}は{宇宙飛行士|うちゅうひこうし}ひとりずつ用意され、ひとつ{約|やく}220万円もする。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/218.html",
+      "title": "宇宙服の値段はいくらですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA",
+      "checked": "2026-12-01",
+      "quote": "グローブは宇宙飛行士毎に用意され、ひとつ20,000ドル（約220万円）します"
+    }
+  },
+  {
+    "id": "space-021",
+    "genre": "space",
+    "text": "{宇宙|うちゅう}では水が{流|なが}れないので、{宇宙用|うちゅうよう}の{洗面台|せんめんだい}はない。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/179.html",
+      "title": "宇宙ではどうやってお風呂やトイレに入るのですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA",
+      "checked": "2026-12-01",
+      "quote": "無重力状態では水が流れないので、地上のように蛇口の下に手を出して手を洗うことはできません。そのため、宇宙用の洗面台はありません。"
+    }
+  },
+  {
+    "id": "space-022",
+    "genre": "space",
+    "text": "{国際宇宙|こくさいうちゅう}ステーションの{給水器|きゅうすいき}から出るお湯は80度。わざとふっとうさせない。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/9577.html",
+      "title": "ISSでお湯を沸騰させることはできますか | ファン!ファン!JAXA!",
+      "publisher": "JAXA",
+      "checked": "2026-12-01",
+      "quote": "ISS内にあるロシア製の給水器からは80度Cのお湯が出るようになっています"
+    }
+  },
+  {
+    "id": "space-023",
+    "genre": "space",
+    "text": "{国際宇宙|こくさいうちゅう}ステーションでは、{天井|てんじょう}に{照明|しょうめい}、{床|ゆか}に青い線をつけて、上と下を決めている。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/9579.html",
+      "title": "ISSの中ではどうやって上下を区別するのですか | ファン!ファン!JAXA!",
+      "publisher": "JAXA",
+      "checked": "2026-12-01",
+      "quote": "天井側に照明を配置し、床側に青い線を引いています"
+    }
+  },
+  {
+    "id": "space-024",
+    "genre": "space",
+    "text": "「カッパロケット」の名前は{河童|かっぱ}とは{関係|かんけい}ない。ひびきがおもしろいのも{理由|りゆう}のひとつ。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/301.html",
+      "title": "ロケットの名前はどのようにして決まるのですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA",
+      "checked": "2026-12-01",
+      "quote": "「カッパ」という言葉の歯切れの良さと、架空の動物「河童」とは関係はありませんが語感がユーモラスであるということがありました"
+    }
+  },
+  {
+    "id": "space-025",
+    "genre": "space",
+    "text": "日本ではじめての{本格的|ほんかくてき}なロケット{実験|じっけん}「ペンシル」は、上ではなく{水平|すいへい}に{飛|と}ばした。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/304.html",
+      "title": "1955年に実験が行われた「ペンシル・ロケット」は、水平に発射されたそうですが、なぜですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA",
+      "checked": "2026-12-01",
+      "quote": "水平に飛ばして、高速度カメラやオッシロスコープなどを使ってロケットの飛び方を見ようとしたのです"
+    }
+  },
+  {
+    "id": "space-026",
+    "genre": "space",
+    "text": "{観測用|かんそくよう}の大きな{気球|ききゅう}「B500」は、東京ドームの{約|やく}半分の大きさで、{直径|ちょっけい}108メートル。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/107.html",
+      "title": "気球はどのくらいの大きさですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA",
+      "checked": "2026-12-01",
+      "quote": "東京ドームのおよそ半分)で、直径は108mです"
+    }
+  },
+  {
+    "id": "space-027",
+    "genre": "space",
+    "text": "9月12日は「{宇宙|うちゅう}の日」。'92年と9月12日が同じ「九十二」と読める{語呂合|ごろあ}わせでもある。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/313.html",
+      "title": "「宇宙の日」とはどういう日ですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA",
+      "checked": "2026-12-01",
+      "quote": "'92年の読み方と9月12日の読み方は同じ九十二で、日本語の語呂合わせになっています"
+    }
+  },
+  {
+    "id": "space-028",
+    "genre": "space",
+    "text": "うでをのばして五円玉の{穴|あな}から月を見ると、月はちょうど穴にすっぽりおさまる。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a0202.html",
+      "title": "月や太陽が大きく見えるのはなぜ？ | 国立天文台(NAOJ)",
+      "publisher": "国立天文台",
+      "checked": "2026-12-01",
+      "quote": "五円玉を手にもって腕をいっぱいに伸ばし、穴から月を覗くようにして見ると、月がどの高さにある時でも、ちょうど穴の大きさにすっぽりおさまるぐらいに見えると思います"
+    }
+  },
+  {
+    "id": "space-029",
+    "genre": "space",
+    "text": "日本でいちばん早い{初日|はつひ}の出は{南鳥島|みなみとりしま}で、午前5時27分（2012年）。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a0106.html",
+      "title": "初日の出が日本でいちばん早い場所はどこ？ | 国立天文台(NAOJ)",
+      "publisher": "国立天文台",
+      "checked": "2026-12-01",
+      "quote": "日本の国土全体で初日の出がいちばん早い場所は南鳥島（みなみとりしま）で、初日の出の時刻は午前5時27分です"
+    }
+  },
+  {
+    "id": "space-030",
+    "genre": "space",
+    "text": "{織|お}り{姫|ひめ}と{彦星|ひこぼし}は14.4{光年|こうねん}もはなれていて、光の速さでも{約|やく}14年半かかる。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a0309.html",
+      "title": "七夕について教えて | 国立天文台(NAOJ)",
+      "publisher": "国立天文台",
+      "checked": "2026-12-01",
+      "quote": "2つの星の間は、14.4光年ほど離れていて、これは、光のスピードでも約14年半かかってしまう距離で"
+    }
+  },
+  {
+    "id": "space-031",
+    "genre": "space",
+    "text": "2月が28日しかないのは、むかしのローマで2月が1年の{最後|さいご}の月だったから。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a0308.html",
+      "title": "どうして2月だけ28日しかなくて、日数が変わるの？ | 国立天文台(NAOJ)",
+      "publisher": "国立天文台",
+      "checked": "2026-12-01",
+      "quote": "古代ローマで使われていた暦において、現在の2月にあたる月が1年の終わりの月だったためです"
+    }
+  },
+  {
+    "id": "space-032",
+    "genre": "space",
+    "text": "{流|なが}れ星が見えている時間は、たいてい1{秒|びょう}より{短|みじか}い。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a0507.html",
+      "title": "人工衛星は肉眼でも見えるの？ | 国立天文台(NAOJ)",
+      "publisher": "国立天文台",
+      "checked": "2026-12-01",
+      "quote": "流れ星の見えている時間は、たいていの場合1秒以下で、長くても5秒程度ですが"
+    }
+  }
+]

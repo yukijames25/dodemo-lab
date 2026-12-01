@@ -1,0 +1,386 @@
+[
+  {
+    "id": "ride-001",
+    "genre": "ride",
+    "text": "東京スカイツリーの高さ634mは、「む・さ・し」と読めるおぼえやすい数字。",
+    "source": {
+      "url": "https://www.tokyo-skytree.jp/about/spec/",
+      "title": "東京スカイツリーのスペック（高さ634m）",
+      "publisher": "東武タワースカイツリー株式会社",
+      "checked": "2026-12-01",
+      "quote": "この「634=むさし」の響きは日本人にとってなじみ深い言葉"
+    }
+  },
+  {
+    "id": "ride-002",
+    "genre": "ride",
+    "text": "スカイツリーの白は、いちばんうすい{藍染|あいぞめ}の色「{藍白|あいじろ}」がもとになった{特別|とくべつ}な色。",
+    "source": {
+      "url": "https://www.tokyo-skytree.jp/about/design/color/",
+      "title": "カラーデザイン",
+      "publisher": "東武タワースカイツリー株式会社",
+      "checked": "2026-12-01",
+      "quote": "最も薄い藍染の色である「藍白（あいじろ）」をベースにしたオリジナルカラーです"
+    }
+  },
+  {
+    "id": "ride-003",
+    "genre": "ride",
+    "text": "スカイツリーの高さ450mと地上に{時計|とけい}をおいて、時間の進み方のちがいを調べたことがある。",
+    "source": {
+      "url": "https://www.tokyo-skytree.jp/about/study/",
+      "title": "研究拠点としての東京スカイツリー",
+      "publisher": "東武タワースカイツリー株式会社",
+      "checked": "2026-12-01",
+      "quote": "高さ450ｍ地点および地上付近に時間を超高精度で計測できる光格子時計を設置"
+    }
+  },
+  {
+    "id": "ride-004",
+    "genre": "ride",
+    "text": "スカイツリーのまん中にある柱「{心柱|しんばしら}」の中は、{非常階段|ひじょうかいだん}になっている。",
+    "source": {
+      "url": "https://www.tokyo-skytree.jp/about/spec/structure/",
+      "title": "構造設計",
+      "publisher": "東武タワースカイツリー株式会社",
+      "checked": "2026-12-01",
+      "quote": "中央部に建てられる円筒部（鉄筋コンクリート造、内部は非常階段）を指します"
+    }
+  },
+  {
+    "id": "ride-005",
+    "genre": "ride",
+    "text": "スカイツリーの名前の{候補|こうほ}には「ゆめみやぐら」もあった。",
+    "source": {
+      "url": "https://www.tokyo-skytree.jp/about/timeline/",
+      "title": "東京スカイツリーを知る（年表）",
+      "publisher": "東武タワースカイツリー株式会社",
+      "checked": "2026-12-01",
+      "quote": "東京スカイツリー、みらいタワー、ゆめみやぐら、ライジングイーストタワー"
+    }
+  },
+  {
+    "id": "ride-006",
+    "genre": "ride",
+    "text": "スカイツリーのエレベーターは、地上から{天望|てんぼう}デッキまで{約|やく}50秒で着く。",
+    "source": {
+      "url": "https://www.tokyo-skytree.jp/about/outline/",
+      "title": "アウトライン",
+      "publisher": "東武タワースカイツリー株式会社",
+      "checked": "2026-12-01",
+      "quote": "地上～天望デッキ 4基（分速600m、約50秒）"
+    }
+  },
+  {
+    "id": "ride-007",
+    "genre": "ride",
+    "text": "スカイツリーの地下のくいには{節|ふし}があって、スパイクシューズのくつ{底|ぞこ}みたいになっている。",
+    "source": {
+      "url": "https://www.tokyo-skytree.jp/about/spec/structure/",
+      "title": "構造設計",
+      "publisher": "東武タワースカイツリー株式会社",
+      "checked": "2026-12-01",
+      "quote": "この節は、いわば「スパイクシューズの靴底」のようなものです"
+    }
+  },
+  {
+    "id": "ride-008",
+    "genre": "ride",
+    "text": "東京タワーの色は赤ではなく、「インターナショナルオレンジ」と白の2色。",
+    "source": {
+      "url": "https://www.tokyotower.co.jp/plan/towerpedia/",
+      "title": "タワペディア",
+      "publisher": "株式会社TOKYO TOWER",
+      "checked": "2026-12-01",
+      "quote": "厳密にいうと「インターナショナルオレンジ」と「白」の2色です"
+    }
+  },
+  {
+    "id": "ride-009",
+    "genre": "ride",
+    "text": "東京タワーをぬるペンキを18リットル{缶|かん}にして{積|つ}み上げると、タワーの2倍の高さになる。",
+    "source": {
+      "url": "https://www.tokyotower.co.jp/plan/towerpedia/",
+      "title": "タワペディア",
+      "publisher": "株式会社TOKYO TOWER",
+      "checked": "2026-12-01",
+      "quote": "石油缶（18リットル缶）に置き換え、縦に積み重ねると東京タワーの2倍の高さになります"
+    }
+  },
+  {
+    "id": "ride-010",
+    "genre": "ride",
+    "text": "東京タワーの外{階段|かいだん}は{約|やく}600{段|だん}。でも{幼稚園|ようちえん}の子でも15分ほどで上りきる。",
+    "source": {
+      "url": "https://www.tokyotower.co.jp/plan/open_air_stair/",
+      "title": "オープンエア外階段ウォーク",
+      "publisher": "株式会社TOKYO TOWER",
+      "checked": "2026-12-01",
+      "quote": "「600段」！と聞くとちょっとびっくりしてしまうかもしれませんが、幼稚園くらいのお子様でも15分ほどで昇りきってしまいます"
+    }
+  },
+  {
+    "id": "ride-011",
+    "genre": "ride",
+    "text": "東京タワーのライトアップの電気代は、1日{平均|へいきん}21,000円くらい。",
+    "source": {
+      "url": "https://www.tokyotower.co.jp/plan/towerpedia/",
+      "title": "タワペディア",
+      "publisher": "株式会社TOKYO TOWER",
+      "checked": "2026-12-01",
+      "quote": "1日平均で21,000円程度です"
+    }
+  },
+  {
+    "id": "ride-012",
+    "genre": "ride",
+    "text": "東京タワーのキャラ「ノッポン兄弟」は、ずっと10{歳|さい}のふたごで、身長は2m23cm。",
+    "source": {
+      "url": "https://www.tokyotower.co.jp/plan/towerpedia/",
+      "title": "タワペディア",
+      "publisher": "株式会社TOKYO TOWER",
+      "checked": "2026-12-01",
+      "quote": "永遠の10歳（双子の男の子）。身長は2m23cm"
+    }
+  },
+  {
+    "id": "ride-013",
+    "genre": "ride",
+    "text": "東京ドームの屋根は空気で{支|ささ}えている。中の{気圧|きあつ}は外より0.3%高い。",
+    "source": {
+      "url": "https://www.tokyo-dome.co.jp/dome/about",
+      "title": "東京ドームとは",
+      "publisher": "株式会社東京ドーム",
+      "checked": "2026-12-01",
+      "quote": "ドーム内の気圧を外より0.3％高くすることで屋根を支えています"
+    }
+  },
+  {
+    "id": "ride-014",
+    "genre": "ride",
+    "text": "東京ドームの屋根の高さは、王{貞治|さだはる}さんたちのホームランの{軌道|きどう}を調べて決めた。",
+    "source": {
+      "url": "https://www.tokyo-dome.co.jp/dome/about",
+      "title": "東京ドームとは",
+      "publisher": "株式会社東京ドーム",
+      "checked": "2026-12-01",
+      "quote": "王貞治さんなどのホームランの軌道を解析して決められました"
+    }
+  },
+  {
+    "id": "ride-015",
+    "genre": "ride",
+    "text": "東京ドームの屋根のまくは、太陽の光を{約|やく}5%通す。",
+    "source": {
+      "url": "https://www.tokyo-dome.co.jp/dome/about",
+      "title": "東京ドームとは",
+      "publisher": "株式会社東京ドーム",
+      "checked": "2026-12-01",
+      "quote": "太陽光の光を約5%を透過します"
+    }
+  },
+  {
+    "id": "ride-016",
+    "genre": "ride",
+    "text": "東京ドームの屋根は、となりの庭園の植物に日が当たるように、庭園{側|がわ}だけかたむいている。",
+    "source": {
+      "url": "https://www.tokyo-dome.co.jp/dome/about",
+      "title": "東京ドームとは",
+      "publisher": "株式会社東京ドーム",
+      "checked": "2026-12-01",
+      "quote": "屋根が庭園側だけ傾いています"
+    }
+  },
+  {
+    "id": "ride-017",
+    "genre": "ride",
+    "text": "東京ドームの出入口には、回転ドアが54か所もある。",
+    "source": {
+      "url": "https://www.tokyo-dome.co.jp/dome/about/facility",
+      "title": "東京ドームの設備・演出",
+      "publisher": "株式会社東京ドーム",
+      "checked": "2026-12-01",
+      "quote": "出入口には回転ドア（計54ケ所）"
+    }
+  },
+  {
+    "id": "ride-018",
+    "genre": "ride",
+    "text": "東京ドームのマウンドは、コンサートのときは{機械|きかい}で下げてしまっておく。",
+    "source": {
+      "url": "https://www.tokyo-dome.co.jp/dome/about",
+      "title": "東京ドームとは",
+      "publisher": "株式会社東京ドーム",
+      "checked": "2026-12-01",
+      "quote": "機械でマウンド自体を下げて格納しています"
+    }
+  },
+  {
+    "id": "ride-019",
+    "genre": "ride",
+    "text": "1955年の「ペンシル・ロケット」の{実験|じっけん}では、ロケットを横向きに{発射|はっしゃ}した。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/304.html",
+      "title": "1955年に実験が行われた「ペンシル・ロケット」は、水平に発射されたそうですが、なぜですか？",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "1955年に実験が行われた「ペンシル・ロケット」は、水平に発射された"
+    }
+  },
+  {
+    "id": "ride-020",
+    "genre": "ride",
+    "text": "空港の{滑走路|かっそうろ}の数字は方角。北が36、東が09、南が18、西が27。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/346.html",
+      "title": "滑走路に書かれている数字は何を意味しているのですか？",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "真北を36として時計回りに方角で数字を示しています。東は09、南は18、西は27"
+    }
+  },
+  {
+    "id": "ride-021",
+    "genre": "ride",
+    "text": "{大型|おおがた}の{旅客機|りょかっき}1{機|き}は{約|やく}180{億|おく}円。{新幹線|しんかんせん}68両分のねだん。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/347.html",
+      "title": "飛行機の値段はいくらぐらいですか？",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "大型旅客機だと約180億円。 新幹線にたとえると、68両分の値段になります"
+    }
+  },
+  {
+    "id": "ride-022",
+    "genre": "ride",
+    "text": "{飛行機|ひこうき}の{窓|まど}が小さいのは、大きくすると{機体|きたい}が重くなって{飛|と}べなくなるから。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/344.html",
+      "title": "飛行機の窓はどうして小さいのですか？",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "機体が重くなって飛べなくなってしまうのです"
+    }
+  },
+  {
+    "id": "ride-023",
+    "genre": "ride",
+    "text": "{観測|かんそく}用の大きな{気球|ききゅう}は{直径|ちょっけい}108m。{体積|たいせき}は東京ドームの半分くらい。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/107.html",
+      "title": "気球はどのくらいの大きさですか？",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "東京ドームのおよそ半分)で、直径は108mです"
+    }
+  },
+  {
+    "id": "ride-024",
+    "genre": "ride",
+    "text": "{気球|ききゅう}で53.7kmの高さまで上がった世界{記録|きろく}は、2013年に日本の研究所が出した。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/108.html",
+      "title": "最高でどのくらいの高度まで到達できますか？",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "世界最高記録は53.7kmで、 宇宙科学研究所が2013年9月に膜厚2.8μmのポリエチレン気球を用いて達成しました"
+    }
+  },
+  {
+    "id": "ride-025",
+    "genre": "ride",
+    "text": "深海をしらべる「しんかい6500」は{浮|う}くように作られていて、おもりを{積|つ}んでもぐる。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/shinkai6500/system/",
+      "title": "システム（有人潜水調査船「しんかい6500」）",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "この浮くように造られた潜水船に「おもり（バラスト）」を積むことで潜航します"
+    }
+  },
+  {
+    "id": "ride-026",
+    "genre": "ride",
+    "text": "しんかい6500の{浮|う}きは、中が空っぽの、とても小さなガラスの玉をかためて作ってある。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/shinkai6500/system/",
+      "title": "システム（有人潜水調査船「しんかい6500」）",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "100ミクロン以下の中が空洞の小さなガラス球"
+    }
+  },
+  {
+    "id": "ride-027",
+    "genre": "ride",
+    "text": "しんかい6500が深さ6500mまでもぐるには、{約|やく}2時間30分かかる。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/shinkai6500/system/",
+      "title": "システム（有人潜水調査船「しんかい6500」）",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "最深6500mに潜航する際には約2時間30分かかります"
+    }
+  },
+  {
+    "id": "ride-028",
+    "genre": "ride",
+    "text": "しんかい6500のライトは、1つで車の強いヘッドライト3〜4{個|こ}分の明るさ。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/shinkai6500/system/",
+      "title": "システム（有人潜水調査船「しんかい6500」）",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "投光器は1灯で自動車の強力なヘッドライト3～4個分の明るさがあります"
+    }
+  },
+  {
+    "id": "ride-029",
+    "genre": "ride",
+    "text": "{超電導|ちょうでんどう}リニアは、人を乗せて時速603kmで走ったことがある。",
+    "source": {
+      "url": "https://www.mlit.go.jp/page/kanbo01_hy_004586.html",
+      "title": "国土交通省Q&A（鉄道）",
+      "publisher": "国土交通省",
+      "checked": "2026-12-01",
+      "quote": "時速６０３kmという有人走行での最高速度を達成"
+    }
+  },
+  {
+    "id": "ride-030",
+    "genre": "ride",
+    "text": "線路にしいてある石は「バラスト」。電車のゆれを少なくするクッションの役目をしている。",
+    "source": {
+      "url": "https://www.mlit.go.jp/page/kanbo01_hy_004586.html",
+      "title": "国土交通省Q&A（鉄道）",
+      "publisher": "国土交通省",
+      "checked": "2026-12-01",
+      "quote": "鉄道の線路に敷く石のことを「バラスト」といいます"
+    }
+  },
+  {
+    "id": "ride-031",
+    "genre": "ride",
+    "text": "長さ361mの{大型|おおがた}クルーズ船は、東京タワーを横にしたよりも長い。",
+    "source": {
+      "url": "https://www.mlit.go.jp/page/kanbo01_hy_004524.html",
+      "title": "国土交通省Q&A（港湾）",
+      "publisher": "国土交通省",
+      "checked": "2026-12-01",
+      "quote": "船の長さは３６１ｍで、東京タワーを横にした長さを超えるものもあります"
+    }
+  },
+  {
+    "id": "ride-032",
+    "genre": "ride",
+    "text": "{国際宇宙|こくさいうちゅう}ステーションは24時間で地球を16{周|しゅう}。1日に16回も日の出がある。",
+    "source": {
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "title": "International Space Station Facts and Figures",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "In 24 hours, the space station makes 16 orbits of Earth, traveling through 16 sunrises and sunsets."
+    }
+  }
+]
