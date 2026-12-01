@@ -1,0 +1,16 @@
+このフォルダのイラストは「いらすとや」（https://www.irasutoya.com/ 作者：みふねたかし）のものです。
+いらすとやの利用規約（https://www.irasutoya.com/p/terms.html）にしたがって、サイトのデザインの一部として使っています。
+これらの画像はリポジトリの MIT ライセンスの対象外です。画像だけを取り出して素材として再配布することはできません。
+
+使っている素材（14点）：
+- いろいろな表情の博士のイラスト（https://www.irasutoya.com/2020/09/blog-post_4.html）
+- 実験に失敗した博士のイラスト（https://www.irasutoya.com/2019/05/blog-post_73.html）
+- ゾウの顔のイラスト（https://www.irasutoya.com/2015/01/blog-post_21.html）
+- 梅干しのおにぎり・おむすびのイラスト（https://www.irasutoya.com/2014/04/blog-post_3335.html）
+- 力こぶのイラスト（https://www.irasutoya.com/2013/06/blog-post_861.html）
+- 土星のイラスト（惑星）（https://www.irasutoya.com/2013/07/blog-post_20.html）
+- いろいろな新幹線のイラスト（https://www.irasutoya.com/2014/01/blog-post_15.html）
+- いろいろな辞典・辞書のイラスト（https://www.irasutoya.com/2015/11/blog-post_844.html）
+- いろいろな状態の天秤のイラスト（https://www.irasutoya.com/2020/09/blog-post_346.html）
+- いろいろな三角フラスコのイラスト（https://www.irasutoya.com/2020/01/blog-post_22.html）
+- いろいろな爆発のイラスト（https://www.irasutoya.com/2016/10/blog-post_373.html）

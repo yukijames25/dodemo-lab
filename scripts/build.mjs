@@ -6,6 +6,7 @@ import { mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync }
 import { join, relative } from "node:path";
 import { loadMaterials, loadTrivia, ROOT, strip } from "./lib/load-data.mjs";
 import { genrePage, sitemap, triviaPage } from "./lib/pages.mjs";
+import { addPhraseBreaks } from "./lib/phrase.mjs";
 import { GENRES, genrePath, triviaPath } from "../docs/js/shared.js";
 import { validateComparisons, validateMaterials, validateTrivia } from "./validate.mjs";
 
@@ -21,6 +22,21 @@ if (errors.length) {
 
 const SITE = join(ROOT, "docs");
 
+// 画面に出す文は、文節の切れ目でだけ改行するように印をつける（data/ の元ファイルはそのまま）
+const shownTrivia = trivia.map((t) => ({ ...t, text: addPhraseBreaks(t.text) }));
+const shownMaterials = materials.map((m) => ({
+  ...m, name: addPhraseBreaks(m.name), dim: addPhraseBreaks(m.dim), note: addPhraseBreaks(m.note ?? ""),
+}));
+
+// ---- フォントに入っていない文字がないか（雑学をふやしたら python3 scripts/make-font.py）
+const charset = new Set(readFileSync(join(SITE, "fonts", "charset.txt"), "utf8"));
+const shown = [...trivia.map((t) => t.text), ...materials.flatMap((m) => [m.name, m.dim, m.note ?? ""])].join("");
+const missing = [...new Set([...shown.replace(/[{}|]/g, "")])].filter((c) => !charset.has(c));
+if (missing.length) {
+  console.error(`フォントに入っていない文字があります: ${missing.join("")}\n→ python3 scripts/make-font.py を動かしてから、もう一度 build してください。`);
+  process.exit(1);
+}
+
 // ---- 検索エンジン向けの静的ページ（手書き雑学1こずつ＋ジャンル一覧）
 // 公開URL（package.json の homepage。SITE_URL で上書きできる）があるときは、絶対URLが必要な
 // canonical・sitemap.xml・robots.txt も作る。SITE_URL="" にすると作らない。
@@ -33,7 +49,7 @@ for (const dir of ["r", "g"]) {
 }
 const pagePaths = [];
 for (const genre of Object.keys(GENRES)) {
-  const items = trivia.filter((t) => t.genre === genre);
+  const items = shownTrivia.filter((t) => t.genre === genre);
   if (items.length === 0) continue;
   items.forEach((t, i) => {
     writeFileSync(join(SITE, triviaPath(t.id)), triviaPage(t, { prev: items[i - 1], next: items[i + 1], siteUrl }));
@@ -50,8 +66,8 @@ if (siteUrl) {
 }
 
 const data = {
-  trivia: trivia.map(strip),
-  materials: materials.map(strip),
+  trivia: shownTrivia.map(strip),
+  materials: shownMaterials.map(strip),
   pairCount: comp.total,
 };
 writeFileSync(join(SITE, "data.json"), JSON.stringify(data));
@@ -65,7 +81,7 @@ function walk(dir) {
 }
 const files = walk(SITE)
   .map((p) => relative(SITE, p).split("\\").join("/"))
-  .filter((f) => !["sw.js", "CNAME", "sitemap.xml", "robots.txt"].includes(f) && !f.startsWith("."))
+  .filter((f) => !["sw.js", "CNAME", "sitemap.xml", "robots.txt"].includes(f) && !f.startsWith(".") && !f.endsWith(".txt"))
   .sort();
 const hash = createHash("sha256");
 for (const f of files) hash.update(f).update(readFileSync(join(SITE, f)));

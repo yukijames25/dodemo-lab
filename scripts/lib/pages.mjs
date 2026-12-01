@@ -1,7 +1,7 @@
 // 検索エンジン向けの静的ページを作る。
 // JS で雑学を出すトップページは、検索エンジンからは中身が見えないので、
 // 手書き雑学を1こずつ HTML に書き出し、ジャンルごとの一覧からリンクする。
-import { esc, GENRES, genrePath, plain, reportNo, ruby, triviaPath } from "../../docs/js/shared.js";
+import { conclusion, esc, GENRES, genrePath, plain, reportNo, ruby, triviaPath } from "../../docs/js/shared.js";
 
 const SITE_NAME = "どうでもいい研究所";
 
@@ -15,7 +15,7 @@ function layout({ title, description, path, siteUrl, body, ogType = "article" })
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<meta name="theme-color" content="#ffd23f">
+<meta name="theme-color" content="#18b5a4">
 ${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n` : ""}<meta property="og:type" content="${ogType}">
 <meta property="og:site_name" content="${SITE_NAME}">
 <meta property="og:title" content="${esc(title)}">
@@ -24,18 +24,22 @@ ${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n` : ""}<meta pro
 ${canonical ? `<meta property="og:url" content="${esc(canonical)}">\n` : ""}<meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/mplus-rounded-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="static-page">
+<div class="page">
 <header class="site-head small-head">
-  <p class="logo"><a href="../"><span class="logo-sub">ためにならない</span>どうでもいい<ruby>研究所<rt>けんきゅうじょ</rt></ruby></a></p>
+  <p class="logo"><a href="../"><span class="logo-main phrase">どうでもいい<wbr><ruby>研究所<rt>けんきゅうじょ</rt></ruby></span></a></p>
 </header>
 <main>
 ${body}
 </main>
 <footer class="site-foot">
-  <p>ぜんぶの雑学に<ruby>出典<rt>しゅってん</rt></ruby>があります。生成AIは使っていません。</p>
+  <p class="phrase">ぜんぶの雑学に<wbr><ruby>出典<rt>しゅってん</rt></ruby>があります。<wbr>生成AIは<wbr>使っていません。</p>
+  <p class="credit phrase">イラスト：<a href="https://www.irasutoya.com/">いらすとや</a>／<wbr>文字：M PLUS Rounded 1c</p>
 </footer>
+</div>
 </body>
 </html>
 `;
@@ -56,25 +60,26 @@ export function triviaPage(t, { prev, next, siteUrl }) {
   <article class="card page-card">
     <header class="card-head">
       <span class="card-no">研究報告 No.${no}</span>
-      <span class="card-genre">${esc(g.label)}</span>
+      <span class="card-genre"><img src="../${g.icon}" alt="" width="20" height="20">${esc(g.label)}</span>
     </header>
-    <div class="card-body"><h1 class="fact">${ruby(t.text)}</h1></div>
-    <div class="stamp" aria-label="出典確認済"><span class="stamp-top">出典</span><span class="stamp-main">確認済</span></div>
+    <div class="card-body"><h1 class="fact phrase">${ruby(t.text)}</h1>
+      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(t.id))}</p></div>
+    <div class="stamp" id="stamp" aria-label="出典確認済"><span class="stamp-top">出典</span><span class="stamp-main">確認済</span></div>
     <footer class="card-refs">
       <h2 class="refs-title"><ruby>参考文献<rt>さんこうぶんけん</rt></ruby></h2>
       ${refsHtml(t.source)}
-      <blockquote class="quote" cite="${esc(t.source.url)}">出典の原文：「${esc(t.source.quote)}」</blockquote>
+      <blockquote class="quote" cite="${esc(t.source.url)}">出典の原文：<wbr>「${esc(t.source.quote)}」</blockquote>
       <p class="card-brand">どうでもいい研究所</p>
     </footer>
   </article>
-  <p class="cta"><a class="lever lever-link" href="../"><span class="lever-knob" aria-hidden="true"></span><span class="lever-label">レバーをひいて、ほかの雑学を見る</span></a></p>
+  <p class="cta"><a class="lever lever-link" href="../"><span class="lever-knob" aria-hidden="true"></span><span class="lever-label">ほかの雑学も見る！</span></a></p>
   <nav class="page-nav" aria-label="となりの研究報告">
     ${prev ? `<a rel="prev" href="../${triviaPath(prev.id)}">← ${esc(short(plain(prev.text)))}</a>` : "<span></span>"}
     ${next ? `<a rel="next" href="../${triviaPath(next.id)}">${esc(short(plain(next.text)))} →</a>` : "<span></span>"}
   </nav>
-  <p class="back"><a href="../${genrePath(t.genre)}">${esc(g.label)}の研究報告いちらんへ</a></p>`;
+  <p class="back phrase"><a href="../${genrePath(t.genre)}">${esc(g.label)}の<wbr>研究報告いちらんへ</a></p>`;
   return layout({
-    title: `${short(text, 40)}｜${g.label}の雑学｜${SITE_NAME}`,
+    title: `${short(text, 40)}｜${plain(g.label)}の雑学｜${SITE_NAME}`,
     description: `${text}（出典：${t.source.publisher}）どうでもいい研究所の研究報告 No.${no}。`,
     path: triviaPath(t.id),
     siteUrl,
@@ -87,20 +92,20 @@ export function genrePage(genre, items, { siteUrl }) {
   const g = GENRES[genre];
   const others = Object.entries(GENRES)
     .filter(([k]) => k !== genre)
-    .map(([k, v]) => `<a href="../${genrePath(k)}">${v.icon} ${esc(v.label)}</a>`)
+    .map(([k, v]) => `<li><a href="../${genrePath(k)}"><img src="../${v.icon}" alt="" width="40" height="40">${esc(v.label)}</a></li>`)
     .join(" ");
   const body = `
   <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › ${esc(g.label)}</nav>
-  <h1 class="page-title">${g.icon} ${esc(g.label)}の どうでもいい雑学 <small>${items.length}こ</small></h1>
-  <p class="page-lead">ぜんぶ出典つき。タップすると研究報告と参考文献が見られます。</p>
-  <ol class="genre-list">
+  <h1 class="page-title"><img src="../${g.icon}" alt="" width="48" height="48"><span class="phrase">${esc(g.label)}の<wbr>どうでもいい雑学<wbr> <small>${items.length}こ</small></span></h1>
+  <p class="page-lead phrase">ぜんぶ<wbr>出典つき。<wbr>タップすると、<wbr>研究報告と<wbr>参考文献が<wbr>見られます。</p>
+  <ol class="genre-list phrase">
     ${items.map((t) => `<li><a href="../${triviaPath(t.id)}">${ruby(t.text)}</a></li>`).join("\n    ")}
   </ol>
-  <p class="cta"><a class="lever lever-link" href="../"><span class="lever-knob" aria-hidden="true"></span><span class="lever-label">レバーをひいて、ランダムに見る</span></a></p>
-  <nav class="other-genres" aria-label="ほかのジャンル">${others}</nav>`;
+  <p class="cta"><a class="lever lever-link" href="../"><span class="lever-knob" aria-hidden="true"></span><span class="lever-label">ランダムに見る！</span></a></p>
+  <nav class="genre-nav" aria-label="ほかのジャンル"><h2>ほかの<wbr>ジャンル</h2><ul>${others}</ul></nav>`;
   return layout({
-    title: `${g.label}の どうでもいい雑学 ${items.length}こ｜${SITE_NAME}`,
-    description: `${g.label}の「へぇ〜、でもどうでもいい！」雑学を${items.length}こ。ぜんぶ出典つき。たとえば「${plain(items[0].text)}」`,
+    title: `${plain(g.label)}の どうでもいい雑学 ${items.length}こ｜${SITE_NAME}`,
+    description: `${plain(g.label)}の「へぇ〜、でもどうでもいい！」雑学を${items.length}こ。ぜんぶ出典つき。たとえば「${plain(items[0].text)}」`,
     path: genrePath(genre),
     siteUrl,
     body,

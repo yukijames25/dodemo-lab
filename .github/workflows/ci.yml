@@ -12,6 +12,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: 道具を入れる（BudouX）
+        run: npm ci
       - name: 検証（出典なし・伝聞・比べっこの数字）
         run: npm run validate
       - name: 単体テスト

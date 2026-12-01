@@ -1,18 +1,32 @@
 // どうでもいい研究所 — 画面のうごき
+// 演出はブラウザの Web Animations API だけで作る（ライブラリなし）。点滅は使わない。
 import { randomComparison } from "./compare.js";
-import { GENRES as BASE_GENRES, esc, plain, reportNo, ruby, triviaPath } from "./shared.js";
+import { GENRES as BASE_GENRES, conclusion, esc, plain, reportNo, ruby, triviaPath } from "./shared.js";
 
-const GENRES = { ...BASE_GENRES, compare: { label: "比べっこ", icon: "⚖️" } };
+const GENRES = { ...BASE_GENRES, compare: { label: "比べっこ", icon: "img/compare.webp" } };
 const KIND_LABEL = { length: "長さ", mass: "重さ", speed: "速さ", area: "広さ", energy: "エネルギー" };
 const COMPARE_SHARE = 0.4; // 比べっこを出す割合
+// 博士のセリフ。1行に入らないときに変な所で切れないよう、改行の位置を決めておく（\n）
 const SAYINGS = [
-  "うむ、じつにどうでもいい！", "けほっ…また失敗…いや、成功だ！", "これは学会で発表せねば（しない）。",
-  "テストには出ないぞ。", "ふむ、明日だれかに話したまえ。", "すすけたが、出典はたしかだ。",
+  "うむ！\n実にどうでもいい！", "けほっ…\nまた失敗…いや、成功だ！", "これは学会で\n発表せねば。（しない）",
+  "テストには\n出ないぞ。", "ふむ。明日だれかに\n話したまえ。", "すすけたが、\n出典はたしかだ。",
+  "見たまえ！\nこの役に立たなさ！",
 ];
+// 博士の顔（いらすとや）
+const FACES = { idle: "img/hakase-smile.webp", hmm: "img/hakase-hmm.webp", fail: "img/hakase-fail.webp", laugh: "img/hakase-laugh.webp", cry: "img/hakase-cry.webp" };
+const REEL_H = 64; // .reel-item の高さ（CSS と同じ）
 
 const $ = (id) => document.getElementById(id);
 const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const pick = (a) => a[Math.floor(Math.random() * a.length)];
+const rand = (min, max) => min + Math.random() * (max - min);
+/** アニメーションを動かして、終わるまで待つ */
+const play = (el, frames, opts) => el.animate(frames, { fill: "both", ...opts }).finished.catch(() => {});
+
+// ゆっくり → ぴたっ と止まる（少し行きすぎて戻る）
+const EASE_BACK = "cubic-bezier(.34,1.56,.64,1)";
+const EASE_OUT = "cubic-bezier(.22,1,.36,1)";
 
 let data = null;
 let deck = [];
@@ -38,52 +52,65 @@ function nextResult() {
 }
 
 // ---- スロット
+const iconHtml = (src) => `<img src="${esc(src)}" alt="" width="44" height="44">`;
 function fillReel(el, items) {
-  el.innerHTML = items.map((x) => `<div class="reel-item${x.icon ? " icon" : ""}">${x.html}</div>`).join("");
+  el.innerHTML = items.map((x) => `<div class="reel-item"><span>${x}</span></div>`).join("");
 }
 function randomIcons(n) {
-  const icons = Object.values(GENRES).map((g) => g.icon);
-  return Array.from({ length: n }, () => ({ icon: true, html: icons[Math.floor(Math.random() * icons.length)] }));
-}
-function startReels() {
-  for (let i = 0; i < 3; i++) {
-    const strip = $(`reel${i}`);
-    const seq = randomIcons(6);
-    fillReel(strip, [...seq, ...seq]); // 2回くり返すと、すき間なく回る
-    strip.parentElement.classList.add("spinning");
-  }
+  const icons = Object.values(GENRES).map((g) => iconHtml(g.icon));
+  return Array.from({ length: n }, () => pick(icons));
 }
 function finalReelItems(r) {
   if (r.type === "compare") {
     const [a, b] = r.details;
-    return [{ html: ruby(a.name) }, { icon: true, html: GENRES.compare.icon }, { html: ruby(b.name) }];
+    return [ruby(a.name), iconHtml(GENRES.compare.icon), ruby(b.name)];
   }
   const g = GENRES[r.genre];
-  return [{ icon: true, html: g.icon }, { html: esc(g.label) }, { icon: true, html: g.icon }];
+  return [iconHtml(g.icon), esc(g.label), iconHtml(g.icon)];
 }
-function stopReel(i, item) {
-  const strip = $(`reel${i}`);
-  strip.parentElement.classList.remove("spinning");
-  fillReel(strip, [item]);
+
+/** リールを回して、i 番目を順番に止める */
+async function spinReels(finals) {
+  const spins = [0, 1, 2].map((i) => {
+    const strip = $(`reel${i}`);
+    const seq = randomIcons(8);
+    fillReel(strip, [...seq, ...seq]); // 2回くり返すと、すき間なく回る
+    strip.parentElement.classList.add("spinning");
+    return strip.animate(
+      [{ transform: "translateY(0)" }, { transform: `translateY(-${REEL_H * 8}px)` }],
+      { duration: 420, iterations: Infinity, easing: "linear" },
+    );
+  });
+  for (let i = 0; i < 3; i++) {
+    await wait(i === 0 ? 650 : 320);
+    spins[i].cancel();
+    const strip = $(`reel${i}`);
+    strip.parentElement.classList.remove("spinning");
+    fillReel(strip, [finals[i]]);
+    play(strip, [{ transform: `translateY(-${REEL_H * 0.6}px)` }, { transform: "translateY(0)" }], { duration: 380, easing: EASE_BACK });
+  }
 }
 
 // ---- 報告書カード
 function renderCard(r) {
   $("card").classList.remove("empty");
   $("card-no").textContent = `研究報告 No.${reportNo(r.key)}`;
-  $("card-genre").textContent =
-    r.type === "compare" ? `比べっこ・${KIND_LABEL[r.kind]}` : GENRES[r.genre].label;
+  const g = GENRES[r.genre];
+  const label = r.type === "compare" ? `比べっこ・${KIND_LABEL[r.kind]}` : g.label;
+  $("card-genre").innerHTML = `<img src="${esc(g.icon)}" alt="" width="20" height="20">${esc(label)}`;
   if (r.type === "compare") {
     $("card-body").innerHTML = `
-      <p class="lead">${ruby(r.lead)}</p>
-      <p><span class="punch">${ruby(r.punch)}</span></p>
-      <ul class="detail">
-        ${r.details.map((d) => `<li>${ruby(d.name)}の${ruby(d.dim)}：<span class="v">${esc(d.value)}</span>${
+      <p class="lead phrase">${ruby(r.lead)}</p>
+      <p class="punch-wrap phrase"><span class="punch">${ruby(r.punch)}</span></p>
+      <ul class="detail phrase">
+        ${r.details.map((d) => `<li>${ruby(d.name)}の\u200B${ruby(d.dim)}：\u200B<span class="v">${esc(d.value)}</span>${
           d.note ? `<span class="note">（${ruby(d.note)}）</span>` : ""}</li>`).join("")}
-        <li class="note">※ わり算して、まるめた数です${r.approx ? "（数に幅があるので、ざっくりまるめ）" : ""}。</li>
-      </ul>`;
+        <li class="note">※ わり算して、\u200Bまるめた数です${r.approx ? "\u200B（数に幅があるので、\u200Bざっくりまるめ）" : ""}。</li>
+      </ul>
+      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(r.key))}</p>`;
   } else {
-    $("card-body").innerHTML = `<p class="fact">${ruby(r.text)}</p>`;
+    $("card-body").innerHTML = `<p class="fact phrase">${ruby(r.text)}</p>
+      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(r.key))}</p>`;
   }
   const seen = new Set();
   $("refs").innerHTML = r.sources
@@ -98,45 +125,200 @@ function shareText(r) {
   return `【研究報告 No.${reportNo(r.key)}】${body}\n出典：${r.sources.map((s) => s.publisher).join("・")}\n#どうでもいい研究所`;
 }
 
+// ---- 演出のパーツ
+function say(text) {
+  const el = $("hakase-say");
+  el.innerHTML = esc(text).replace(/\n/g, "<br>");
+  if (!reduceMotion()) play(el, [{ transform: "scale(.92)", opacity: 0.4 }, { transform: "scale(1)", opacity: 1 }], { duration: 260, easing: EASE_BACK });
+}
+
+function shakeFlask(flask) {
+  flask.classList.add("boil");
+  return play(flask, [
+    { transform: "rotate(0) scale(1)" },
+    { transform: "rotate(-7deg) scale(1.02, .98)" }, { transform: "rotate(7deg) scale(.98, 1.03)" },
+    { transform: "rotate(-9deg) scale(1.04, .96)" }, { transform: "rotate(9deg) scale(.97, 1.05)" },
+    { transform: "rotate(-11deg) scale(1.06, .94)" }, { transform: "rotate(11deg) scale(.95, 1.08)" },
+    { transform: "rotate(0) scale(1.18, .82)" },
+  ], { duration: 900, easing: "ease-in" });
+}
+
+/**
+ * ボンッ！ フラスコから煙が一気にふき出して、画面いっぱいにもくもく → ゆっくり晴れる。
+ * 煙のかたまりは毎回ランダムに作る（同じ形にならない）。光らせない。
+ */
+function explode() {
+  const smoke = $("smoke");
+  smoke.replaceChildren();
+  smoke.classList.add("on");
+  const vw = window.innerWidth, vh = window.innerHeight;
+  const big = Math.max(vw, vh);
+  const fr = $("flask").getBoundingClientRect();
+  // フラスコが画面の外なら、画面のまん中から
+  const ox = fr.bottom > 0 && fr.top < vh ? fr.left + fr.width / 2 : vw / 2;
+  const oy = fr.bottom > 0 && fr.top < vh ? fr.top + fr.height * 0.3 : vh / 2;
+  const TOTAL = 2700;
+
+  const cloud = (size) => {
+    const el = document.createElement("span");
+    el.className = "cloud";
+    el.style.width = el.style.height = `${size}px`;
+    el.style.marginLeft = el.style.marginTop = `${-size / 2}px`;
+    el.style.animationDuration = `${rand(0.28, 0.5)}s`; // ぶよぶよの速さもバラバラに
+    smoke.append(el);
+    return el;
+  };
+  const at = (x, y, s, r = 0) => `translate(${x}px, ${y}px) scale(${s}) rotate(${r}deg)`;
+
+  // 1) フラスコから四方八方へふき出す煙
+  const N = 16;
+  for (let i = 0; i < N; i++) {
+    const size = rand(0.22, 0.42) * big;
+    const el = cloud(size);
+    const ang = (i / N) * Math.PI * 2 + rand(-0.25, 0.25);
+    const dist = rand(0.18, 0.42) * big;
+    const dx = Math.cos(ang) * dist, dy = Math.sin(ang) * dist * 0.8;
+    const r = rand(-40, 40);
+    play(el, [
+      { transform: at(ox, oy, 0.05, r), opacity: 0 },
+      { transform: at(ox + dx * 0.55, oy + dy * 0.55 - 20, 0.85, r / 2), opacity: 1, offset: 0.09 },
+      { transform: at(ox + dx, oy + dy - 30, 1.15, 0), opacity: 1, offset: 0.3 },
+      { transform: at(ox + dx * 1.08, oy + dy - 50, 1.05, -r / 4), opacity: 1, offset: 0.5 },
+      { transform: at(ox + dx * 1.15, oy + dy - 70, 1.2, r / 4), opacity: 1, offset: 0.6 },
+      // 晴れるとき：その場で消さずに、画面の外へころがっていく（重なった線がすけないように）
+      { transform: at(ox + dx * 3.2, oy + dy * 2.4 - 0.5 * vh, 1.5, r), opacity: 1, offset: 0.92 },
+      { transform: at(ox + dx * 3.6, oy + dy * 2.8 - 0.6 * vh, 1.6, r), opacity: 0 },
+    ], { duration: TOTAL, delay: i * 18, easing: "cubic-bezier(.2,.8,.3,1)" });
+  }
+
+  // 2) すき間をうめる「2波目」：画面のあちこちで、もこもこふくらむ
+  const cols = 3, rows = 4;
+  for (let i = 0; i < cols * rows; i++) {
+    const size = rand(0.32, 0.5) * big;
+    const el = cloud(size);
+    const x = ((i % cols) + 0.5) / cols * vw + rand(-0.08, 0.08) * vw;
+    const y = (Math.floor(i / cols) + 0.5) / rows * vh + rand(-0.06, 0.06) * vh;
+    const r = rand(-30, 30);
+    play(el, [
+      { transform: at(x, y + 40, 0.1, r), opacity: 0 },
+      { transform: at(x, y, 1, r / 2), opacity: 1, offset: 0.22 },
+      { transform: at(x + rand(-12, 12), y - 16, 1.12, 0), opacity: 1, offset: 0.45 },
+      { transform: at(x + rand(-12, 12), y - 24, 1.02, -r / 3), opacity: 1, offset: 0.56 },
+      { transform: at(x + (x < vw / 2 ? -1 : 1) * vw * 1.1, y - 0.55 * vh, 1.4, r), opacity: 1, offset: 0.9 },
+      { transform: at(x + (x < vw / 2 ? -1 : 1) * vw * 1.3, y - 0.65 * vh, 1.5, r), opacity: 0 },
+    ], { duration: TOTAL - 200, delay: 140 + rand(0, 160), easing: "cubic-bezier(.25,.8,.3,1)" });
+  }
+
+  // 3) まん中の爆発の絵と「ボンッ！」
+  const boom = document.createElement("img");
+  boom.className = "boom"; boom.src = "img/boom.webp"; boom.alt = "";
+  const bs = Math.min(vw, vh) * 0.9;
+  boom.style.width = boom.style.height = `${bs}px`;
+  boom.style.marginLeft = boom.style.marginTop = `${-bs / 2}px`;
+  smoke.append(boom);
+  play(boom, [
+    { transform: at(ox, oy, 0.1, -30), opacity: 0 },
+    { transform: at(vw / 2, vh / 2, 1.1, 8), opacity: 1, offset: 0.25 },
+    { transform: at(vw / 2, vh / 2, 0.95, -4), opacity: 1, offset: 0.45 },
+    { transform: at(vw / 2, vh / 2 - 30, 1.3, 10), opacity: 0 },
+  ], { duration: 1100, easing: "cubic-bezier(.2,.9,.3,1)" });
+
+  const bon = document.createElement("span");
+  bon.className = "bon"; bon.textContent = "ボンッ！";
+  smoke.append(bon);
+  play(bon, [
+    { transform: "translate(-50%, -50%) scale(.2) rotate(-14deg)", opacity: 0 },
+    { transform: "translate(-50%, -50%) scale(1.45, .7) rotate(-10deg)", opacity: 1, offset: 0.12 },
+    { transform: "translate(-50%, -50%) scale(.85, 1.25) rotate(-6deg)", opacity: 1, offset: 0.22 },
+    { transform: "translate(-50%, -50%) scale(1.1, .95) rotate(-8deg)", opacity: 1, offset: 0.32 },
+    { transform: "translate(-50%, -50%) scale(1) rotate(-8deg)", opacity: 1, offset: 0.42 },
+    { transform: "translate(-50%, -58%) scale(1.04) rotate(-8deg)", opacity: 1, offset: 0.7 },
+    { transform: "translate(-50%, -90%) scale(1.1) rotate(-8deg)", opacity: 0 },
+  ], { duration: 1700, easing: "ease-out" });
+
+  // 4) 画面がドカンとゆれる（光らせない）
+  const shake = [0, 1, 2, 3, 4, 5, 6, 7].map((k) => {
+    const a = 14 * (1 - k / 8);
+    return { transform: `translate(${rand(-a, a)}px, ${rand(-a, a)}px) rotate(${rand(-a, a) / 10}deg)` };
+  });
+  play($("page"), [...shake, { transform: "none" }], { duration: 520, easing: "linear" })
+    .then(() => $("page").getAnimations().forEach((a) => a.cancel()));
+
+  setTimeout(() => { smoke.classList.remove("on"); smoke.replaceChildren(); }, TOTAL + 400);
+}
+
+/** 博士の顔をかえる（ぴょこっと跳ねる） */
+function face(name, jump = false) {
+  const img = $("hakase-img");
+  img.src = FACES[name];
+  $("hakase").dataset.face = name;
+  if (jump && !reduceMotion()) {
+    play(img, [
+      { transform: "translateY(0) scale(1)" }, { transform: "translateY(-16px) scale(.94, 1.08)", offset: 0.3 },
+      { transform: "translateY(0) scale(1.08, .92)", offset: 0.6 }, { transform: "translateY(0) scale(1)" },
+    ], { duration: 520, easing: "ease-out", composite: "add" });
+  }
+}
+
+/** 報告書が上から落ちてきて、ハンコがドン */
+async function dropCard(card) {
+  card.classList.add("reveal");
+  await play(card, [
+    { opacity: 0, transform: "translateY(-40px) rotate(-4deg) scale(.96)" },
+    { opacity: 1, transform: "translateY(6px) rotate(1deg) scale(1)", offset: 0.65 },
+    { opacity: 1, transform: "translateY(0) rotate(0) scale(1)" },
+  ], { duration: 560, easing: EASE_OUT });
+  card.getAnimations().forEach((a) => a.cancel());
+  const stamp = $("stamp");
+  await play(stamp, [
+    { opacity: 0, transform: "rotate(-14deg) scale(2.2)" },
+    { opacity: 1, transform: "rotate(-14deg) scale(.92)", offset: 0.7 },
+    { opacity: 1, transform: "rotate(-14deg) scale(1)" },
+  ], { duration: 360, easing: "cubic-bezier(.5,0,.75,0)" });
+  stamp.getAnimations().forEach((a) => a.cancel());
+  play(card, [{ transform: "translateY(0)" }, { transform: "translateY(3px)" }, { transform: "translateY(0)" }], { duration: 160 })
+    .then(() => card.getAnimations().forEach((a) => a.cancel()));
+}
+
 // ---- レバー
 async function pull() {
   if (busy || !data) return;
   busy = true;
-  const lever = $("lever"), card = $("card"), flask = $("flask"), smoke = $("smoke"), hakase = $("hakase");
+  const lever = $("lever"), card = $("card"), flask = $("flask");
   lever.disabled = true;
   lever.classList.add("pulled");
-  hakase.classList.remove("sooty");
+  face("idle");
+  card.classList.remove("reveal");
   const r = nextResult();
   current = r;
   const finals = finalReelItems(r);
 
   if (reduceMotion()) {
-    finals.forEach((f, i) => stopReel(i, f));
+    finals.forEach((f, i) => fillReel($(`reel${i}`), [f]));
     renderCard(r);
-    card.hidden = false;
-    card.classList.remove("reveal"); void card.offsetWidth; card.classList.add("reveal");
-    $("hakase-say").textContent = SAYINGS[Math.floor(Math.random() * SAYINGS.length)];
-  } else {
-    $("hakase-say").textContent = "けんきゅう中…";
-    startReels();
-    await wait(700); stopReel(0, finals[0]);
-    await wait(300); stopReel(1, finals[1]);
-    await wait(300); stopReel(2, finals[2]);
-    flask.classList.add("shake");
-    $("hakase-say").textContent = "む？ フラスコのようすが…";
-    await wait(900);
-    flask.classList.remove("shake");
-    smoke.classList.remove("on"); void smoke.offsetWidth; smoke.classList.add("on");
-    hakase.classList.add("sooty");
-    $("hakase-say").textContent = "げほっ！";
-    await wait(350); // 煙がいちばん濃いあいだに中身を入れかえる
-    renderCard(r);
-    card.hidden = false;
-    card.classList.remove("reveal");
-    await wait(450);
     card.classList.add("reveal");
-    $("hakase-say").textContent = SAYINGS[Math.floor(Math.random() * SAYINGS.length)];
-    setTimeout(() => smoke.classList.remove("on"), 1200);
+    await play(card, [{ opacity: 0 }, { opacity: 1 }], { duration: 300 });
+    card.getAnimations().forEach((a) => a.cancel());
+    face("laugh");
+    say(pick(SAYINGS));
+  } else {
+    say("けんきゅう中…");
+    await spinReels(finals);
+    face("hmm");
+    say("む？\nフラスコのようすが…");
+    await shakeFlask(flask);
+    flask.getAnimations().forEach((a) => a.cancel());
+    flask.classList.remove("boil");
+    explode();
+    face("fail", true);
+    say("げほっ！\nげほっ！");
+    await wait(550); // 煙がいちばん濃いあいだに中身を入れかえる
+    play(card, [{ opacity: 1 }, { opacity: 0 }], { duration: 120 });
+    renderCard(r);
+    await wait(1000); // 煙が晴れはじめたら、報告書が落ちてくる
+    await dropCard(card);
+    face("laugh");
+    say(pick(SAYINGS));
   }
   $("card-actions").hidden = false;
   lever.classList.remove("pulled");
@@ -156,11 +338,12 @@ async function share() {
   try {
     if (navigator.share) { await navigator.share({ text, url }); return; }
     await navigator.clipboard.writeText(`${text}\n${url}`);
-    $("hakase-say").textContent = "コピーしたぞ。だれかに見せたまえ。";
+    say("コピーしたぞ。\nだれかに見せたまえ。");
   } catch { /* キャンセルされたときは何もしない */ }
 }
 
 async function init() {
+  document.body.append($("smoke")); // ゆれる .page の外に出す（画面いっぱいに出すため）
   $("lever").addEventListener("click", pull);
   $("again").addEventListener("click", () => { window.scrollTo({ top: 0, behavior: reduceMotion() ? "auto" : "smooth" }); pull(); });
   $("share").addEventListener("click", share);
@@ -171,7 +354,8 @@ async function init() {
     $("count-trivia").textContent = data.trivia.length.toLocaleString("ja-JP");
     $("count-pairs").textContent = data.pairCount.toLocaleString("ja-JP");
   } catch {
-    $("hakase-say").textContent = "データが読めなかった…もう一度ひらいてみて。";
+    face("cry");
+    say("データが読めなかった…\nもう一度ひらいてみて。");
   }
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("sw.js").catch(() => {});
