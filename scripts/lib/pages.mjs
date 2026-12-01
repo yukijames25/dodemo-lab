@@ -91,14 +91,9 @@ export function triviaPage(t, { prev, next, siteUrl }) {
 /** ジャンルごとの一覧ページ */
 export function genrePage(genre, items, { siteUrl }) {
   const g = GENRES[genre];
-  const otherList = Object.entries(GENRES).filter(([k]) => k !== genre);
-  const wideCount = otherList.filter(([, v]) => v.wide).length;
-  const others = otherList
-    .map(([k, v]) => {
-      // にっぽん・グルメは横長のタイル。片方しか無いときは横いっぱい（タイルがそろうように）
-      const cls = v.wide ? (wideCount === 1 ? ' class="wide full"' : ' class="wide"') : "";
-      return `<li${cls}><a href="../${genrePath(k)}"><img src="../${v.icon}" alt="" width="40" height="40"><span class="phrase">${esc(v.label)}</span></a></li>`;
-    })
+  const others = Object.entries(GENRES)
+    .filter(([k]) => k !== genre)
+    .map(([k, v]) => `<li><a href="../${genrePath(k)}"><img src="../${v.icon}" alt="" width="40" height="40"><span class="phrase">${esc(v.label)}</span></a></li>`)
     .join(" ");
   const body = `
   <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › ${esc(g.label)}</nav>
