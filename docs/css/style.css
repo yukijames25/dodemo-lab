@@ -271,16 +271,28 @@ img { display: block; }
 }
 .btn:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink); }
 
-/* ---------- 煙（ボンッ！） ---------- */
-.smoke { position: absolute; inset: -24px -8px auto; height: 360px; pointer-events: none; z-index: 5; visibility: hidden; }
+/* ---------- 煙（ボンッ！）：画面いっぱい。形は JS が毎回ランダムに作る ---------- */
+.smoke { position: fixed; inset: 0; z-index: 50; pointer-events: none; overflow: hidden; visibility: hidden; }
 .smoke.on { visibility: visible; }
-.puff { position: absolute; width: 46%; height: auto; opacity: 0; }
-.boom { position: absolute; left: 50%; top: 26%; width: 180px; height: 180px; margin-left: -90px; opacity: 0; }
+.cloud {
+  position: absolute; left: 0; top: 0; opacity: 0;
+  background: radial-gradient(circle at 34% 28%, #ffffff 0 30%, #eef0f4 55%, #d3d9e2 100%);
+  border: 4px solid var(--ink);
+  box-shadow: inset -14px -16px 0 rgba(27, 42, 74, .10);
+  border-radius: 50%;
+  animation: blob .4s ease-in-out infinite alternate; /* ぶよぶよ形がかわる */
+  will-change: transform, opacity;
+}
+@keyframes blob {
+  from { border-radius: 54% 46% 57% 43% / 47% 56% 44% 53%; }
+  to { border-radius: 44% 56% 46% 54% / 56% 44% 53% 47%; }
+}
+.boom { position: absolute; left: 0; top: 0; opacity: 0; object-fit: contain; will-change: transform, opacity; }
 .bon {
-  position: absolute; left: 0; right: 0; top: 34%; text-align: center;
-  font-size: 3rem; font-weight: 900; color: var(--tomato);
-  text-shadow: 3px 3px 0 var(--ink), -2px -2px 0 var(--ink), 2px -2px 0 var(--ink), -2px 2px 0 var(--ink);
-  opacity: 0;
+  position: absolute; left: 50%; top: 50%; white-space: nowrap; opacity: 0;
+  font-size: clamp(4rem, 22vw, 8rem); font-weight: 900; color: var(--tomato);
+  text-shadow: 5px 5px 0 var(--ink), -3px -3px 0 var(--ink), 3px -3px 0 var(--ink), -3px 3px 0 var(--ink), 0 0 0 var(--ink);
+  -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill;
 }
 
 /* ---------- ジャンル一覧へのリンク ---------- */
