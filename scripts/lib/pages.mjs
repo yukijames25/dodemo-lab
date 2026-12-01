@@ -1,7 +1,7 @@
 // 検索エンジン向けの静的ページを作る。
 // JS で雑学を出すトップページは、検索エンジンからは中身が見えないので、
 // 手書き雑学を1こずつ HTML に書き出し、ジャンルごとの一覧からリンクする。
-import { conclusion, esc, GENRES, genrePath, plain, reportNo, ruby, triviaPath } from "../../docs/js/shared.js";
+import { conclusion, esc, GENRES, genrePath, plain, postToXUrl, reportNo, ruby, triviaPath, X_LOGO } from "../../docs/js/shared.js";
 
 const SITE_NAME = "どうでもいい研究所";
 
@@ -56,7 +56,7 @@ export function triviaPage(t, { prev, next, siteUrl }) {
   const text = plain(t.text);
   const no = reportNo(t.id);
   const body = `
-  <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › <a href="../${genrePath(t.genre)}">${esc(g.label)}</a> › 研究報告 No.${no}</nav>
+  <nav class="crumbs phrase" aria-label="現在地"><a href="../">研究所</a> › <a href="../${genrePath(t.genre)}">${esc(g.label)}</a> › 研究報告 No.${no}</nav>
   <article class="card page-card">
     <header class="card-head">
       <span class="card-no">研究報告 No.${no}</span>
@@ -72,10 +72,11 @@ export function triviaPage(t, { prev, next, siteUrl }) {
       <p class="card-brand">どうでもいい研究所</p>
     </footer>
   </article>
+  <p class="cta"><a class="btn-x" href="${esc(postToXUrl(`【研究報告 No.${no}】${text}`, siteUrl ? new URL(triviaPath(t.id), siteUrl).href : ""))}" target="_blank" rel="noopener">${X_LOGO}<span>このまま X にポストする</span></a></p>
   <p class="cta"><a class="lever lever-link" href="../"><span class="lever-knob" aria-hidden="true"></span><span class="lever-label">ほかの雑学も見る！</span></a></p>
   <nav class="page-nav" aria-label="となりの研究報告">
-    ${prev ? `<a rel="prev" href="../${triviaPath(prev.id)}">← ${esc(short(plain(prev.text)))}</a>` : "<span></span>"}
-    ${next ? `<a rel="next" href="../${triviaPath(next.id)}">${esc(short(plain(next.text)))} →</a>` : "<span></span>"}
+    ${prev ? `<a rel="prev" class="prev" href="../${triviaPath(prev.id)}" title="${esc(plain(prev.text))}">← まえの報告</a>` : ""}
+    ${next ? `<a rel="next" class="next" href="../${triviaPath(next.id)}" title="${esc(plain(next.text))}">つぎの報告 →</a>` : ""}
   </nav>
   <p class="back phrase"><a href="../${genrePath(t.genre)}">${esc(g.label)}の<wbr>研究報告いちらんへ</a></p>`;
   return layout({
@@ -92,7 +93,7 @@ export function genrePage(genre, items, { siteUrl }) {
   const g = GENRES[genre];
   const others = Object.entries(GENRES)
     .filter(([k]) => k !== genre)
-    .map(([k, v]) => `<li><a href="../${genrePath(k)}"><img src="../${v.icon}" alt="" width="40" height="40">${esc(v.label)}</a></li>`)
+    .map(([k, v]) => `<li><a href="../${genrePath(k)}"><img src="../${v.icon}" alt="" width="40" height="40"><span class="phrase">${esc(v.label)}</span></a></li>`)
     .join(" ");
   const body = `
   <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › ${esc(g.label)}</nav>

@@ -112,6 +112,28 @@ test("JS なしでも雑学が HTML に書いてある（検索エンジン向�
   await ctx.close();
 });
 
+test("「このまま X にポストする」に、雑学・ページのリンク・ハッシュタグが入る", async () => {
+  const { ctx, page } = await phone({ reducedMotion: "reduce" });
+  for (let i = 0; i < 15; i++) {
+    await page.click("#lever");
+    const href = await page.getAttribute("#post-x", "href");
+    const u = new URL(href);
+    assert.equal(u.origin + u.pathname, "https://x.com/intent/post");
+    assert.equal(u.searchParams.get("hashtags"), "どうでもいい研究所");
+    const text = u.searchParams.get("text");
+    assert.match(text, /^【研究報告 No\.\d{4}】/);
+    assert.doesNotMatch(text, /[{}|\u200B]/); // ふりがなの記法や改行の印が残っていない
+    assert.ok(text.length <= 120, `長すぎる: ${text.length}`);
+    const link = new URL(u.searchParams.get("url"));
+    assert.ok(link.pathname.endsWith("/") || /\/r\/[a-z]+-\d+\.html$/.test(link.pathname));
+    assert.equal(await page.getAttribute("#post-x", "target"), "_blank");
+  }
+  // 雑学ページにも同じボタンがある
+  await page.goto(new URL("r/space-001.html", base).href);
+  assert.match(await page.getAttribute(".btn-x", "href"), /^https:\/\/x\.com\/intent\/post\?/);
+  await ctx.close();
+});
+
 test("一度ひらけば、オフラインでも動く", async () => {
   const { ctx, page } = await phone();
   await page.evaluate(() => navigator.serviceWorker.ready);

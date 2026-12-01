@@ -1,16 +1,16 @@
 // どうでもいい研究所 — 画面のうごき
 // 演出はブラウザの Web Animations API だけで作る（ライブラリなし）。点滅は使わない。
 import { randomComparison } from "./compare.js";
-import { GENRES as BASE_GENRES, conclusion, esc, plain, reportNo, ruby, triviaPath } from "./shared.js";
+import { GENRES as BASE_GENRES, conclusion, esc, plain, postToXUrl, reportNo, ruby, triviaPath } from "./shared.js";
 
 const GENRES = { ...BASE_GENRES, compare: { label: "比べっこ", icon: "img/compare.webp" } };
 const KIND_LABEL = { length: "長さ", mass: "重さ", speed: "速さ", area: "広さ", energy: "エネルギー" };
 const COMPARE_SHARE = 0.4; // 比べっこを出す割合
 // 博士のセリフ。1行に入らないときに変な所で切れないよう、改行の位置を決めておく（\n）
 const SAYINGS = [
-  "うむ！\n実にどうでもいい！", "けほっ…\nまた失敗…いや、成功だ！", "これは学会で\n発表せねば。（しない）",
-  "テストには\n出ないぞ。", "ふむ。明日だれかに\n話したまえ。", "すすけたが、\n出典はたしかだ。",
-  "見たまえ！\nこの役に立たなさ！",
+  "うむ！\n実にどうでもいい！", "けほっ…\nまた失敗…\u200Bいや、成功だ！", "これは学会で\n発表せねば。（しない）",
+  "テストには\n出ないぞ。", "ふむ。\u200B明日だれかに\n話したまえ。", "すすけたが、\n出典はたしかだ。",
+  "見たまえ！\nこの\u200B役に立たなさ！",
 ];
 // 博士の顔（いらすとや）
 const FACES = { idle: "img/hakase-smile.webp", hmm: "img/hakase-hmm.webp", fail: "img/hakase-fail.webp", laugh: "img/hakase-laugh.webp", cry: "img/hakase-cry.webp" };
@@ -112,12 +112,20 @@ function renderCard(r) {
     $("card-body").innerHTML = `<p class="fact phrase">${ruby(r.text)}</p>
       <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(r.key))}</p>`;
   }
+  const body = r.type === "compare" ? `${r.lead}${r.punch}` : r.text;
+  $("post-x").href = postToXUrl(`【研究報告 No.${reportNo(r.key)}】${body}`, shareUrl(r));
   const seen = new Set();
   $("refs").innerHTML = r.sources
     .filter((s) => !seen.has(s.url + s.title) && seen.add(s.url + s.title))
     .map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>
       <span class="meta">（${esc(s.publisher)}・${esc(s.checked)} 確認）</span></li>`)
     .join("");
+}
+
+/** 共有するときのリンク：手書き雑学は、その雑学だけのページ（X のカードにその雑学が出る） */
+function shareUrl(r) {
+  const home = new URL("./", location.href).href;
+  return r.type === "trivia" ? new URL(triviaPath(r.key), home).href : home;
 }
 
 function shareText(r) {
@@ -332,9 +340,7 @@ async function pull() {
 async function share() {
   if (!current) return;
   const text = shareText(current);
-  // 手書き雑学は、その雑学だけのページを共有する（検索にも乗りやすい）
-  const home = new URL("./", location.href).href;
-  const url = current.type === "trivia" ? new URL(triviaPath(current.key), home).href : home;
+  const url = shareUrl(current);
   try {
     if (navigator.share) { await navigator.share({ text, url }); return; }
     await navigator.clipboard.writeText(`${text}\n${url}`);
