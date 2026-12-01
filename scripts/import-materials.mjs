@@ -72,7 +72,7 @@ function importNasa() {
         note: note.join("。"),
         source: {
           url: NASA_URL,
-          title: `Planetary Fact Sheet - Metric（${label}）`,
+          title: `Planetary Fact Sheet - Metric（${label.replace("1024kg", "10^24 kg")}）`,
           publisher: "NASA",
           checked: TODAY,
           quote: raw,

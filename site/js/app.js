@@ -100,7 +100,7 @@ function renderCard(r) {
       <ul class="detail">
         ${r.details.map((d) => `<li>${ruby(d.name)}の${ruby(d.dim)}：<span class="v">${esc(d.value)}</span>${
           d.note ? `<span class="note">（${ruby(d.note)}）</span>` : ""}</li>`).join("")}
-        <li class="note">※ わり算して、まるめた数です（${r.approx ? "数に幅があるので、ざっくりまるめ" : "上から2けた"}）。</li>
+        <li class="note">※ わり算して、まるめた数です${r.approx ? "（数に幅があるので、ざっくりまるめ）" : ""}。</li>
       </ul>`;
   } else {
     $("card-body").innerHTML = `<p class="fact">${ruby(r.text)}</p>`;

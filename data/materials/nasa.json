@@ -202,7 +202,7 @@
     "note": "",
     "source": {
       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "title": "Planetary Fact Sheet - Metric（Mass (10^24 kg)）",
       "publisher": "NASA",
       "checked": "2026-12-01",
       "quote": "0.330"
@@ -221,7 +221,7 @@
     "note": "",
     "source": {
       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "title": "Planetary Fact Sheet - Metric（Mass (10^24 kg)）",
       "publisher": "NASA",
       "checked": "2026-12-01",
       "quote": "4.87"
@@ -240,7 +240,7 @@
     "note": "",
     "source": {
       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "title": "Planetary Fact Sheet - Metric（Mass (10^24 kg)）",
       "publisher": "NASA",
       "checked": "2026-12-01",
       "quote": "5.97"
@@ -259,7 +259,7 @@
     "note": "",
     "source": {
       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "title": "Planetary Fact Sheet - Metric（Mass (10^24 kg)）",
       "publisher": "NASA",
       "checked": "2026-12-01",
       "quote": "0.073"
@@ -278,7 +278,7 @@
     "note": "",
     "source": {
       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "title": "Planetary Fact Sheet - Metric（Mass (10^24 kg)）",
       "publisher": "NASA",
       "checked": "2026-12-01",
       "quote": "0.642"
@@ -297,7 +297,7 @@
     "note": "",
     "source": {
       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "title": "Planetary Fact Sheet - Metric（Mass (10^24 kg)）",
       "publisher": "NASA",
       "checked": "2026-12-01",
       "quote": "1898"
@@ -316,7 +316,7 @@
     "note": "",
     "source": {
       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "title": "Planetary Fact Sheet - Metric（Mass (10^24 kg)）",
       "publisher": "NASA",
       "checked": "2026-12-01",
       "quote": "568"
@@ -335,7 +335,7 @@
     "note": "",
     "source": {
       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "title": "Planetary Fact Sheet - Metric（Mass (10^24 kg)）",
       "publisher": "NASA",
       "checked": "2026-12-01",
       "quote": "86.8"
@@ -354,7 +354,7 @@
     "note": "",
     "source": {
       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "title": "Planetary Fact Sheet - Metric（Mass (10^24 kg)）",
       "publisher": "NASA",
       "checked": "2026-12-01",
       "quote": "102"
@@ -373,7 +373,7 @@
     "note": "冥王星は今は「準惑星」",
     "source": {
       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-      "title": "Planetary Fact Sheet - Metric（Mass (1024kg)）",
+      "title": "Planetary Fact Sheet - Metric（Mass (10^24 kg)）",
       "publisher": "NASA",
       "checked": "2026-12-01",
       "quote": "0.0130"
