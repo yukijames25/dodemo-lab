@@ -8,7 +8,7 @@ import { ROOT } from "./lib/load-data.mjs";
 
 const require = createRequire(import.meta.url);
 const { chromium } = require("playwright");
-const ICONS = join(ROOT, "site", "icons");
+const ICONS = join(ROOT, "docs", "icons");
 const svg = readFileSync(join(ICONS, "icon.svg"), "utf8");
 
 const browser = await chromium.launch();
@@ -32,4 +32,4 @@ await page.setContent(`
 ${svg}<div><small>ためにならない</small><h1>どうでもいい<br>研究所</h1><p>中身はどうでもいい。出典はガチ。</p></div>`);
 await page.screenshot({ path: join(ICONS, "og.png") });
 await browser.close();
-console.log("site/icons/icon-192.png, icon-512.png, og.png を作りました");
+console.log("docs/icons/icon-192.png, icon-512.png, og.png を作りました");

@@ -19,7 +19,7 @@ let server, base, browser;
 test.before(async () => {
   server = createServer(async (req, res) => {
     const path = decodeURIComponent(new URL(req.url, "http://x").pathname);
-    const file = join(ROOT, "site", path.endsWith("/") ? path + "index.html" : path);
+    const file = join(ROOT, "docs", path.endsWith("/") ? path + "index.html" : path);
     try {
       const body = await readFile(file);
       res.writeHead(200, { "content-type": TYPES[extname(file)] ?? "application/octet-stream" });
@@ -91,7 +91,7 @@ test("JS なしでも雑学が HTML に書いてある（検索エンジン向�
   const { loadTrivia } = await import("../../scripts/lib/load-data.mjs");
   const trivia = loadTrivia();
   // 全ページがそろっている
-  assert.equal(readdirSync(join(ROOT, "site", "r")).length, trivia.length);
+  assert.equal(readdirSync(join(ROOT, "docs", "r")).length, trivia.length);
   // JS を切ったブラウザで、1ページの中身と出典リンクが見える
   const ctx = await browser.newContext({ javaScriptEnabled: false });
   const page = await ctx.newPage();

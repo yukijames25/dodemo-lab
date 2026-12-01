@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "どうでもいい研究所：出典つきの「どうでもいい雑学」を出す静的サイト",
+  "homepage": "https://yukijames25.github.io/dodemo-lab/",
   "type": "module",
   "scripts": {
     "import": "node scripts/import-materials.mjs",
@@ -12,7 +13,7 @@
     "icons": "node scripts/make-icons.mjs",
     "test": "node --test tests/unit/*.test.mjs",
     "e2e": "node --test tests/e2e/*.test.mjs",
-    "serve": "python3 -m http.server 8080 --directory site"
+    "serve": "python3 -m http.server 8080 --directory docs"
   },
   "engines": {
     "node": ">=20"

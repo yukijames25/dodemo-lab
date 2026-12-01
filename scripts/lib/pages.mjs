@@ -1,7 +1,7 @@
 // 検索エンジン向けの静的ページを作る。
 // JS で雑学を出すトップページは、検索エンジンからは中身が見えないので、
 // 手書き雑学を1こずつ HTML に書き出し、ジャンルごとの一覧からリンクする。
-import { esc, GENRES, genrePath, plain, reportNo, ruby, triviaPath } from "../../site/js/shared.js";
+import { esc, GENRES, genrePath, plain, reportNo, ruby, triviaPath } from "../../docs/js/shared.js";
 
 const SITE_NAME = "どうでもいい研究所";
 

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { describe, formatJa, formatValue, pairRatio, randomComparison, roundRatio, RATIO_MAX } from "../../site/js/compare.js";
+import { describe, formatJa, formatValue, pairRatio, randomComparison, roundRatio, RATIO_MAX } from "../../docs/js/compare.js";
 
 const src = { url: "https://example.org/x", title: "t", publisher: "p", checked: "2026-12-01", quote: "1" };
 const m = (id, kind, value, extra = {}) => ({ id, name: id, kind, dim: "高さ", value, unit: "m", group: id, counter: "こ", approx: false, note: "", source: src, ...extra });

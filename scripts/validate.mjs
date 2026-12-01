@@ -4,7 +4,7 @@
 // - 「〜らしい」などの伝聞表現、子どもに見せられない言葉
 // - 比べっこの全組み合わせで、丸めた数字が誤解を招かないか
 import { loadMaterials, loadTrivia } from "./lib/load-data.mjs";
-import { allPairs, describe, RATIO_MAX, RATIO_MIN } from "../site/js/compare.js";
+import { allPairs, describe, RATIO_MAX, RATIO_MIN } from "../docs/js/compare.js";
 
 export const GENRES = ["animal", "food", "body", "space", "ride", "word"];
 export const KINDS = ["length", "mass", "speed", "area", "energy"];

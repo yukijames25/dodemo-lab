@@ -1,12 +1,12 @@
 #!/usr/bin/env node
-// data/ の JSON を1つにまとめて site/data.json を作り、Service Worker を作りなおす。
+// data/ の JSON を1つにまとめて docs/data.json を作り、Service Worker を作りなおす。
 // 検証（validate）に通らないデータがあるときは作らない。
 import { createHash } from "node:crypto";
 import { mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { loadMaterials, loadTrivia, ROOT, strip } from "./lib/load-data.mjs";
 import { genrePage, sitemap, triviaPage } from "./lib/pages.mjs";
-import { GENRES, genrePath, triviaPath } from "../site/js/shared.js";
+import { GENRES, genrePath, triviaPath } from "../docs/js/shared.js";
 import { validateComparisons, validateMaterials, validateTrivia } from "./validate.mjs";
 
 const trivia = loadTrivia();
@@ -19,12 +19,14 @@ if (errors.length) {
   process.exit(1);
 }
 
-const SITE = join(ROOT, "site");
+const SITE = join(ROOT, "docs");
 
 // ---- 検索エンジン向けの静的ページ（手書き雑学1こずつ＋ジャンル一覧）
-// SITE_URL（例: https://example.github.io/dodemo-lab/）があるときだけ、絶対URLが必要な
-// canonical・sitemap.xml・robots.txt も作る。
-const siteUrl = process.env.SITE_URL ? process.env.SITE_URL.replace(/\/?$/, "/") : null;
+// 公開URL（package.json の homepage。SITE_URL で上書きできる）があるときは、絶対URLが必要な
+// canonical・sitemap.xml・robots.txt も作る。SITE_URL="" にすると作らない。
+const pkg = JSON.parse(readFileSync(join(ROOT, "package.json"), "utf8"));
+const rawUrl = process.env.SITE_URL ?? pkg.homepage ?? "";
+const siteUrl = rawUrl ? rawUrl.replace(/\/?$/, "/") : null;
 for (const dir of ["r", "g"]) {
   rmSync(join(SITE, dir), { recursive: true, force: true }); // 前回のビルドで作ったページを作りなおす
   mkdirSync(join(SITE, dir), { recursive: true });
@@ -63,7 +65,7 @@ function walk(dir) {
 }
 const files = walk(SITE)
   .map((p) => relative(SITE, p).split("\\").join("/"))
-  .filter((f) => f !== "sw.js" && !f.startsWith(".") && f !== "CNAME")
+  .filter((f) => !["sw.js", "CNAME", "sitemap.xml", "robots.txt"].includes(f) && !f.startsWith("."))
   .sort();
 const hash = createHash("sha256");
 for (const f of files) hash.update(f).update(readFileSync(join(SITE, f)));
@@ -74,6 +76,6 @@ const sw = readFileSync(join(ROOT, "scripts", "sw.template.js"), "utf8")
   .replace("__ASSETS__", JSON.stringify(assets, null, 2));
 writeFileSync(join(SITE, "sw.js"), sw);
 
-console.log(`site/data.json: 雑学 ${data.trivia.length}こ・材料 ${data.materials.length}こ・組み合わせ ${data.pairCount}通り`);
-console.log(`site/sw.js: ${version}（${assets.length}ファイル）`);
+console.log(`docs/data.json: 雑学 ${data.trivia.length}こ・材料 ${data.materials.length}こ・組み合わせ ${data.pairCount}通り`);
+console.log(`docs/sw.js: ${version}（${assets.length}ファイル）`);
 console.log(`静的ページ: ${pagePaths.length}ページ${siteUrl ? `、sitemap.xml（${siteUrl}）` : "（SITE_URL がないので sitemap.xml は作りません）"}`);

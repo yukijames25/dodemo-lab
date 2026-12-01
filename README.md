@@ -5,7 +5,7 @@
 レバーをひくと、子ども向けの「へぇ〜、でもどうでもいい！」雑学が 1 つ出てくる静的サイトです。
 フラスコがぷるぷるふるえて **ボンッ！** と煙が出たあと、「研究報告書」のカードがあらわれます。
 
-![スマホで見た画面](docs/screenshot.png)
+![スマホで見た画面](design/screenshot.png)
 
 ## とくちょう
 
@@ -30,14 +30,14 @@
 2. 査読つき論文（要旨で確かめられるもの）
 3. ウィキペディアは使いません。ウィキデータは「探す道具」としてだけ使い、必ず一次出典を書きます。
 
-「〜らしい」「〜といわれている」のような伝聞の書き方は、検証スクリプトが止めます。くわしくは [docs/DATA.md](docs/DATA.md)。
+「〜らしい」「〜といわれている」のような伝聞の書き方は、検証スクリプトが止めます。くわしくは [design/DATA.md](design/DATA.md)。
 
 ## 動かしかた
 
 Node.js 20 以上が必要です（依存パッケージはありません）。
 
 ```bash
-npm run build     # data/ を検証して site/data.json と sw.js を作る
+npm run build     # data/ を検証して docs/data.json と sw.js を作る
 npm run serve     # http://localhost:8080 で見る
 ```
 
@@ -49,29 +49,27 @@ npm run check-sources   # 出典ページを全部開いて原文を確かめる
 npm run import          # 比べっこの材料を一次データから取りこみなおす（ネットが必要）
 ```
 
-`site/` フォルダをそのまま GitHub Pages などに置けば公開できます。
+公開先は GitHub Pages です（main ブランチの `docs/` フォルダ）。
 
-検索エンジン向けに、手書き雑学は 1 こずつ静的ページ（`site/r/`）と、ジャンルごとの一覧（`site/g/`）にも書き出しています。公開先の URL が決まったら、次のようにビルドすると `sitemap.xml` と `robots.txt` も作られます。
+🔗 **https://yukijames25.github.io/dodemo-lab/**
 
-```bash
-SITE_URL=https://example.github.io/dodemo-lab/ npm run build
-```
+検索エンジン向けに、手書き雑学は 1 こずつ静的ページ（`docs/r/`）と、ジャンルごとの一覧（`docs/g/`）にも書き出しています。`sitemap.xml` などに使う公開 URL は `package.json` の `homepage` です（`SITE_URL=... npm run build` で上書きできます）。
 
 ## 雑学をふやしたい人へ
 
-1. `data/trivia/<ジャンル>.json` に 1 件たします（形は [docs/DATA.md](docs/DATA.md)）。
+1. `data/trivia/<ジャンル>.json` に 1 件たします（形は [design/DATA.md](design/DATA.md)）。
 2. `node scripts/check-source.mjs "<URL>" "<原文>"` で、原文がページにあるか確かめます。
 3. `npm run validate && npm run build` が通れば OK。
 
 ## しくみ
 
-計画と設計は [docs/PLAN.md](docs/PLAN.md) にあります。
+計画と設計は [design/PLAN.md](design/PLAN.md) にあります。
 
 ```
 data/trivia/     手書き雑学（ジャンルごと）
 data/materials/  比べっこの材料
 scripts/         取りこみ・検証・出典チェック・ビルド
-site/            公開するサイト
+docs/            公開するサイト
 tests/           単体テストと E2E テスト
 ```
 
