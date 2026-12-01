@@ -112,6 +112,65 @@ test("JS なしでも雑学が HTML に書いてある（検索エンジン向�
   await ctx.close();
 });
 
+test("「このまま X にポストする」に、雑学・ページのリンク・ハッシュタグが入る", async () => {
+  const { ctx, page } = await phone({ reducedMotion: "reduce" });
+  for (let i = 0; i < 15; i++) {
+    await page.click("#lever");
+    const href = await page.getAttribute("#post-x", "href");
+    const u = new URL(href);
+    assert.equal(u.origin + u.pathname, "https://x.com/intent/post");
+    assert.equal(u.searchParams.get("hashtags"), "どうでもいい研究所");
+    const text = u.searchParams.get("text");
+    assert.match(text, /^【研究報告 No\.\d{4}】/);
+    assert.doesNotMatch(text, /[{}|\u200B]/); // ふりがなの記法や改行の印が残っていない
+    assert.ok(text.length <= 120, `長すぎる: ${text.length}`);
+    const link = new URL(u.searchParams.get("url"));
+    assert.ok(link.pathname.endsWith("/") || /\/r\/[a-z]+-[a-z]?\d+\.html$/.test(link.pathname));
+    assert.equal(await page.getAttribute("#post-x", "target"), "_blank");
+  }
+  // 雑学ページにも同じボタンがある
+  await page.goto(new URL("r/space-001.html", base).href);
+  assert.match(await page.getAttribute(".btn-x", "href"), /^https:\/\/x\.com\/intent\/post\?/);
+  await ctx.close();
+});
+
+test("ふりがなは、漢字の真上にのっていて、漢字にかぶらない", async () => {
+  const { ctx, page } = await phone({ viewport: { width: 360, height: 740 }, reducedMotion: "reduce" });
+  const check = async (where) => {
+    const bad = await page.$$eval(".rb", (els) => els.map((rb) => {
+      const rt = rb.querySelector(".rt");
+      const a = rb.getBoundingClientRect(), b = rt.getBoundingClientRect();
+      if (!a.width) return null; // 見えていないもの
+      const centerGap = Math.abs((a.left + a.right) / 2 - (b.left + b.right) / 2);
+      const overlap = b.bottom - (a.top + a.height * 0.12); // 漢字の上の方に少しでもかぶったらだめ
+      return centerGap > 1.5 || overlap > 0 ? `${rb.textContent}: ずれ ${centerGap.toFixed(1)}px / かぶり ${overlap.toFixed(1)}px` : null;
+    }).filter(Boolean));
+    assert.deepEqual(bad, [], where);
+  };
+  for (let i = 0; i < 10; i++) { await page.click("#lever"); await check(`トップ ${i}`); }
+  for (const p of ["r/animal-032.html", "r/word-001.html", "g/space.html"]) {
+    await page.goto(new URL(p, base).href);
+    await check(p);
+  }
+  await ctx.close();
+});
+
+test("研究報告いちらんのタイルは、ぜんぶ同じ大きさで3×3", async () => {
+  for (const width of [320, 390]) {
+    const { ctx, page } = await phone({ viewport: { width, height: 800 } });
+    for (const p of ["", "g/japan.html", "g/world.html"]) {
+      await page.goto(new URL(p, base).href);
+      const sizes = await page.$$eval(".genre-nav li a", (as) => as.map((a) => {
+        const r = a.getBoundingClientRect();
+        return `${Math.round(r.width)}x${Math.round(r.height)}`;
+      }));
+      assert.equal(sizes.length, 9, `${width}px ${p || "トップ"}`);
+      assert.equal(new Set(sizes).size, 1, `${width}px ${p || "トップ"}: ${[...new Set(sizes)].join(", ")}`);
+    }
+    await ctx.close();
+  }
+});
+
 test("一度ひらけば、オフラインでも動く", async () => {
   const { ctx, page } = await phone();
   await page.evaluate(() => navigator.serviceWorker.ready);

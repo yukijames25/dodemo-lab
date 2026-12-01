@@ -7,14 +7,25 @@ export const GENRES = {
   body: { label: "からだ", icon: "img/body.webp" },
   space: { label: "うちゅう", icon: "img/space.webp" },
   ride: { label: "のりもの・\u200Bたてもの", icon: "img/ride.webp" },
-  word: { label: "ことば・もの", icon: "img/word.webp" },
+  word: { label: "ことば・\u200Bもの", icon: "img/word.webp" },
+  japan: { label: "にっぽん", icon: "img/japan.webp" },
+  gourmet: { label: "にっぽんの\u200Bグルメ", icon: "img/gourmet.webp" },
+  world: { label: "せかいの\u200Bグルメ", icon: "img/world.webp" },
 };
 
 export const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
-/** {漢字|よみ} を <ruby> にする（中身はエスケープする） */
-export const ruby = (s) => esc(s).replace(/\{([^|}]+)\|([^}]+)\}/g, "<ruby>$1<rt>$2</rt></ruby>");
+/** {漢字|よみ} をふりがなつきの HTML にする（中身はエスケープする）。<ruby> タグはブラウザで描き方がちがうので使わない */
+export const ruby = (s) =>
+  esc(s).replace(
+    /([「『（〔［【]*)\{([^|}]+)\|([^}]+)\}([、。，．」』）〕］】！？!?…〜]*)/g,
+    (_, pre, base, yomi, post) => {
+      const r = `<span class="rb">${base}<span class="rt" aria-hidden="true">${yomi}</span></span>`;
+      // ふりがなのかたまりと、となりの「。」「」」などは同じ行にする（行の頭に「。」が来ないように）
+      return pre || post ? `<span class="nb">${pre}${r}${post}</span>` : r;
+    },
+  );
 
 /** {漢字|よみ} から漢字だけを残す */
 export const plain = (s) => String(s).replace(/\{([^|}]+)\|([^}]+)\}/g, "$1").replace(/\u200B/g, "");
@@ -47,3 +58,16 @@ export function conclusion(key) {
 /** 手書き雑学1つぶんの静的ページの場所（サイトのルートからの相対パス） */
 export const triviaPath = (id) => `r/${id}.html`;
 export const genrePath = (genre) => `g/${genre}.html`;
+
+/**
+ * X の公式の投稿画面へのリンク（https://x.com/intent/post）。API キーもログインの仕組みもいらない。
+ * 本文・その雑学のページのリンク・ハッシュタグが入った状態で投稿画面がひらく。
+ */
+export function postToXUrl(text, url) {
+  // スペースは + ではなく %20 にする（+ のまま表示されることがあるため）
+  const e = encodeURIComponent;
+  return `https://x.com/intent/post?text=${e(plain(text))}${url ? `&url=${e(url)}` : ""}&hashtags=${e("どうでもいい研究所")}`;
+}
+
+/** X のロゴ（ボタン用の小さな SVG） */
+export const X_LOGO = '<svg class="x-logo" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>';

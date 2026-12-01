@@ -1,0 +1,530 @@
+[
+  {
+    "id": "world-001",
+    "genre": "world",
+    "text": "西アジアや中央アジアのさばくでは、スイカを水のかわりにしてきた。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region01.html",
+      "title": "アフリカ南部からきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "西アジアや、中央アジア、ロシア南部などの砂漠()地帯()では、水の代わりや"
+    }
+  },
+  {
+    "id": "world-002",
+    "genre": "world",
+    "text": "キャベツは、{地中海|ちちゅうかい}のまわりで、古代ギリシャの時代から食べられていた。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region02.html",
+      "title": "地中海地域からきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "キャベツは、地中海沿岸()で、古代ギリシャ時代から食べられていました"
+    }
+  },
+  {
+    "id": "world-003",
+    "genre": "world",
+    "text": "ニンジンのふるさとは、アフガニスタンやイランの北部のあたり。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region03.html",
+      "title": "西・中央アジアからきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "ニンジンの原産地()はアフガニスタン、イランの北部のあたりです"
+    }
+  },
+  {
+    "id": "world-004",
+    "genre": "world",
+    "text": "ナスのふるさとはインド。日本には{平安時代|へいあんじだい}のはじめにやってきた。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region04.html",
+      "title": "インド～東南アジアからきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "ナスはインド東部、南東部が原産地()です。日本へは平安時代の初()めに入り"
+    }
+  },
+  {
+    "id": "world-005",
+    "genre": "world",
+    "text": "{柿|かき}は、外国でも日本の名前のまま「KAKI（カキ）」で通じる。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region05.html",
+      "title": "東アジアからきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "日本名の「カキ（KAKI）」が世界中で通用します"
+    }
+  },
+  {
+    "id": "world-006",
+    "genre": "world",
+    "text": "キウイフルーツの名前は、見た目がニュージーランドの{国鳥|こくちょう}「キウイ」に{似|に}ていたから。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region05.html",
+      "title": "東アジアからきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "外見がニュージーランドの国鳥「キウイ」に似()ていたことからその名がつけられました"
+    }
+  },
+  {
+    "id": "world-007",
+    "genre": "world",
+    "text": "日本カボチャのふるさとは中央アメリカ。日本にはポルトガルの船で{伝|つた}わった。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region06.html",
+      "title": "アメリカ・メキシコからきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "日本カボチャは、中央アメリカが原産地()です。日本へは室町時代()にポルトガル船によって伝()えられました"
+    }
+  },
+  {
+    "id": "world-008",
+    "genre": "world",
+    "text": "ブルーベリーは北アメリカ生まれ。{栽培|さいばい}の研究が始まったのは1906年という新しい{果物|くだもの}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region06.html",
+      "title": "アメリカ・メキシコからきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "ブルーベリーは北アメリカ原産()で、栽培()の研究が始まったのも1906年と、20世紀()生まれの新しい果物()です"
+    }
+  },
+  {
+    "id": "world-009",
+    "genre": "world",
+    "text": "トマトのふるさとは南アメリカのペルーやエクアドル。16{世紀|せいき}にヨーロッパへ{伝|つた}わった。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region07.html",
+      "title": "南アメリカからきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "トマトは南アメリカのペルー、エクアドルが原産地()です。16世紀()にジャガイモとともにヨーロッパに伝()えられました"
+    }
+  },
+  {
+    "id": "world-010",
+    "genre": "world",
+    "text": "いまのイチゴは、北アメリカの野イチゴとチリのイチゴを、ヨーロッパでかけあわせて生まれた。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region07.html",
+      "title": "南アメリカからきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "イチゴは北アメリカ原産()の野イチゴと、チリ産()のイチゴがヨーロッパでかけあわされて作られました"
+    }
+  },
+  {
+    "id": "world-011",
+    "genre": "world",
+    "text": "イチゴはオランダ人が日本に{伝|つた}えたので、むかしは「オランダイチゴ」とよばれた。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/agri/roots/region07.html",
+      "title": "南アメリカからきた農産物（こども農林水産省）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "日本へは江戸時代()に、オランダ人により伝()えられ、オランダイチゴ、草イチゴと呼()ばれました"
+    }
+  },
+  {
+    "id": "world-012",
+    "genre": "world",
+    "text": "モロッコなど北アフリカの{主食|しゅしょく}「クスクス」は、「世界{最小|さいしょう}のパスタ」ともよばれる。",
+    "source": {
+      "url": "https://www.jica.go.jp/domestic/hokkaido-hiroba/exhibition/1578961_24068.html",
+      "title": "企画展示「世界のごちそう展」スタート！ - ほっかいどう地球ひろば",
+      "publisher": "JICA（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "モロッコをはじめ北アフリカで広く食べられている主食で、「世界最小のパスタ」とも呼ばれる料理です"
+    }
+  },
+  {
+    "id": "world-013",
+    "genre": "world",
+    "text": "マラウイの「シマ」は、トウモロコシの{粉|こな}をねって作る、おもちのような{主食|しゅしょく}。",
+    "source": {
+      "url": "https://www.jica.go.jp/domestic/hokkaido-hiroba/exhibition/1578961_24068.html",
+      "title": "企画展示「世界のごちそう展」スタート！ - ほっかいどう地球ひろば",
+      "publisher": "JICA（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "マラウイ：シマ アフリカ南部でよく食べられる、トウモロコシ粉を練って作る、もちのような主食です"
+    }
+  },
+  {
+    "id": "world-014",
+    "genre": "world",
+    "text": "サモアでは、あまくないバナナ「ファイ」やタロイモをむして、ココナッツクリームで味をつける。",
+    "source": {
+      "url": "https://www.jica.go.jp/domestic/hokkaido-hiroba/exhibition/1578961_24068.html",
+      "title": "企画展示「世界のごちそう展」スタート！ - ほっかいどう地球ひろば",
+      "publisher": "JICA（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "サモア：サカウル・サカファイ タロイモやファイ（甘くないバナナ）を蒸し、ココナッツクリームで味付けした伝統的な料理です"
+    }
+  },
+  {
+    "id": "world-015",
+    "genre": "world",
+    "text": "ブータンの「エマダツィ」は、エマ＝{唐辛子|とうがらし}を、ダツィ＝チーズで{煮|に}こんだ{料理|りょうり}。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/bhutan_01.pdf",
+      "title": "世界の料理レシピシリーズ エマダツィ（ブータン）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "エマダツィ（Ema Datshi）は、エ マ（唐辛子）をダツィ（チーズ）で煮込んだ料理"
+    }
+  },
+  {
+    "id": "world-016",
+    "genre": "world",
+    "text": "セネガルの「チェブ・ジェン」は、チェブ＝米、ジェン＝魚。つまり「魚ごはん」。",
+    "source": {
+      "url": "https://www.jica.go.jp/overseas/senegal/others/food.html",
+      "title": "食から見えてくるセネガル",
+      "publisher": "JICA（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "チェブ・ジェン（チェブ＝米 ジェン＝魚 つまり魚ご飯）"
+    }
+  },
+  {
+    "id": "world-017",
+    "genre": "world",
+    "text": "セネガルで食べるお米の3分の2は、タイからやってくる。",
+    "source": {
+      "url": "https://www.jica.go.jp/overseas/senegal/others/food.html",
+      "title": "食から見えてくるセネガル",
+      "publisher": "JICA（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "このおコメ、3分の2がタイからの輸入です"
+    }
+  },
+  {
+    "id": "world-018",
+    "genre": "world",
+    "text": "セネガルの家では、大きなボール1つにもった{料理|りょうり}を、みんなでかこんで食べる。",
+    "source": {
+      "url": "https://www.jica.go.jp/overseas/senegal/others/food.html",
+      "title": "食から見えてくるセネガル",
+      "publisher": "JICA（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "たいていの場合大きなボール一つに盛り付けられ、みんなで囲んで食べます"
+    }
+  },
+  {
+    "id": "world-019",
+    "genre": "world",
+    "text": "ウズベキスタンでは、{大皿|おおざら}にもった「プロフ」を家族でかこんで、手で食べる。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/uzbekistan_01.pdf",
+      "title": "世界の料理レシピシリーズ プロフ（ウズベキスタン）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "家庭では、平たい 大皿にプロフを盛り、家族でそれを囲 んで手で食べます"
+    }
+  },
+  {
+    "id": "world-020",
+    "genre": "world",
+    "text": "ミャンマーの{麺|めん}{料理|りょうり}「モヒンガー」には、ナマズを入れる。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/myanmar_01.pdf",
+      "title": "世界の料理レシピシリーズ モヒンガー（ミャンマー）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "ミャンマーでは、モヒンガ―にナマズ を入れます"
+    }
+  },
+  {
+    "id": "world-021",
+    "genre": "world",
+    "text": "チリコンカンはメキシコ{料理|りょうり}と思われがち。でもメキシコでは、あまり食べない。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/mexico_01.pdf",
+      "title": "世界の料理レシピシリーズ チレ・コン・カルネ（メキシコ）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "日本ではチリコンカンとしてお馴染みのチレコンカルネは、 メキシコ料理と思われていますが、実はメキシコではあまり食 べません"
+    }
+  },
+  {
+    "id": "world-022",
+    "genre": "world",
+    "text": "メキシコ{料理|りょうり}は、日本食と同じように、ユネスコ{無形|むけい}文化{遺産|いさん}に{登録|とうろく}されている。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/mexico_01.pdf",
+      "title": "世界の料理レシピシリーズ チレ・コン・カルネ（メキシコ）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "メキシコ料理は日本食と同様、ユネスコ無形文化遺産に登録 されている"
+    }
+  },
+  {
+    "id": "world-023",
+    "genre": "world",
+    "text": "ドミニカ{共和国|きょうわこく}の白ごはん「アロス・ブランコ」は、お米に{塩|しお}と油を入れて{炊|た}く。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/dominicanrep_01.pdf",
+      "title": "世界の料理レシピシリーズ サンコーチョ（ドミニカ共和国）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "お米に塩と油を入れて炊いた「アロス・ブランコ （白ご飯）」"
+    }
+  },
+  {
+    "id": "world-024",
+    "genre": "world",
+    "text": "ジャマイカでは、ドラム{缶|かん}で作ったコンロ「ジャークパン」で、ジャークチキンを{焼|や}く。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/jamaica_01.pdf",
+      "title": "世界の料理レシピシリーズ ジャークチキン（ジャマイカ）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "ジャマイカでは写真のように ドラム缶から作られた特製 コンロ「ジャークパン」で ジャークチキンを焼き売ら れていました"
+    }
+  },
+  {
+    "id": "world-025",
+    "genre": "world",
+    "text": "ベトナムの{麺|めん}{料理|りょうり}には{野菜|やさい}のお皿がついてきて、すきな{野菜|やさい}だけを自分でえらんでのせる。",
+    "source": {
+      "url": "https://www.jica.go.jp/volunteer/localgohan/index.html",
+      "title": "【つくってみた】世界の（ど）ローカルごはんを人気動画クリエイターが再現！",
+      "publisher": "JICA海外協力隊（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "麺の付け合わせとして、野菜がいろいろ入ったお皿が登場し、ベトナム人はその中から、自分の好みの野菜だけを選んでトッピングします"
+    }
+  },
+  {
+    "id": "world-026",
+    "genre": "world",
+    "text": "ネパールのつけもの「アチャール」は、豆スープとごはんのセット「ダルバート」といっしょに食べる。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/nepal_01.pdf",
+      "title": "世界の料理レシピシリーズ アチャール（ネパール）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "ネパールのお漬物です！ダルバート(豆 スープとご飯や野菜の煮物のセット)というネパ ールの定番メニューと一緒に食べることが多い"
+    }
+  },
+  {
+    "id": "world-027",
+    "genre": "world",
+    "text": "タンザニアの「チップシマヤイ」は、チップシ＝ジャガイモ、マヤイ＝{卵|たまご}。フライドポテトを{卵|たまご}でとじる。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/tanzania_01.pdf",
+      "title": "世界の料理レシピシリーズ チップシマヤイ（タンザニア）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "チップシはジャガイモ、 マヤイは卵の意で、フラ イドポテトを卵で閉じる 料理です"
+    }
+  },
+  {
+    "id": "world-028",
+    "genre": "world",
+    "text": "ペルーの「セビチェ」は海ぞいでよく食べるけれど、アンデスの山では川の魚で作る。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/peru_01.pdf",
+      "title": "世界の料理レシピシリーズ セビチェ（ペルー）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "セビチェは主に太平洋側に面す る地域で食されますが、アンデス の山岳地域では、川にいる淡水魚 で料理します"
+    }
+  },
+  {
+    "id": "world-029",
+    "genre": "world",
+    "text": "ブラジルのバイーヤ州の「ムケッカ」は、西アフリカから来た真っ赤なパーム油とココナッツミルクで作る。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/brazil_01.pdf",
+      "title": "世界の料理レシピシリーズ ムケッカ（ブラジル）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "バイーヤ州発祥のものは、かつてアフリカからの奴隷の上陸地だったこともあり西 アフリカ由来の真っ赤なデンデ油（パームオイル）やココナッツミルクを使用します"
+    }
+  },
+  {
+    "id": "world-030",
+    "genre": "world",
+    "text": "トンガの{料理|りょうり}「オタイカ」は、トンガ語で「オタ」が生、「イカ」が魚という{意味|いみ}。",
+    "source": {
+      "url": "https://www.jica.go.jp/chugoku/enterprise/volunteer/recipe/ku57pq00000m0upf-att/tonga_01.pdf",
+      "title": "世界の料理レシピシリーズ オタイカ（トンガ）",
+      "publisher": "JICA（国際協力機構）中国センター",
+      "checked": "2026-12-01",
+      "quote": "トンガ語で「オタ」は生、 「イカ」は魚という意味"
+    }
+  },
+  {
+    "id": "world-031",
+    "genre": "world",
+    "text": "ボリビアの{炊|た}きこみごはん「マハディート」は、ベニノキ入りの{調味料|ちょうみりょう}で色をつける。",
+    "source": {
+      "url": "https://www.jica.go.jp/volunteer/localgohan/index.html",
+      "title": "【つくってみた】世界の（ど）ローカルごはんを人気動画クリエイターが再現！",
+      "publisher": "JICA海外協力隊（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "ボリビアでは天然の着色料ウルク（ベニノキ）入りの調味料で色をつけます"
+    }
+  },
+  {
+    "id": "world-032",
+    "genre": "world",
+    "text": "ソロモン{諸島|しょとう}の「ミルキム」は、ココナッツミルクで{煮|に}こむ{伝統|でんとう}{料理|りょうり}。",
+    "source": {
+      "url": "https://www.jica.go.jp/volunteer/localgohan/index.html",
+      "title": "【つくってみた】世界の（ど）ローカルごはんを人気動画クリエイターが再現！",
+      "publisher": "JICA海外協力隊（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "ミルキムはソロモンの伝統的な料理で、ココナッツミルクを使用した煮込み料理のことです"
+    }
+  },
+  {
+    "id": "world-033",
+    "genre": "world",
+    "text": "ガーナの{国民|こくみん}食「ワチェ」は、赤い葉っぱで色をつけた豆ごはん。",
+    "source": {
+      "url": "https://www.jica.go.jp/volunteer/localgohan/index.html",
+      "title": "【つくってみた】世界の（ど）ローカルごはんを人気動画クリエイターが再現！",
+      "publisher": "JICA海外協力隊（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "ガーナの国民食「ワチェ」とは、赤色の葉で色をつけた豆ごはん"
+    }
+  },
+  {
+    "id": "world-034",
+    "genre": "world",
+    "text": "ガーナでは、食べものを分けるとき「You are invited!（あなたもどうぞ）」と言う。",
+    "source": {
+      "url": "https://www.jica.go.jp/volunteer/localgohan/index.html",
+      "title": "【つくってみた】世界の（ど）ローカルごはんを人気動画クリエイターが再現！",
+      "publisher": "JICA海外協力隊（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "「You are invited!」これはガーナでよく使われる独特の英語表現です。食べ物をシェアする時に「あなたもどうぞ」という意味で使われます"
+    }
+  },
+  {
+    "id": "world-035",
+    "genre": "world",
+    "text": "カンボジアの定番おかず「チャークニャイサッモアン」は、クメール語で「とり肉のしょうがいため」。",
+    "source": {
+      "url": "https://www.jica.go.jp/volunteer/localgohan/index.html",
+      "title": "【つくってみた】世界の（ど）ローカルごはんを人気動画クリエイターが再現！",
+      "publisher": "JICA海外協力隊（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "チャークニャイサッモアンはクメール語で鶏肉の生姜炒め。カンボジアでは定番のおかずです"
+    }
+  },
+  {
+    "id": "world-036",
+    "genre": "world",
+    "text": "ルワンダの家庭{料理|りょうり}「イギサフリヤ」は、お{祝|いわ}いなど{特別|とくべつ}な日に、とり肉を入れる。",
+    "source": {
+      "url": "https://www.jica.go.jp/volunteer/localgohan/index.html",
+      "title": "【つくってみた】世界の（ど）ローカルごはんを人気動画クリエイターが再現！",
+      "publisher": "JICA海外協力隊（国際協力機構）",
+      "checked": "2026-12-01",
+      "quote": "イギサフリヤはルワンダの家庭料理ですが、肉は高価なので、お祝いなどの特別な日に鶏肉を入れます"
+    }
+  },
+  {
+    "id": "world-037",
+    "genre": "world",
+    "text": "ジャガイモの{歴史|れきし}は{約|やく}8000年前、南米アンデスのチチカカ湖のまわりで始まった。",
+    "source": {
+      "url": "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/en",
+      "title": "The potato’s travel through ages and continents",
+      "publisher": "FAO（国連食糧農業機関）",
+      "checked": "2026-12-01",
+      "quote": "The potato has a long history that began in the Andes of South America about 8 000 years ago when communities of hunters and gatherers began domesticating wild potato plants that grew around Lake Titicaca"
+    }
+  },
+  {
+    "id": "world-038",
+    "genre": "world",
+    "text": "スペインで育ったジャガイモは、ヨーロッパ中におくりものとして送られ、ローマ{教皇|きょうこう}にも{届|とど}いた。",
+    "source": {
+      "url": "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/en",
+      "title": "The potato’s travel through ages and continents",
+      "publisher": "FAO（国連食糧農業機関）",
+      "checked": "2026-12-01",
+      "quote": "These tubers grown in Spain were then sent around Europe as exotic gifts to botanists and even prominent figures like the Pope"
+    }
+  },
+  {
+    "id": "world-039",
+    "genre": "world",
+    "text": "ペルーのアンデスでは、ほしたジャガイモ「チューニョ」を、何年も{保存|ほぞん}しておく。",
+    "source": {
+      "url": "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/en",
+      "title": "The potato’s travel through ages and continents",
+      "publisher": "FAO（国連食糧農業機関）",
+      "checked": "2026-12-01",
+      "quote": "Dehydrated potatoes, called chuño, are conserved for years"
+    }
+  },
+  {
+    "id": "world-040",
+    "genre": "world",
+    "text": "チュニジアには、すなの上で作物を育てる「ラムリ」という{農法|のうほう}がある。",
+    "source": {
+      "url": "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/en",
+      "title": "The potato’s travel through ages and continents",
+      "publisher": "FAO（国連食糧農業機関）",
+      "checked": "2026-12-01",
+      "quote": "farmers use a unique technique called Ramli , which consists of growing food on sand"
+    }
+  },
+  {
+    "id": "world-041",
+    "genre": "world",
+    "text": "ポルトガルのバローゾ地方では、ジャガイモが「白い金」とよばれている。",
+    "source": {
+      "url": "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/en",
+      "title": "The potato’s travel through ages and continents",
+      "publisher": "FAO（国連食糧農業機関）",
+      "checked": "2026-12-01",
+      "quote": "Potatoes are considered the “white gold” of the Barroso region in Portugal"
+    }
+  },
+  {
+    "id": "world-042",
+    "genre": "world",
+    "text": "キヌアは、いまではフランスやイギリスなど70か国{以上|いじょう}で育てられている。",
+    "source": {
+      "url": "https://www.fao.org/quinoa/en/",
+      "title": "Quinoa",
+      "publisher": "FAO（国連食糧農業機関）",
+      "checked": "2026-12-01",
+      "quote": "Quinoa cultivation is spreading and now occurs in more than 70 countries, including France, England"
+    }
+  },
+  {
+    "id": "world-043",
+    "genre": "world",
+    "text": "スペインの「セニア」地方には、古いオリーブの木が世界でいちばんたくさん集まっている。",
+    "source": {
+      "url": "https://www.fao.org/giahs/giahs-around-the-world/spain-senia-ancient-olive-trees/en",
+      "title": "The Agricultural System Ancient Olive Trees Territorio Sénia, Spain",
+      "publisher": "FAO（国連食糧農業機関）",
+      "checked": "2026-12-01",
+      "quote": "has the highest concentration of ancient olive trees in the world"
+    }
+  },
+  {
+    "id": "world-044",
+    "genre": "world",
+    "text": "中国の{貴州|きしゅう}では、田んぼでお米を作りながら、魚とアヒルもいっしょに育ててきた。",
+    "source": {
+      "url": "https://www.fao.org/giahs/giahs-around-the-world/china-dong-rice-fish-duck-system/en",
+      "title": "Dong’s Rice Fish Duck System, China",
+      "publisher": "FAO（国連食糧農業機関）",
+      "checked": "2026-12-01",
+      "quote": "Dong people in Southwest of Guizhou used to cultivating rice and simultaneously stocking fish and duck"
+    }
+  }
+]
