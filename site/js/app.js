@@ -1,15 +1,8 @@
 // どうでもいい研究所 — 画面のうごき
 import { randomComparison } from "./compare.js";
+import { GENRES as BASE_GENRES, esc, plain, reportNo, ruby, triviaPath } from "./shared.js";
 
-const GENRES = {
-  animal: { label: "どうぶつ", icon: "🐘" },
-  food: { label: "たべもの", icon: "🍙" },
-  body: { label: "からだ", icon: "💪" },
-  space: { label: "うちゅう", icon: "🪐" },
-  ride: { label: "のりもの・たてもの", icon: "🚄" },
-  word: { label: "ことば・もの", icon: "📏" },
-  compare: { label: "比べっこ", icon: "⚖️" },
-};
+const GENRES = { ...BASE_GENRES, compare: { label: "比べっこ", icon: "⚖️" } };
 const KIND_LABEL = { length: "長さ", mass: "重さ", speed: "速さ", area: "広さ", energy: "エネルギー" };
 const COMPARE_SHARE = 0.4; // 比べっこを出す割合
 const SAYINGS = [
@@ -25,19 +18,6 @@ let data = null;
 let deck = [];
 let busy = false;
 let current = null;
-
-// ---- 文字の安全な組み立て（{漢字|よみ} をふりがなにする）
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-export const ruby = (s) =>
-  esc(s).replace(/\{([^|}]+)\|([^}]+)\}/g, "<ruby>$1<rt>$2</rt></ruby>");
-const plain = (s) => String(s).replace(/\{([^|}]+)\|([^}]+)\}/g, "$1");
-
-// ---- 研究報告の番号（同じ雑学にはいつも同じ番号）
-function reportNo(key) {
-  let h = 2166136261;
-  for (const ch of key) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); }
-  return String((h >>> 0) % 10000).padStart(4, "0");
-}
 
 function shuffle(a) {
   for (let i = a.length - 1; i > 0; i--) {
@@ -170,7 +150,9 @@ async function pull() {
 async function share() {
   if (!current) return;
   const text = shareText(current);
-  const url = location.href.split("#")[0];
+  // 手書き雑学は、その雑学だけのページを共有する（検索にも乗りやすい）
+  const home = new URL("./", location.href).href;
+  const url = current.type === "trivia" ? new URL(triviaPath(current.key), home).href : home;
   try {
     if (navigator.share) { await navigator.share({ text, url }); return; }
     await navigator.clipboard.writeText(`${text}\n${url}`);

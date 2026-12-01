@@ -51,6 +51,12 @@ npm run import          # 比べっこの材料を一次データから取りこ
 
 `site/` フォルダをそのまま GitHub Pages などに置けば公開できます。
 
+検索エンジン向けに、手書き雑学は 1 こずつ静的ページ（`site/r/`）と、ジャンルごとの一覧（`site/g/`）にも書き出しています。公開先の URL が決まったら、次のようにビルドすると `sitemap.xml` と `robots.txt` も作られます。
+
+```bash
+SITE_URL=https://example.github.io/dodemo-lab/ npm run build
+```
+
 ## 雑学をふやしたい人へ
 
 1. `data/trivia/<ジャンル>.json` に 1 件たします（形は [docs/DATA.md](docs/DATA.md)）。

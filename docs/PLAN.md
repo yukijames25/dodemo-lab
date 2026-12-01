@@ -15,6 +15,7 @@
 | N1 | スマホ幅（360px〜）で見やすい | スクリーンショット |
 | N2 | オフラインで動く（PWA / Service Worker） | E2E（オフラインで再読み込み） |
 | N3 | 見るときに外部 API を呼ばない・生成 AI を使わない | コードレビュー（fetch は自サイト内のみ） |
+| N4 | 検索エンジンから雑学が見える（JS なしでも本文が HTML にある） | E2E（JS オフで雑学ページ・ジャンル一覧をたどる） |
 
 ### 失敗の条件（1つでもあれば出さない）
 - 出典なし、または「〜らしい」「〜といわれ」「諸説」などの伝聞表現 → validate で失敗
@@ -31,11 +32,15 @@ scripts/validate.mjs    検証（出典なし・NG表現・比べっこの全組
 scripts/check-sources.mjs  出典ページに原文があるか全件確認（ネット必要）
 scripts/build.mjs       site/ にデータをまとめる
 site/                   公開する静的サイト（素の HTML/CSS/JS、フレームワークなし）
+site/r/<id>.html        手書き雑学1こずつの静的ページ（build が作る。検索・シェア用）
+site/g/<genre>.html     ジャンルごとの一覧ページ（build が作る）
 tests/                  node:test の単体テスト、Playwright の E2E
 ```
 
 - フレームワークなし（素の HTML/JS）。依存ゼロで長く動く・PWA 化が簡単なため。
 - 見るときの通信は自サイトの `data.json` だけ。Service Worker が全部をキャッシュする。
+- 検索対策：ボタンで出す雑学は検索エンジンから見えないので、手書き雑学を1こずつ静的ページにも書き出す。比べっこ（数千通り）は似たページが大量にできるので書き出さない。
+- `SITE_URL` を指定して build すると、canonical・`sitemap.xml`・`robots.txt` も作る（公開先が決まってから）。
 
 ## 3. データの決まり
 → [DATA.md](DATA.md)

@@ -86,6 +86,32 @@ test("スマホ幅（360px）で横にはみ出さない", async () => {
   await ctx.close();
 });
 
+test("JS なしでも雑学が HTML に書いてある（検索エンジン向け）", async () => {
+  const { readdirSync } = await import("node:fs");
+  const { loadTrivia } = await import("../../scripts/lib/load-data.mjs");
+  const trivia = loadTrivia();
+  // 全ページがそろっている
+  assert.equal(readdirSync(join(ROOT, "site", "r")).length, trivia.length);
+  // JS を切ったブラウザで、1ページの中身と出典リンクが見える
+  const ctx = await browser.newContext({ javaScriptEnabled: false });
+  const page = await ctx.newPage();
+  const t = trivia[0];
+  await page.goto(new URL(`r/${t.id}.html`, base).href);
+  const h1 = (await page.textContent("h1")).replace(/\s/g, "");
+  assert.ok(h1.length > 5);
+  assert.match(await page.title(), /どうでもいい研究所/);
+  assert.equal(await page.getAttribute(".refs a", "href"), t.source.url);
+  assert.ok((await page.getAttribute('meta[name="description"]', "content")).length > 20);
+  // トップ → ジャンル一覧 → 雑学ページ と、ふつうのリンクでたどれる
+  await page.goto(base);
+  await page.click('.genre-nav a[href="g/space.html"]');
+  const n = await page.$$eval(".genre-list a", (as) => as.length);
+  assert.equal(n, trivia.filter((x) => x.genre === "space").length);
+  await page.click(".genre-list a >> nth=0");
+  assert.match(page.url(), /\/r\/space-\d+\.html$/);
+  await ctx.close();
+});
+
 test("一度ひらけば、オフラインでも動く", async () => {
   const { ctx, page } = await phone();
   await page.evaluate(() => navigator.serviceWorker.ready);

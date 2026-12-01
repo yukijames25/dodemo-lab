@@ -2,9 +2,11 @@
 // data/ の JSON を1つにまとめて site/data.json を作り、Service Worker を作りなおす。
 // 検証（validate）に通らないデータがあるときは作らない。
 import { createHash } from "node:crypto";
-import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { loadMaterials, loadTrivia, ROOT, strip } from "./lib/load-data.mjs";
+import { genrePage, sitemap, triviaPage } from "./lib/pages.mjs";
+import { GENRES, genrePath, triviaPath } from "../site/js/shared.js";
 import { validateComparisons, validateMaterials, validateTrivia } from "./validate.mjs";
 
 const trivia = loadTrivia();
@@ -18,6 +20,33 @@ if (errors.length) {
 }
 
 const SITE = join(ROOT, "site");
+
+// ---- 検索エンジン向けの静的ページ（手書き雑学1こずつ＋ジャンル一覧）
+// SITE_URL（例: https://example.github.io/dodemo-lab/）があるときだけ、絶対URLが必要な
+// canonical・sitemap.xml・robots.txt も作る。
+const siteUrl = process.env.SITE_URL ? process.env.SITE_URL.replace(/\/?$/, "/") : null;
+for (const dir of ["r", "g"]) {
+  rmSync(join(SITE, dir), { recursive: true, force: true }); // 前回のビルドで作ったページを作りなおす
+  mkdirSync(join(SITE, dir), { recursive: true });
+}
+const pagePaths = [];
+for (const genre of Object.keys(GENRES)) {
+  const items = trivia.filter((t) => t.genre === genre);
+  if (items.length === 0) continue;
+  items.forEach((t, i) => {
+    writeFileSync(join(SITE, triviaPath(t.id)), triviaPage(t, { prev: items[i - 1], next: items[i + 1], siteUrl }));
+    pagePaths.push(triviaPath(t.id));
+  });
+  writeFileSync(join(SITE, genrePath(genre)), genrePage(genre, items, { siteUrl }));
+  pagePaths.push(genrePath(genre));
+}
+for (const f of ["sitemap.xml", "robots.txt"]) rmSync(join(SITE, f), { force: true });
+if (siteUrl) {
+  const lastmod = trivia.map((t) => t.source.checked).sort().pop();
+  writeFileSync(join(SITE, "sitemap.xml"), sitemap(["", ...pagePaths.sort()], siteUrl, lastmod));
+  writeFileSync(join(SITE, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${new URL("sitemap.xml", siteUrl).href}\n`);
+}
+
 const data = {
   trivia: trivia.map(strip),
   materials: materials.map(strip),
@@ -47,3 +76,4 @@ writeFileSync(join(SITE, "sw.js"), sw);
 
 console.log(`site/data.json: 雑学 ${data.trivia.length}こ・材料 ${data.materials.length}こ・組み合わせ ${data.pairCount}通り`);
 console.log(`site/sw.js: ${version}（${assets.length}ファイル）`);
+console.log(`静的ページ: ${pagePaths.length}ページ${siteUrl ? `、sitemap.xml（${siteUrl}）` : "（SITE_URL がないので sitemap.xml は作りません）"}`);
