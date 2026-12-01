@@ -312,18 +312,6 @@
     }
   },
   {
-    "id": "japan-e027",
-    "genre": "japan",
-    "text": "日本でいちばん南にある島「{沖ノ鳥島|おきのとりしま}」も、{東京都|とうきょうと}。",
-    "source": {
-      "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm",
-      "title": "日本の東西南北端点の経度緯度",
-      "publisher": "国土地理院",
-      "checked": "2026-12-01",
-      "quote": "最南端 東京都 沖ノ鳥島"
-    }
-  },
-  {
     "id": "japan-e028",
     "genre": "japan",
     "text": "{東京都|とうきょうと}の広さは、小さいほうから数えて全国3番目。",
