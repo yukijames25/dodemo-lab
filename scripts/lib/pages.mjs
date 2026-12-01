@@ -1,0 +1,124 @@
+// 検索エンジン向けの静的ページを作る。
+// JS で雑学を出すトップページは、検索エンジンからは中身が見えないので、
+// 手書き雑学を1こずつ HTML に書き出し、ジャンルごとの一覧からリンクする。
+import { esc, GENRES, genrePath, plain, reportNo, ruby, triviaPath } from "../../docs/js/shared.js";
+
+const SITE_NAME = "どうでもいい研究所";
+
+function layout({ title, description, path, siteUrl, body, ogType = "article" }) {
+  const canonical = siteUrl ? new URL(path, siteUrl).href : null;
+  const ogImage = siteUrl ? new URL("icons/og.png", siteUrl).href : "../icons/og.png";
+  return `<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<meta name="theme-color" content="#ffd23f">
+${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n` : ""}<meta property="og:type" content="${ogType}">
+<meta property="og:site_name" content="${SITE_NAME}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:image" content="${esc(ogImage)}">
+${canonical ? `<meta property="og:url" content="${esc(canonical)}">\n` : ""}<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="static-page">
+<header class="site-head small-head">
+  <p class="logo"><a href="../"><span class="logo-sub">ためにならない</span>どうでもいい<ruby>研究所<rt>けんきゅうじょ</rt></ruby></a></p>
+</header>
+<main>
+${body}
+</main>
+<footer class="site-foot">
+  <p>ぜんぶの雑学に<ruby>出典<rt>しゅってん</rt></ruby>があります。生成AIは使っていません。</p>
+</footer>
+</body>
+</html>
+`;
+}
+
+function refsHtml(source) {
+  return `<ol class="refs"><li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.title)}</a>
+      <span class="meta">（${esc(source.publisher)}・${esc(source.checked)} 確認）</span></li></ol>`;
+}
+
+/** 手書き雑学1こぶんのページ */
+export function triviaPage(t, { prev, next, siteUrl }) {
+  const g = GENRES[t.genre];
+  const text = plain(t.text);
+  const no = reportNo(t.id);
+  const body = `
+  <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › <a href="../${genrePath(t.genre)}">${esc(g.label)}</a> › 研究報告 No.${no}</nav>
+  <article class="card page-card">
+    <header class="card-head">
+      <span class="card-no">研究報告 No.${no}</span>
+      <span class="card-genre">${esc(g.label)}</span>
+    </header>
+    <div class="card-body"><h1 class="fact">${ruby(t.text)}</h1></div>
+    <div class="stamp" aria-label="出典確認済"><span class="stamp-top">出典</span><span class="stamp-main">確認済</span></div>
+    <footer class="card-refs">
+      <h2 class="refs-title"><ruby>参考文献<rt>さんこうぶんけん</rt></ruby></h2>
+      ${refsHtml(t.source)}
+      <blockquote class="quote" cite="${esc(t.source.url)}">出典の原文：「${esc(t.source.quote)}」</blockquote>
+      <p class="card-brand">どうでもいい研究所</p>
+    </footer>
+  </article>
+  <p class="cta"><a class="lever lever-link" href="../"><span class="lever-knob" aria-hidden="true"></span><span class="lever-label">レバーをひいて、ほかの雑学を見る</span></a></p>
+  <nav class="page-nav" aria-label="となりの研究報告">
+    ${prev ? `<a rel="prev" href="../${triviaPath(prev.id)}">← ${esc(short(plain(prev.text)))}</a>` : "<span></span>"}
+    ${next ? `<a rel="next" href="../${triviaPath(next.id)}">${esc(short(plain(next.text)))} →</a>` : "<span></span>"}
+  </nav>
+  <p class="back"><a href="../${genrePath(t.genre)}">${esc(g.label)}の研究報告いちらんへ</a></p>`;
+  return layout({
+    title: `${short(text, 40)}｜${g.label}の雑学｜${SITE_NAME}`,
+    description: `${text}（出典：${t.source.publisher}）どうでもいい研究所の研究報告 No.${no}。`,
+    path: triviaPath(t.id),
+    siteUrl,
+    body,
+  });
+}
+
+/** ジャンルごとの一覧ページ */
+export function genrePage(genre, items, { siteUrl }) {
+  const g = GENRES[genre];
+  const others = Object.entries(GENRES)
+    .filter(([k]) => k !== genre)
+    .map(([k, v]) => `<a href="../${genrePath(k)}">${v.icon} ${esc(v.label)}</a>`)
+    .join(" ");
+  const body = `
+  <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › ${esc(g.label)}</nav>
+  <h1 class="page-title">${g.icon} ${esc(g.label)}の どうでもいい雑学 <small>${items.length}こ</small></h1>
+  <p class="page-lead">ぜんぶ出典つき。タップすると研究報告と参考文献が見られます。</p>
+  <ol class="genre-list">
+    ${items.map((t) => `<li><a href="../${triviaPath(t.id)}">${ruby(t.text)}</a></li>`).join("\n    ")}
+  </ol>
+  <p class="cta"><a class="lever lever-link" href="../"><span class="lever-knob" aria-hidden="true"></span><span class="lever-label">レバーをひいて、ランダムに見る</span></a></p>
+  <nav class="other-genres" aria-label="ほかのジャンル">${others}</nav>`;
+  return layout({
+    title: `${g.label}の どうでもいい雑学 ${items.length}こ｜${SITE_NAME}`,
+    description: `${g.label}の「へぇ〜、でもどうでもいい！」雑学を${items.length}こ。ぜんぶ出典つき。たとえば「${plain(items[0].text)}」`,
+    path: genrePath(genre),
+    siteUrl,
+    body,
+    ogType: "website",
+  });
+}
+
+export function sitemap(paths, siteUrl, lastmod) {
+  const urls = paths
+    .map((p) => `  <url><loc>${esc(new URL(p, siteUrl).href)}</loc><lastmod>${lastmod}</lastmod></url>`)
+    .join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls}
+</urlset>
+`;
+}
+
+function short(s, n = 24) {
+  return s.length > n ? s.slice(0, n - 1) + "…" : s;
+}

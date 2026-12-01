@@ -1,0 +1,386 @@
+[
+  {
+    "id": "word-001",
+    "genre": "word",
+    "text": "天気{予報|よほう}の「{未明|みめい}」は、夜中の0時から3時ごろまでのこと。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html",
+      "title": "予報用語 時に関する用語",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "未明 午前０時から午前３時頃まで"
+    }
+  },
+  {
+    "id": "word-002",
+    "genre": "word",
+    "text": "天気{予報|よほう}の「一時雨」は、雨がつづけて{降|ふ}るのが{予報|よほう}の時間の4分の1より短いとき。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html",
+      "title": "予報用語 時に関する用語",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "一時 現象が連続的に起こり、その現象の発現期間が予報期間の1/4未満のとき"
+    }
+  },
+  {
+    "id": "word-003",
+    "genre": "word",
+    "text": "{気象庁|きしょうちょう}の{週間|しゅうかん}天気{予報|よほう}では、「{週末|しゅうまつ}」という言葉を使わない。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html",
+      "title": "予報用語 時に関する用語",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "週末 土、日曜日。 備考 週間天気予報では、期間の終わりとまぎらわしいので用いない"
+    }
+  },
+  {
+    "id": "word-004",
+    "genre": "word",
+    "text": "{気象庁|きしょうちょう}の{予報|よほう}では、{時刻|じこく}を「24時」とは言わず「0時」と言う。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html",
+      "title": "予報用語 時に関する用語",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "時刻として用いる場合には０時を用いる"
+    }
+  },
+  {
+    "id": "word-005",
+    "genre": "word",
+    "text": "{最高|さいこう}気温が40度{以上|いじょう}の日は「{酷暑日|こくしょび}」とよぶ。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+      "title": "予報用語 気温、湿度",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "酷暑日 日最高気温が40度以上の日"
+    }
+  },
+  {
+    "id": "word-006",
+    "genre": "word",
+    "text": "空の8わりが雲でおおわれていても、天気は「晴れ」になる。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/tenki.html",
+      "title": "予報用語 天気",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "晴れ 全雲量が２以上８以下の状態"
+    }
+  },
+  {
+    "id": "word-007",
+    "genre": "word",
+    "text": "天気の{種類|しゅるい}は、日本では15{種類|しゅるい}。世界の決まりでは96{種類|しゅるい}もある。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/tenki.html",
+      "title": "予報用語 天気",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "気象庁では国内用として、次の15種類に分けているが、国際的には96種類が決められている"
+    }
+  },
+  {
+    "id": "word-008",
+    "genre": "word",
+    "text": "{気象庁|きしょうちょう}は「よい天気」という言葉を使わない。雨がほしいときは、雨のほうが「よい天気」だから。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/tenki.html",
+      "title": "予報用語 天気",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "意味がいろいろに解釈され誤解をまねきやすいので用いない。少雨のときには、晴れよりも雨のほうがよい天気ともいえる"
+    }
+  },
+  {
+    "id": "word-009",
+    "genre": "word",
+    "text": "{気象情報|きしょうじょうほう}では「マイナス9度」と言わず、「{氷点下|ひょうてんか}9度」と言う。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+      "title": "予報用語 気温、湿度",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "気象情報では「氷点下」を使用し、「マイナス９度」といった表現はしない"
+    }
+  },
+  {
+    "id": "word-010",
+    "genre": "word",
+    "text": "空から{降|ふ}る氷のつぶは、{直径|ちょっけい}5mm{以上|いじょう}だと「ひょう」、それより小さいと「あられ」。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+      "title": "予報用語 降水",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "直径５mm以上は「ひょう」とする"
+    }
+  },
+  {
+    "id": "word-011",
+    "genre": "word",
+    "text": "{気象庁|きしょうちょう}の「{雷|かみなり}」は、ゴロゴロ鳴る音があるもの。ピカッと光るだけでは{雷|かみなり}にふくめない。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kori.html",
+      "title": "予報用語 氷、霜、霧、雷、日照時間",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "雷電（雷鳴および電光）がある状態。 備考 電光のみは含まない"
+    }
+  },
+  {
+    "id": "word-012",
+    "genre": "word",
+    "text": "天気{予報|よほう}では「{霜|しも}が{降|ふ}る」とは言わず、「{霜|しも}がおりる」と言う。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kori.html",
+      "title": "予報用語 氷、霜、霧、雷、日照時間",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "霜が降る → 霜がおりる"
+    }
+  },
+  {
+    "id": "word-013",
+    "genre": "word",
+    "text": "{気象庁|きしょうちょう}は「かすみ」という言葉を使わない。{観測|かんそく}での決まりがないから。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kori.html",
+      "title": "予報用語 氷、霜、霧、雷、日照時間",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "かすみ 備考 気象観測において定義がされていないので用いない"
+    }
+  },
+  {
+    "id": "word-014",
+    "genre": "word",
+    "text": "「{積雪|せきせつ}0cm」は、雪がないという意味ではない。地面の半分{以上|いじょう}が雪におおわれていること。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+      "title": "予報用語 降水",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "「積雪０cm」とは、露場(観測を行う場所)の地面の半ば以上を雪が覆う現象"
+    }
+  },
+  {
+    "id": "word-015",
+    "genre": "word",
+    "text": "天気{予報|よほう}では、「{雷雨|らいう}が{降|ふ}る」ではなく「{雷雨|らいう}がある」と言う。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+      "title": "予報用語 降水",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "「雷雨」は「降る」と言わずに「ある」という"
+    }
+  },
+  {
+    "id": "word-016",
+    "genre": "word",
+    "text": "「{小雨|こさめ}」は、何時間{降|ふ}りつづいても、雨の{量|りょう}が1mmにとどかないくらいの雨。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+      "title": "予報用語 降水",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "小雨 数時間続いても雨量が１mmに達しないくらいの雨"
+    }
+  },
+  {
+    "id": "word-017",
+    "genre": "word",
+    "text": "「北の風」は、北へむかう風ではなく、北から{吹|ふ}いてくる風のこと。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html",
+      "title": "予報用語 風",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "風向 風の吹いてくる方向"
+    }
+  },
+  {
+    "id": "word-018",
+    "genre": "word",
+    "text": "「だし」という風の名前は、{陸|りく}から海へ{吹|ふ}いて、船出に{便利|べんり}な風だったことからきている。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html",
+      "title": "予報用語 風",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "陸から海に向かって吹き、船出に便利な風であることからきた風の名"
+    }
+  },
+  {
+    "id": "word-019",
+    "genre": "word",
+    "text": "雪と雨がまじった「みぞれ」がふっても、その冬の「{初雪|はつゆき}」になる。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+      "title": "予報用語 季節現象",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "初雪 ８月１日から翌年の７月３１日までに初めて降る雪。みぞれでもよい"
+    }
+  },
+  {
+    "id": "word-020",
+    "genre": "word",
+    "text": "「さつき晴れ」は、もともとは{梅雨|つゆ}の合間の晴れのことだった。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+      "title": "予報用語 季節現象",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "本来は旧暦の５月（さつき）からきたことばで、梅雨の合間の晴れのことを指していた"
+    }
+  },
+  {
+    "id": "word-021",
+    "genre": "word",
+    "text": "{気象庁|きしょうちょう}は「{桜|さくら}前線」と言わず、「{桜|さくら}の開花日の等期日線」とよぶ。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+      "title": "予報用語 季節現象",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "桜前線 → 桜の開花日の等期日線"
+    }
+  },
+  {
+    "id": "word-022",
+    "genre": "word",
+    "text": "日本が考えた台風の名前は、「コグマ」「トケイ」など、{星座|せいざ}の名前10こ。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/typhoon/1-5.html",
+      "title": "台風の番号とアジア名の付け方",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "140個のアジア名のうち日本からは、星座名に由来する名前10個を提案しています"
+    }
+  },
+  {
+    "id": "word-023",
+    "genre": "word",
+    "text": "マカオが考えた台風の名前「バビンカ」は、「プリン」という意味。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/typhoon/1-5.html",
+      "title": "台風の番号とアジア名の付け方",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "マカオ Bebinca バビンカ プリン"
+    }
+  },
+  {
+    "id": "word-024",
+    "genre": "word",
+    "text": "中国が考えた台風の名前「ウーコン」は、「{孫悟空|そんごくう}」のこと。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/typhoon/1-5.html",
+      "title": "台風の番号とアジア名の付け方",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "中国 Wukong ウーコン （孫）悟空"
+    }
+  },
+  {
+    "id": "word-025",
+    "genre": "word",
+    "text": "台風が弱まって「{熱帯|ねったい}{低気圧|ていきあつ}」になり、また台風にもどっても、番号は同じまま。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/typhoon/1-5.html",
+      "title": "台風の番号とアジア名の付け方",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "一度発生した台風が衰えて「熱帯低気圧」になった後で再び発達して台風になった場合は同じ番号を付けます"
+    }
+  },
+  {
+    "id": "word-026",
+    "genre": "word",
+    "text": "日本でいちばん南にある島「{沖ノ鳥島|おきのとりしま}」は、東京都にある。",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm",
+      "title": "日本の東西南北端点の経度緯度",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "最南端 東京都 沖ノ鳥島"
+    }
+  },
+  {
+    "id": "word-027",
+    "genre": "word",
+    "text": "国土地理院の地図で使われている地図記号には、{著作権|ちょさくけん}がない。だれでも自由に使える。",
+    "source": {
+      "url": "https://www.gsi.go.jp/KIDS/KIDS05_00002.html",
+      "title": "いろいろな地図記号（キッズページ）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "国土地理院の地図で使われている地図記号には著作権がありません"
+    }
+  },
+  {
+    "id": "word-028",
+    "genre": "word",
+    "text": "国の地図は、むかし横書きの文字を右から左へ書いていた。{昭和|しょうわ}30年の決まりで左から右に{変|か}わった。",
+    "source": {
+      "url": "https://www.gsi.go.jp/KIDS/KIDS05_00001.html",
+      "title": "地図記号と地形図図式（キッズページ）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "昭和30年式地形図図式 明治以降初めての非軍事用の図式。 多面体図法からユニバーサル横メルカトール（UTM）図法となった。 また、これまでの黒一色から3色となり、横書きの注記は右書きから左書きへと変わった"
+    }
+  },
+  {
+    "id": "word-029",
+    "genre": "word",
+    "text": "お昼の12時ちょうど（正午）は、「午後0時」とも「午前12時」とも言える。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a0401.html",
+      "title": "質問4-1）正午は午前12時？それとも、午後12時？",
+      "publisher": "国立天文台",
+      "checked": "2026-12-01",
+      "quote": "正午は「午後0時」か「午前12時」と表すことができます"
+    }
+  },
+  {
+    "id": "word-030",
+    "genre": "word",
+    "text": "{明治|めいじ}5年に決められた{時刻|じこく}のよび方の表には、「午後0時」という言い方がのっていない。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a0401.html",
+      "title": "質問4-1）正午は午前12時？それとも、午後12時？",
+      "publisher": "国立天文台",
+      "checked": "2026-12-01",
+      "quote": "「午後0時」という言い方は、この中には定義されていないのです"
+    }
+  },
+  {
+    "id": "word-031",
+    "genre": "word",
+    "text": "「日の出」の{時刻|じこく}は、太陽の上のはしが地平線にとどいた{瞬間|しゅんかん}のこと。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a0102.html",
+      "title": "質問1-2）どうなったときが「日の出」「日の入り」？もう真っ暗？",
+      "publisher": "国立天文台",
+      "checked": "2026-12-01",
+      "quote": "「太陽の上辺が地平線（または水平線）に一致する時刻」を、日の出・日の入りの時刻と定義しています"
+    }
+  },
+  {
+    "id": "word-032",
+    "genre": "word",
+    "text": "新しく見つかった{小惑星|しょうわくせい}の名前は、16文字{以内|いない}でつける決まりがある。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a1004.html",
+      "title": "質問10-4）自分で星に名前をつけることはできるの？",
+      "publisher": "国立天文台",
+      "checked": "2026-12-01",
+      "quote": "「16文字以内であること」"
+    }
+  }
+]

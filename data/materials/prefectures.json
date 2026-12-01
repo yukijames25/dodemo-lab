@@ -1,0 +1,942 @@
+[
+  {
+    "id": "gsi-pref-01000",
+    "name": "{北海道|ほっかいどう}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 83422230000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "1000,北海道,,,83422.23"
+    }
+  },
+  {
+    "id": "gsi-pref-02000",
+    "name": "{青森県|あおもりけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 9645160000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "2000,青森県,,,9645.16"
+    }
+  },
+  {
+    "id": "gsi-pref-03000",
+    "name": "{岩手県|いわてけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 15273780000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "3000,岩手県,,,15273.78"
+    }
+  },
+  {
+    "id": "gsi-pref-04000",
+    "name": "{宮城県|みやぎけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 7281120000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "4000,宮城県,,,7281.12"
+    }
+  },
+  {
+    "id": "gsi-pref-05000",
+    "name": "{秋田県|あきたけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 11637920000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "5000,秋田県,,,11637.92"
+    }
+  },
+  {
+    "id": "gsi-pref-06000",
+    "name": "{山形県|やまがたけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 9323000000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "6000,山形県,,,9323"
+    }
+  },
+  {
+    "id": "gsi-pref-07000",
+    "name": "{福島県|ふくしまけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 13782810000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "7000,福島県,,,13782.81"
+    }
+  },
+  {
+    "id": "gsi-pref-08000",
+    "name": "{茨城県|いばらきけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 6098320000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "8000,茨城県,,,6098.32"
+    }
+  },
+  {
+    "id": "gsi-pref-09000",
+    "name": "{栃木県|とちぎけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 6408090000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "9000,栃木県,,,6408.09"
+    }
+  },
+  {
+    "id": "gsi-pref-10000",
+    "name": "{群馬県|ぐんまけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 6362280000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "10000,群馬県,,,6362.28"
+    }
+  },
+  {
+    "id": "gsi-pref-11000",
+    "name": "{埼玉県|さいたまけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 3797750000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "11000,埼玉県,,,3797.75"
+    }
+  },
+  {
+    "id": "gsi-pref-12000",
+    "name": "{千葉県|ちばけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 5156470000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "12000,千葉県,,,5156.47"
+    }
+  },
+  {
+    "id": "gsi-pref-13000",
+    "name": "{東京都|とうきょうと}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 2199940000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "13000,東京都,,,2199.94"
+    }
+  },
+  {
+    "id": "gsi-pref-14000",
+    "name": "{神奈川県|かながわけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 2416550000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "14000,神奈川県,,,2416.55"
+    }
+  },
+  {
+    "id": "gsi-pref-15000",
+    "name": "{新潟県|にいがたけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 12583800000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "15000,新潟県,,,12583.8"
+    }
+  },
+  {
+    "id": "gsi-pref-16000",
+    "name": "{富山県|とやまけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 4247600000.0000005,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "16000,富山県,,,4247.6"
+    }
+  },
+  {
+    "id": "gsi-pref-17000",
+    "name": "{石川県|いしかわけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 4190939999.9999995,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "17000,石川県,,,4190.94"
+    }
+  },
+  {
+    "id": "gsi-pref-18000",
+    "name": "{福井県|ふくいけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 4190560000.0000005,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "18000,福井県,,,4190.56"
+    }
+  },
+  {
+    "id": "gsi-pref-19000",
+    "name": "{山梨県|やまなしけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 4465270000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "19000,山梨県,,,4465.27"
+    }
+  },
+  {
+    "id": "gsi-pref-20000",
+    "name": "{長野県|ながのけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 13561570000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "20000,長野県,,,13561.57"
+    }
+  },
+  {
+    "id": "gsi-pref-21000",
+    "name": "{岐阜県|ぎふけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 10621290000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "21000,岐阜県,,,10621.29"
+    }
+  },
+  {
+    "id": "gsi-pref-22000",
+    "name": "{静岡県|しずおかけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 7776600000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "22000,静岡県,,,7776.6"
+    }
+  },
+  {
+    "id": "gsi-pref-23000",
+    "name": "{愛知県|あいちけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 5173260000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "23000,愛知県,,,5173.26"
+    }
+  },
+  {
+    "id": "gsi-pref-24000",
+    "name": "{三重県|みえけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 5774480000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "24000,三重県,,,5774.48"
+    }
+  },
+  {
+    "id": "gsi-pref-25000",
+    "name": "{滋賀県|しがけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 4017380000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "25000,滋賀県,,,4017.38"
+    }
+  },
+  {
+    "id": "gsi-pref-26000",
+    "name": "{京都府|きょうとふ}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 4612090000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "26000,京都府,,,4612.09"
+    }
+  },
+  {
+    "id": "gsi-pref-27000",
+    "name": "{大阪府|おおさかふ}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 1905260000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "27000,大阪府,,,1905.26"
+    }
+  },
+  {
+    "id": "gsi-pref-28000",
+    "name": "{兵庫県|ひょうごけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 8400830000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "28000,兵庫県,,,8400.83"
+    }
+  },
+  {
+    "id": "gsi-pref-29000",
+    "name": "{奈良県|ならけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 3690940000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "29000,奈良県,,,3690.94"
+    }
+  },
+  {
+    "id": "gsi-pref-30000",
+    "name": "{和歌山県|わかやまけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 4724650000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "30000,和歌山県,,,4724.65"
+    }
+  },
+  {
+    "id": "gsi-pref-31000",
+    "name": "{鳥取県|とっとりけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 3507000000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "31000,鳥取県,,,3507"
+    }
+  },
+  {
+    "id": "gsi-pref-32000",
+    "name": "{島根県|しまねけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 6707750000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "32000,島根県,,,6707.75"
+    }
+  },
+  {
+    "id": "gsi-pref-33000",
+    "name": "{岡山県|おかやまけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 7114440000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "33000,岡山県,,,7114.44"
+    }
+  },
+  {
+    "id": "gsi-pref-34000",
+    "name": "{広島県|ひろしまけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 8478170000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "34000,広島県,,,8478.17"
+    }
+  },
+  {
+    "id": "gsi-pref-35000",
+    "name": "{山口県|やまぐちけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 6112890000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "35000,山口県,,,6112.89"
+    }
+  },
+  {
+    "id": "gsi-pref-36000",
+    "name": "{徳島県|とくしまけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 4146810000.0000005,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "36000,徳島県,,,4146.81"
+    }
+  },
+  {
+    "id": "gsi-pref-37000",
+    "name": "{香川県|かがわけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 1876460000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "37000,香川県,,,1876.46"
+    }
+  },
+  {
+    "id": "gsi-pref-38000",
+    "name": "{愛媛県|えひめけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 5675690000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "38000,愛媛県,,,5675.69"
+    }
+  },
+  {
+    "id": "gsi-pref-39000",
+    "name": "{高知県|こうちけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 7102280000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "39000,高知県,,,7102.28"
+    }
+  },
+  {
+    "id": "gsi-pref-40000",
+    "name": "{福岡県|ふくおかけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 4987240000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "40000,福岡県,,,4987.24"
+    }
+  },
+  {
+    "id": "gsi-pref-41000",
+    "name": "{佐賀県|さがけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 2440640000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "41000,佐賀県,,,2440.64"
+    }
+  },
+  {
+    "id": "gsi-pref-42000",
+    "name": "{長崎県|ながさきけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 4131220000.0000005,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "42000,長崎県,,,4131.22"
+    }
+  },
+  {
+    "id": "gsi-pref-43000",
+    "name": "{熊本県|くまもとけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 7409130000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "43000,熊本県,,,7409.13"
+    }
+  },
+  {
+    "id": "gsi-pref-44000",
+    "name": "{大分県|おおいたけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 6339910000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "44000,大分県,,,6339.91"
+    }
+  },
+  {
+    "id": "gsi-pref-45000",
+    "name": "{宮崎県|みやざきけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 7734050000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "45000,宮崎県,,,7734.05"
+    }
+  },
+  {
+    "id": "gsi-pref-46000",
+    "name": "{鹿児島県|かごしまけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 9185910000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点。境界が決まっていない部分があるため参考値",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "46000,鹿児島県,,,9185.91"
+    }
+  },
+  {
+    "id": "gsi-pref-47000",
+    "name": "{沖縄県|おきなわけん}",
+    "kind": "area",
+    "dim": "{面積|めんせき}",
+    "value": 2282170000,
+    "unit": "m2",
+    "group": "prefecture",
+    "counter": "こ",
+    "approx": false,
+    "note": "令和8年7月1日時点",
+    "source": {
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_07_mencho.csv",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日時点）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "47000,沖縄県,,,2282.17"
+    }
+  }
+]

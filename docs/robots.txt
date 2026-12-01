@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yukijames25.github.io/dodemo-lab/sitemap.xml

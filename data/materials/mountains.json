@@ -1,0 +1,722 @@
+[
+  {
+    "id": "gsi-mountain-001",
+    "name": "{富士山|ふじさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3776,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "山梨県 静岡県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "富士山＜剣ヶ峯＞,ふじさん＜けんがみね＞,3776"
+    }
+  },
+  {
+    "id": "gsi-mountain-002",
+    "name": "{北岳|きただけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3193,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "山梨県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "北岳,きただけ,3193"
+    }
+  },
+  {
+    "id": "gsi-mountain-003",
+    "name": "{奥穂高岳|おくほたかだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3190,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "長野県 岐阜県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "奥穂高岳,おくほたかだけ,3190"
+    }
+  },
+  {
+    "id": "gsi-mountain-004",
+    "name": "{間ノ岳|あいのたけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3190,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "山梨県 静岡県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "間ノ岳,あいのたけ,3190"
+    }
+  },
+  {
+    "id": "gsi-mountain-005",
+    "name": "{槍ヶ岳|やりがたけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3180,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "長野県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "槍ヶ岳,やりがたけ,3180"
+    }
+  },
+  {
+    "id": "gsi-mountain-006",
+    "name": "{東岳|ひがしだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3141,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "静岡県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "東岳（悪沢岳）,ひがしだけ（わるさわだけ）,3141"
+    }
+  },
+  {
+    "id": "gsi-mountain-007",
+    "name": "{赤石岳|あかいしだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3121,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "長野県 静岡県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "赤石岳,あかいしだけ,3121"
+    }
+  },
+  {
+    "id": "gsi-mountain-008",
+    "name": "{涸沢岳|からさわだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3110,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "長野県 岐阜県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "涸沢岳,からさわだけ,3110"
+    }
+  },
+  {
+    "id": "gsi-mountain-009",
+    "name": "{北穂高岳|きたほたかだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3106,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "長野県 岐阜県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "北穂高岳,きたほたかだけ,3106"
+    }
+  },
+  {
+    "id": "gsi-mountain-010",
+    "name": "{大喰岳|おおばみだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3101,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "長野県 岐阜県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "大喰岳,おおばみだけ,3101"
+    }
+  },
+  {
+    "id": "gsi-mountain-011",
+    "name": "{高尾山|たかおさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 599,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "東京都。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "高尾山,たかおさん,599"
+    }
+  },
+  {
+    "id": "gsi-mountain-012",
+    "name": "{筑波山|つくばさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 877,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "茨城県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "筑波山,つくばさん,877"
+    }
+  },
+  {
+    "id": "gsi-mountain-013",
+    "name": "{阿蘇山|あそさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1592,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "熊本県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "阿蘇山＜高岳＞,あそさん＜たかだけ＞,1592"
+    }
+  },
+  {
+    "id": "gsi-mountain-014",
+    "name": "{六甲山|ろっこうさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 931,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "兵庫県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "六甲山,ろっこうさん,931"
+    }
+  },
+  {
+    "id": "gsi-mountain-015",
+    "name": "{比叡山|ひえいざん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 848,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "滋賀県 京都府。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "比叡山＜大比叡＞,ひえいざん＜だいひえい＞,848"
+    }
+  },
+  {
+    "id": "gsi-mountain-016",
+    "name": "{大山|だいせん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1729,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "鳥取県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "大山＜剣ヶ峰＞,だいせん＜けんがみね＞,1729"
+    }
+  },
+  {
+    "id": "gsi-mountain-017",
+    "name": "{石鎚山|いしづちさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1982,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "愛媛県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "石鎚山＜天狗岳＞,いしづちさん＜てんぐだけ＞,1982"
+    }
+  },
+  {
+    "id": "gsi-mountain-018",
+    "name": "{宮之浦岳|みやのうらだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1936,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "鹿児島県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "宮之浦岳,みやのうらだけ,1936"
+    }
+  },
+  {
+    "id": "gsi-mountain-019",
+    "name": "{羊蹄山|ようていざん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1898,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "北海道。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "羊蹄山（蝦夷富士）,ようていざん（えぞふじ）,1898"
+    }
+  },
+  {
+    "id": "gsi-mountain-020",
+    "name": "{岩木山|いわきさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1624,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "青森県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "岩木山,いわきさん,1624"
+    }
+  },
+  {
+    "id": "gsi-mountain-021",
+    "name": "{磐梯山|ばんだいさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1816,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "福島県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "磐梯山,ばんだいさん,1816"
+    }
+  },
+  {
+    "id": "gsi-mountain-022",
+    "name": "{浅間山|あさまやま}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 2568,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "群馬県 長野県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "浅間山,あさまやま,2568"
+    }
+  },
+  {
+    "id": "gsi-mountain-023",
+    "name": "{白山|はくさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 2702,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "石川県 岐阜県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "白山＜御前峰＞,はくさん＜ごぜんがみね＞,2702"
+    }
+  },
+  {
+    "id": "gsi-mountain-024",
+    "name": "{御嶽山|おんたけさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3067,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "長野県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "御嶽山＜剣ヶ峰＞,おんたけさん＜けんがみね＞,3067"
+    }
+  },
+  {
+    "id": "gsi-mountain-025",
+    "name": "{立山|たてやま}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 3015,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "富山県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "立山＜大汝山＞,たてやま＜おおなんじやま＞,3015"
+    }
+  },
+  {
+    "id": "gsi-mountain-026",
+    "name": "{剱岳|つるぎだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 2999,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "富山県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "剱岳,つるぎだけ,2999"
+    }
+  },
+  {
+    "id": "gsi-mountain-027",
+    "name": "{開聞岳|かいもんだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 924,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "鹿児島県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "開聞岳,かいもんだけ,924"
+    }
+  },
+  {
+    "id": "gsi-mountain-028",
+    "name": "{伊吹山|いぶきやま}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1377,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "滋賀県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "伊吹山,いぶきやま,1377"
+    }
+  },
+  {
+    "id": "gsi-mountain-029",
+    "name": "{大雪山|たいせつざん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 2291,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "北海道。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "大雪山（ヌタプカウシペ）＜旭岳＞,たいせつざん（ぬたぷかうしぺ）＜あさひだけ＞,2291"
+    }
+  },
+  {
+    "id": "gsi-mountain-030",
+    "name": "{八甲田山|はっこうださん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1584,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "青森県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "八甲田山＜大岳＞,はっこうださん＜おおだけ＞,1584"
+    }
+  },
+  {
+    "id": "gsi-mountain-031",
+    "name": "{蔵王山|ざおうざん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1841,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "山形県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "蔵王山＜熊野岳＞,ざおうざん（ざおうさん）＜くまのだけ＞,1841"
+    }
+  },
+  {
+    "id": "gsi-mountain-032",
+    "name": "{月山|がっさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1984,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "山形県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "月山,がっさん,1984"
+    }
+  },
+  {
+    "id": "gsi-mountain-033",
+    "name": "{鳥海山|ちょうかいさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 2236,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "山形県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "鳥海山＜新山＞,ちょうかいさん＜しんざん＞,2236"
+    }
+  },
+  {
+    "id": "gsi-mountain-034",
+    "name": "{妙高山|みょうこうさん}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 2454,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "新潟県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "妙高山,みょうこうさん,2454"
+    }
+  },
+  {
+    "id": "gsi-mountain-035",
+    "name": "{那須岳|なすだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1915,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "栃木県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "那須岳＜茶臼岳＞,なすだけ＜ちゃうすだけ＞,1915"
+    }
+  },
+  {
+    "id": "gsi-mountain-036",
+    "name": "{雲仙岳|うんぜんだけ}",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 1483,
+    "unit": "m",
+    "group": "mountain",
+    "counter": "こ",
+    "approx": false,
+    "note": "長崎県。標高（海面からの高さ）",
+    "source": {
+      "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html",
+      "dataUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "title": "日本の主な山岳標高（1003山）",
+      "publisher": "国土地理院",
+      "checked": "2026-12-01",
+      "quote": "雲仙岳＜平成新山＞,うんぜんだけ＜へいせいしんざん＞,1483"
+    }
+  }
+]
