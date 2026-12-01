@@ -91,9 +91,9 @@ export function triviaPage(t, { prev, next, siteUrl }) {
 /** ジャンルごとの一覧ページ */
 export function genrePage(genre, items, { siteUrl }) {
   const g = GENRES[genre];
+  // 9ジャンルぜんぶを3×3で並べる（いま見ているジャンルは「いまここ」）。8こだと最後の行がそろわないため
   const others = Object.entries(GENRES)
-    .filter(([k]) => k !== genre)
-    .map(([k, v]) => `<li><a href="../${genrePath(k)}"><img src="../${v.icon}" alt="" width="40" height="40"><span class="phrase">${esc(v.label)}</span></a></li>`)
+    .map(([k, v]) => `<li><a href="../${genrePath(k)}"${k === genre ? ' aria-current="page"' : ""}><img src="../${v.icon}" alt="" width="40" height="40"><span class="phrase">${esc(v.label)}</span></a></li>`)
     .join(" ");
   const body = `
   <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › ${esc(g.label)}</nav>
@@ -103,7 +103,7 @@ export function genrePage(genre, items, { siteUrl }) {
     ${items.map((t) => `<li><a href="../${triviaPath(t.id)}">${ruby(t.text)}</a></li>`).join("\n    ")}
   </ol>
   <p class="cta"><a class="lever lever-link" href="../"><span class="lever-knob" aria-hidden="true"></span><span class="lever-label">ランダムに見る！</span></a></p>
-  <nav class="genre-nav" aria-label="ほかのジャンル"><h2>ほかの<wbr>ジャンル</h2><ul>${others}</ul></nav>`;
+  <nav class="genre-nav" aria-label="ジャンル"><h2>ジャンル</h2><ul>${others}</ul></nav>`;
   return layout({
     title: `${plain(g.label)}の どうでもいい雑学 ${items.length}こ｜${SITE_NAME}`,
     description: `${plain(g.label)}の「へぇ〜、でもどうでもいい！」雑学を${items.length}こ。ぜんぶ出典つき。たとえば「${plain(items[0].text)}」`,

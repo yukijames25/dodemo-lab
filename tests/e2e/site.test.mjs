@@ -155,6 +155,22 @@ test("ふりがなは、漢字の真上にのっていて、漢字にかぶら�
   await ctx.close();
 });
 
+test("研究報告いちらんのタイルは、ぜんぶ同じ大きさで3×3", async () => {
+  for (const width of [320, 390]) {
+    const { ctx, page } = await phone({ viewport: { width, height: 800 } });
+    for (const p of ["", "g/japan.html", "g/world.html"]) {
+      await page.goto(new URL(p, base).href);
+      const sizes = await page.$$eval(".genre-nav li a", (as) => as.map((a) => {
+        const r = a.getBoundingClientRect();
+        return `${Math.round(r.width)}x${Math.round(r.height)}`;
+      }));
+      assert.equal(sizes.length, 9, `${width}px ${p || "トップ"}`);
+      assert.equal(new Set(sizes).size, 1, `${width}px ${p || "トップ"}: ${[...new Set(sizes)].join(", ")}`);
+    }
+    await ctx.close();
+  }
+});
+
 test("一度ひらけば、オフラインでも動く", async () => {
   const { ctx, page } = await phone();
   await page.evaluate(() => navigator.serviceWorker.ready);
