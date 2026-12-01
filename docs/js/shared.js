@@ -8,7 +8,8 @@ export const GENRES = {
   space: { label: "うちゅう", icon: "img/space.webp" },
   ride: { label: "のりもの・\u200Bたてもの", icon: "img/ride.webp" },
   word: { label: "ことば・\u200Bもの", icon: "img/word.webp" },
-  japan: { label: "にっぽん", icon: "img/japan.webp" },
+  japan: { label: "にっぽん", icon: "img/japan.webp", wide: true },
+  gourmet: { label: "グルメ", icon: "img/gourmet.webp", wide: true },
 };
 
 export const esc = (s) =>

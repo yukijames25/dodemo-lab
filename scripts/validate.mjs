@@ -6,7 +6,7 @@
 import { loadMaterials, loadTrivia } from "./lib/load-data.mjs";
 import { allPairs, describe, RATIO_MAX, RATIO_MIN } from "../docs/js/compare.js";
 
-export const GENRES = ["animal", "food", "body", "space", "ride", "word", "japan"];
+export const GENRES = ["animal", "food", "body", "space", "ride", "word", "japan", "gourmet"];
 export const KINDS = ["length", "mass", "speed", "area", "energy"];
 const UNITS = { length: "m", mass: "kg", speed: "km/h", area: "m2", energy: "kcal/100g" };
 

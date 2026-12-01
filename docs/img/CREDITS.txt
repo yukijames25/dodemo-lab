@@ -2,7 +2,7 @@
 いらすとやの利用規約（https://www.irasutoya.com/p/terms.html）にしたがって、サイトのデザインの一部として使っています。
 これらの画像はリポジトリの MIT ライセンスの対象外です。画像だけを取り出して素材として再配布することはできません。
 
-使っている素材（15点）：
+使っている素材（16点）：
 - いろいろな表情の博士のイラスト（https://www.irasutoya.com/2020/09/blog-post_4.html）
 - 実験に失敗した博士のイラスト（https://www.irasutoya.com/2019/05/blog-post_73.html）
 - ゾウの顔のイラスト（https://www.irasutoya.com/2015/01/blog-post_21.html）
@@ -15,3 +15,4 @@
 - いろいろな三角フラスコのイラスト（https://www.irasutoya.com/2020/01/blog-post_22.html）
 - いろいろな爆発のイラスト（https://www.irasutoya.com/2016/10/blog-post_373.html）
 - 地域別に色分けされた日本地図のイラスト（https://www.irasutoya.com/2014/01/blog-post_2056.html）
+- 駅弁のイラスト（https://www.irasutoya.com/2014/01/blog-post_4019.html）

@@ -1,6 +1,6 @@
 // Service Worker：サイトの全部をキャッシュして、オフラインでも動くようにする。
 // このファイルは scripts/build.mjs が作ります（直接書きかえないでください）。
-const VERSION = "dodemo-3fa1db64c5f4";
+const VERSION = "dodemo-fcb6a25a1f92";
 const ASSETS = [
   "./",
   "css/style.css",
@@ -25,6 +25,7 @@ const ASSETS = [
   "img/compare.webp",
   "img/flask.webp",
   "img/food.webp",
+  "img/gourmet.webp",
   "img/hakase-cry.webp",
   "img/hakase-fail.webp",
   "img/hakase-hmm.webp",
