@@ -22,7 +22,15 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const pick = (a) => a[Math.floor(Math.random() * a.length)];
 const rand = (min, max) => min + Math.random() * (max - min);
 /** アニメーションを動かして、終わるまで待つ */
-const play = (el, frames, opts) => el.animate(frames, { fill: "both", ...opts }).finished.catch(() => {});
+// 1つの演出が失敗しても（古いブラウザなど）、ほかの演出や結果の表示は止まらないようにする
+const play = (el, frames, opts) => {
+  try {
+    const a = el.animate(frames, { fill: "both", ...opts });
+    return a.finished ? a.finished.catch(() => {}) : new Promise((r) => setTimeout(r, opts?.duration ?? 0));
+  } catch {
+    return Promise.resolve();
+  }
+};
 
 // ゆっくり → ぴたっ と止まる（少し行きすぎて戻る）
 const EASE_BACK = "cubic-bezier(.34,1.56,.64,1)";
@@ -255,16 +263,45 @@ function explode() {
   setTimeout(() => { smoke.classList.remove("on"); smoke.replaceChildren(); }, TOTAL + 400);
 }
 
+/**
+ * 「動きをへらす」設定のときのボンッ！：煙は動かさず、その場でふわっと出て、ふわっと消えるだけ。
+ * 画面ゆれ・ふくらみ・回転はしない（光らせもしない）。
+ */
+function softExplode() {
+  const smoke = $("smoke");
+  smoke.replaceChildren();
+  smoke.classList.add("on", "soft");
+  const vw = window.innerWidth, vh = window.innerHeight, big = Math.max(vw, vh);
+  const spots = [[0.2, 0.25], [0.75, 0.2], [0.5, 0.45], [0.15, 0.65], [0.8, 0.62], [0.45, 0.85], [0.5, 0.1]];
+  for (const [fx, fy] of spots) {
+    const size = big * 0.42;
+    const el = document.createElement("span");
+    el.className = "cloud";
+    el.style.width = el.style.height = `${size}px`;
+    el.style.left = `${fx * vw - size / 2}px`;
+    el.style.top = `${fy * vh - size / 2}px`;
+    smoke.append(el);
+    play(el, [{ opacity: 0 }, { opacity: 1, offset: 0.25 }, { opacity: 1, offset: 0.6 }, { opacity: 0 }], { duration: 1600, easing: "ease-in-out" });
+  }
+  const bon = document.createElement("span");
+  bon.className = "bon"; bon.textContent = "ボンッ！";
+  bon.style.transform = "translate(-50%, -50%) rotate(-8deg)";
+  smoke.append(bon);
+  play(bon, [{ opacity: 0 }, { opacity: 1, offset: 0.2 }, { opacity: 1, offset: 0.6 }, { opacity: 0 }], { duration: 1600, easing: "ease-in-out" });
+  setTimeout(() => { smoke.classList.remove("on", "soft"); smoke.replaceChildren(); }, 1700);
+}
+
 /** 博士の顔をかえる（ぴょこっと跳ねる） */
 function face(name, jump = false) {
   const img = $("hakase-img");
   img.src = FACES[name];
   $("hakase").dataset.face = name;
   if (jump && !reduceMotion()) {
-    play(img, [
+    // 絵そのものはふだん小さくゆれているので、外側の箱をはねさせる（Safari でも重ならないように）
+    play($("hakase"), [
       { transform: "translateY(0) scale(1)" }, { transform: "translateY(-16px) scale(.94, 1.08)", offset: 0.3 },
       { transform: "translateY(0) scale(1.08, .92)", offset: 0.6 }, { transform: "translateY(0) scale(1)" },
-    ], { duration: 520, easing: "ease-out", composite: "add" });
+    ], { duration: 520, easing: "ease-out" }).then(() => $("hakase").getAnimations?.().forEach((a) => a.cancel()));
   }
 }
 
@@ -302,10 +339,16 @@ async function pull() {
   const finals = finalReelItems(r);
 
   if (reduceMotion()) {
+    // 動きをへらす設定：リールは回さず、煙は動かさずにふわっと出して消すだけ
     finals.forEach((f, i) => fillReel($(`reel${i}`), [f]));
+    softExplode();
+    face("fail");
+    say("げほっ！\nげほっ！");
+    await wait(500); // 煙がいちばん濃いあいだに中身を入れかえる
     renderCard(r);
     card.classList.add("reveal");
-    await play(card, [{ opacity: 0 }, { opacity: 1 }], { duration: 300 });
+    await wait(500);
+    await play(card, [{ opacity: 0 }, { opacity: 1 }], { duration: 400 });
     card.getAnimations().forEach((a) => a.cancel());
     face("laugh");
     say(pick(SAYINGS));
