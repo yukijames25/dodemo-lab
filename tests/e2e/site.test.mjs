@@ -89,6 +89,26 @@ test("動きをへらす設定では、煙は出るが動かない（ふわっ�
   await ctx.close();
 });
 
+test("スマホが「動きをへらす」でも、ボタンで「おおげさ」にすると大げさなモクモクが出る（次にひらいても覚えている）", async () => {
+  const { ctx, page } = await phone({ reducedMotion: "reduce" }); // iPhone で「動きをへらす」がオンのとき
+  assert.equal(await page.textContent("#motion-label"), "ひかえめ");
+  await page.click("#motion-toggle");
+  assert.equal(await page.textContent("#motion-label"), "おおげさ");
+  assert.equal(await page.evaluate(() => document.documentElement.classList.contains("motion-calm")), false);
+  await page.click("#lever");
+  await page.waitForSelector(".reel.spinning", { timeout: 1500 }); // リールが回る
+  await page.waitForSelector("#smoke.on:not(.soft)", { timeout: 5000 }); // 大げさなほうの煙
+  const moving = await page.$$eval("#smoke .cloud", (els) => els.filter((el) =>
+    el.getAnimations().some((a) => a.effect.getKeyframes().some((k) => k.transform && k.transform !== "none"))).length);
+  assert.ok(moving > 10, `動いている雲が ${moving} こ`);
+  await page.waitForSelector("#card.reveal", { timeout: 6000 });
+  // 次にひらいても「おおげさ」のまま
+  await page.reload();
+  await page.waitForFunction(() => document.getElementById("count-trivia").textContent !== "-");
+  assert.equal(await page.textContent("#motion-label"), "おおげさ");
+  await ctx.close();
+});
+
 test("スマホ幅（360px）で横にはみ出さない", async () => {
   const { ctx, page } = await phone({ viewport: { width: 360, height: 740 } });
   await page.click("#lever");

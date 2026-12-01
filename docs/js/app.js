@@ -17,7 +17,30 @@ const FACES = { idle: "img/hakase-smile.webp", hmm: "img/hakase-hmm.webp", fail:
 const REEL_H = 64; // .reel-item の高さ（CSS と同じ）
 
 const $ = (id) => document.getElementById(id);
-const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+// 演出の強さ：ページのボタンで選んだもの（"full" / "calm"）→ なければスマホの「動きをへらす」設定
+const MOTION_KEY = "dodemo-motion";
+let motionMemory = null; // 保存できないブラウザでも、今回は切りかえられるように
+function motionChoice() {
+  if (motionMemory) return motionMemory;
+  try { return localStorage.getItem(MOTION_KEY); } catch { return null; }
+}
+const systemCalm = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reduceMotion = () => {
+  const m = motionChoice();
+  return m === "calm" || (m !== "full" && systemCalm());
+};
+function applyMotionUI() {
+  const calm = reduceMotion();
+  document.documentElement.classList.toggle("motion-calm", calm);
+  $("motion-label").textContent = calm ? "ひかえめ" : "おおげさ";
+  $("motion-toggle").setAttribute("aria-pressed", String(!calm));
+}
+function toggleMotion() {
+  motionMemory = reduceMotion() ? "full" : "calm";
+  try { localStorage.setItem(MOTION_KEY, motionMemory); } catch { /* 保存できなくても今回は切りかわる */ }
+  applyMotionUI();
+  say(reduceMotion() ? "うむ、\nひかえめにしよう。" : "よし！\nおおげさにいくぞ！");
+}
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const pick = (a) => a[Math.floor(Math.random() * a.length)];
 const rand = (min, max) => min + Math.random() * (max - min);
@@ -392,6 +415,8 @@ async function share() {
 }
 
 async function init() {
+  $("motion-toggle").addEventListener("click", toggleMotion);
+  applyMotionUI();
   document.body.append($("smoke")); // ゆれる .page の外に出す（画面いっぱいに出すため）
   $("lever").addEventListener("click", pull);
   $("again").addEventListener("click", () => { window.scrollTo({ top: 0, behavior: reduceMotion() ? "auto" : "smooth" }); pull(); });
