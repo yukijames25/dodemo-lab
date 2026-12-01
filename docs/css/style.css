@@ -318,6 +318,10 @@ img { display: block; }
   background: var(--white); border: var(--line); border-radius: var(--r-btn); box-shadow: var(--shadow);
 }
 .genre-nav a:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink); }
+/* 7つめのジャンルは横いっぱいのタイル（3列のグリッドの最後に1つだけ余らないように） */
+.genre-nav li.wide { grid-column: 1 / -1; }
+.genre-nav li.wide a { flex-direction: row; min-height: 72px; gap: 12px; font-size: 0.95rem; }
+.genre-nav li.wide small { font-size: 0.75rem; color: var(--ink-soft); }
 .genre-nav img { width: 48px; height: 40px; object-fit: contain; transition: transform .2s cubic-bezier(.3,1.6,.5,1); }
 .genre-nav a:hover img { transform: translateY(-3px) rotate(-6deg); }
 
