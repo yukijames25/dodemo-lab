@@ -6,6 +6,7 @@ import { mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync }
 import { join, relative } from "node:path";
 import { loadMaterials, loadTrivia, ROOT, strip } from "./lib/load-data.mjs";
 import { genrePage, sitemap, triviaPage } from "./lib/pages.mjs";
+import { addPhraseBreaks } from "./lib/phrase.mjs";
 import { GENRES, genrePath, triviaPath } from "../docs/js/shared.js";
 import { validateComparisons, validateMaterials, validateTrivia } from "./validate.mjs";
 
@@ -20,6 +21,12 @@ if (errors.length) {
 }
 
 const SITE = join(ROOT, "docs");
+
+// 画面に出す文は、文節の切れ目でだけ改行するように印をつける（data/ の元ファイルはそのまま）
+const shownTrivia = trivia.map((t) => ({ ...t, text: addPhraseBreaks(t.text) }));
+const shownMaterials = materials.map((m) => ({
+  ...m, name: addPhraseBreaks(m.name), dim: addPhraseBreaks(m.dim), note: addPhraseBreaks(m.note ?? ""),
+}));
 
 // ---- フォントに入っていない文字がないか（雑学をふやしたら python3 scripts/make-font.py）
 const charset = new Set(readFileSync(join(SITE, "fonts", "charset.txt"), "utf8"));
@@ -42,7 +49,7 @@ for (const dir of ["r", "g"]) {
 }
 const pagePaths = [];
 for (const genre of Object.keys(GENRES)) {
-  const items = trivia.filter((t) => t.genre === genre);
+  const items = shownTrivia.filter((t) => t.genre === genre);
   if (items.length === 0) continue;
   items.forEach((t, i) => {
     writeFileSync(join(SITE, triviaPath(t.id)), triviaPage(t, { prev: items[i - 1], next: items[i + 1], siteUrl }));
@@ -59,8 +66,8 @@ if (siteUrl) {
 }
 
 const data = {
-  trivia: trivia.map(strip),
-  materials: materials.map(strip),
+  trivia: shownTrivia.map(strip),
+  materials: shownMaterials.map(strip),
   pairCount: comp.total,
 };
 writeFileSync(join(SITE, "data.json"), JSON.stringify(data));

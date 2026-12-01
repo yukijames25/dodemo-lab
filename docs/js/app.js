@@ -1,15 +1,19 @@
 // どうでもいい研究所 — 画面のうごき
 // 演出はブラウザの Web Animations API だけで作る（ライブラリなし）。点滅は使わない。
 import { randomComparison } from "./compare.js";
-import { GENRES as BASE_GENRES, esc, plain, reportNo, ruby, triviaPath } from "./shared.js";
+import { GENRES as BASE_GENRES, conclusion, esc, plain, reportNo, ruby, triviaPath } from "./shared.js";
 
 const GENRES = { ...BASE_GENRES, compare: { label: "比べっこ", icon: "img/compare.webp" } };
 const KIND_LABEL = { length: "長さ", mass: "重さ", speed: "速さ", area: "広さ", energy: "エネルギー" };
 const COMPARE_SHARE = 0.4; // 比べっこを出す割合
+// 博士のセリフ。1行に入らないときに変な所で切れないよう、改行の位置を決めておく（\n）
 const SAYINGS = [
-  "うむ、じつにどうでもいい！", "けほっ…また失敗…いや、成功だ！", "これは学会で発表せねば（しない）。",
-  "テストには出ないぞ。", "ふむ、明日だれかに話したまえ。", "すすけたが、出典はたしかだ。",
+  "うむ！\n実にどうでもいい！", "けほっ…\nまた失敗…いや、成功だ！", "これは学会で\n発表せねば。（しない）",
+  "テストには\n出ないぞ。", "ふむ。明日だれかに\n話したまえ。", "すすけたが、\n出典はたしかだ。",
+  "見たまえ！\nこの役に立たなさ！",
 ];
+// 博士の顔（いらすとや）
+const FACES = { idle: "img/hakase-smile.webp", hmm: "img/hakase-hmm.webp", fail: "img/hakase-fail.webp", laugh: "img/hakase-laugh.webp", cry: "img/hakase-cry.webp" };
 const REEL_H = 64; // .reel-item の高さ（CSS と同じ）
 
 const $ = (id) => document.getElementById(id);
@@ -96,15 +100,17 @@ function renderCard(r) {
   $("card-genre").innerHTML = `<img src="${esc(g.icon)}" alt="" width="20" height="20">${esc(label)}`;
   if (r.type === "compare") {
     $("card-body").innerHTML = `
-      <p class="lead">${ruby(r.lead)}</p>
-      <p class="punch-wrap"><span class="punch">${ruby(r.punch)}</span></p>
-      <ul class="detail">
-        ${r.details.map((d) => `<li>${ruby(d.name)}の${ruby(d.dim)}：<span class="v">${esc(d.value)}</span>${
+      <p class="lead phrase">${ruby(r.lead)}</p>
+      <p class="punch-wrap phrase"><span class="punch">${ruby(r.punch)}</span></p>
+      <ul class="detail phrase">
+        ${r.details.map((d) => `<li>${ruby(d.name)}の\u200B${ruby(d.dim)}：\u200B<span class="v">${esc(d.value)}</span>${
           d.note ? `<span class="note">（${ruby(d.note)}）</span>` : ""}</li>`).join("")}
-        <li class="note">※ わり算して、まるめた数です${r.approx ? "（数に幅があるので、ざっくりまるめ）" : ""}。</li>
-      </ul>`;
+        <li class="note">※ わり算して、\u200Bまるめた数です${r.approx ? "\u200B（数に幅があるので、\u200Bざっくりまるめ）" : ""}。</li>
+      </ul>
+      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(r.key))}</p>`;
   } else {
-    $("card-body").innerHTML = `<p class="fact">${ruby(r.text)}</p>`;
+    $("card-body").innerHTML = `<p class="fact phrase">${ruby(r.text)}</p>
+      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(r.key))}</p>`;
   }
   const seen = new Set();
   $("refs").innerHTML = r.sources
@@ -122,7 +128,7 @@ function shareText(r) {
 // ---- 演出のパーツ
 function say(text) {
   const el = $("hakase-say");
-  el.textContent = text;
+  el.innerHTML = esc(text).replace(/\n/g, "<br>");
   if (!reduceMotion()) play(el, [{ transform: "scale(.92)", opacity: 0.4 }, { transform: "scale(1)", opacity: 1 }], { duration: 260, easing: EASE_BACK });
 }
 
@@ -175,24 +181,17 @@ function explode() {
   setTimeout(() => smoke.classList.remove("on"), 2100);
 }
 
-/** 博士がすすけて、ぐるぐる目のマークが出る */
-function hakaseSooty() {
-  const h = $("hakase");
-  h.classList.add("sooty");
-  play(h.querySelector(".hakase-img"), [
-    { transform: "translateY(0) scale(1)" }, { transform: "translateY(-14px) scale(.94, 1.08)", offset: 0.3 },
-    { transform: "translateY(0) scale(1.08, .92)", offset: 0.6 }, { transform: "translateY(0) scale(1)" },
-  ], { duration: 520, easing: "ease-out", composite: "add" });
-  play($("hakase-badge"), [
-    { opacity: 0, transform: "scale(0) rotate(-90deg)" },
-    { opacity: 1, transform: "scale(1.2) rotate(10deg)", offset: 0.5 },
-    { opacity: 1, transform: "scale(1) rotate(0)" },
-  ], { duration: 500, easing: EASE_BACK });
-}
-
-function hakaseRecover() {
-  $("hakase").classList.remove("sooty");
-  play($("hakase-badge"), [{ opacity: 1, transform: "scale(1)" }, { opacity: 0, transform: "scale(0)" }], { duration: 260 });
+/** 博士の顔をかえる（ぴょこっと跳ねる） */
+function face(name, jump = false) {
+  const img = $("hakase-img");
+  img.src = FACES[name];
+  $("hakase").dataset.face = name;
+  if (jump && !reduceMotion()) {
+    play(img, [
+      { transform: "translateY(0) scale(1)" }, { transform: "translateY(-16px) scale(.94, 1.08)", offset: 0.3 },
+      { transform: "translateY(0) scale(1.08, .92)", offset: 0.6 }, { transform: "translateY(0) scale(1)" },
+    ], { duration: 520, easing: "ease-out", composite: "add" });
+  }
 }
 
 /** 報告書が上から落ちてきて、ハンコがドン */
@@ -222,7 +221,7 @@ async function pull() {
   const lever = $("lever"), card = $("card"), flask = $("flask");
   lever.disabled = true;
   lever.classList.add("pulled");
-  hakaseRecover();
+  face("idle");
   card.classList.remove("reveal");
   const r = nextResult();
   current = r;
@@ -234,22 +233,25 @@ async function pull() {
     card.classList.add("reveal");
     await play(card, [{ opacity: 0 }, { opacity: 1 }], { duration: 300 });
     card.getAnimations().forEach((a) => a.cancel());
-    $("hakase-say").textContent = pick(SAYINGS);
+    face("laugh");
+    say(pick(SAYINGS));
   } else {
     say("けんきゅう中…");
     await spinReels(finals);
-    say("む？ フラスコのようすが…");
+    face("hmm");
+    say("む？\nフラスコのようすが…");
     await shakeFlask(flask);
     flask.getAnimations().forEach((a) => a.cancel());
     flask.classList.remove("boil");
     explode();
-    hakaseSooty();
-    say("げほっ！");
+    face("fail", true);
+    say("げほっ！\nげほっ！");
     await wait(380); // 煙がいちばん濃いあいだに中身を入れかえる
     play(card, [{ opacity: 1 }, { opacity: 0 }], { duration: 120 });
     renderCard(r);
     await wait(380);
     await dropCard(card);
+    face("laugh");
     say(pick(SAYINGS));
   }
   $("card-actions").hidden = false;
@@ -270,7 +272,7 @@ async function share() {
   try {
     if (navigator.share) { await navigator.share({ text, url }); return; }
     await navigator.clipboard.writeText(`${text}\n${url}`);
-    say("コピーしたぞ。だれかに見せたまえ。");
+    say("コピーしたぞ。\nだれかに見せたまえ。");
   } catch { /* キャンセルされたときは何もしない */ }
 }
 
@@ -285,7 +287,8 @@ async function init() {
     $("count-trivia").textContent = data.trivia.length.toLocaleString("ja-JP");
     $("count-pairs").textContent = data.pairCount.toLocaleString("ja-JP");
   } catch {
-    say("データが読めなかった…もう一度ひらいてみて。");
+    face("cry");
+    say("データが読めなかった…\nもう一度ひらいてみて。");
   }
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("sw.js").catch(() => {});

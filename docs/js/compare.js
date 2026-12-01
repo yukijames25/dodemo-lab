@@ -87,11 +87,13 @@ export function describe(a, b) {
   const n = roundRatio(r, approx);
   const nText = formatJa(n, approx ? 1 : 2);
   const per100 = a.kind === "energy";
-  const lead = per100 ? `${a.name} 100gのエネルギーは` : `${a.name}の${a.dim}は`;
+  // \u200B は「ここで改行してよい」印。「約130頭分！」などは1かたまりのまま
+  const Z = "\u200B";
+  const lead = per100 ? `${a.name}${Z}100gの${Z}エネルギーは` : `${a.name}の${Z}${a.dim}は`;
   const useBai = a.kind === "speed" || a.kind === "energy";
   const punch = useBai
-    ? `${b.name}${per100 ? " 100g" : ""}の約${nText}倍！`
-    : `${b.name} 約${nText}${b.counter}分！`;
+    ? `${b.name}${per100 ? `${Z}100g` : ""}の${Z}約${nText}倍！`
+    : `${b.name}${Z}約${nText}${b.counter}分！`;
   return {
     kind: a.kind,
     ratio: r,

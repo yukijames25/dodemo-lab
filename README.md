@@ -76,4 +76,8 @@ tests/           単体テストと E2E テスト
 
 ## ライセンス
 
-コードは MIT ライセンスです。絵は [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji)（MIT）、文字は [M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c)（SIL OFL 1.1、使う文字だけに絞って同梱）を使っています。雑学の事実と数字は各出典のもので、出典元の利用条件にしたがって出典を表示しています。
+コードは MIT ライセンスです。
+
+- **イラスト**：[いらすとや](https://www.irasutoya.com/)（`docs/img/`）。いらすとやの[利用規約](https://www.irasutoya.com/p/terms.html)にしたがって使っています。**この画像は MIT ライセンスの対象外**で、素材として取り出して再配布することはできません。一覧は [docs/img/CREDITS.txt](docs/img/CREDITS.txt)。
+- **文字**：[M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c)（SIL OFL 1.1、使う文字だけに絞って同梱）。
+- **改行**：日本語の文節の切れ目は [BudouX](https://github.com/google/budoux)（Apache-2.0）でビルド時に見つけています。雑学の事実と数字は各出典のもので、出典元の利用条件にしたがって出典を表示しています。

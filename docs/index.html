@@ -25,9 +25,9 @@
   <header class="site-head">
     <h1 class="logo">
       <span class="logo-sub">ためにならない</span>
-      <span class="logo-main">どうでもいい<ruby>研究所<rt>けんきゅうじょ</rt></ruby></span>
+      <span class="logo-main phrase">どうでもいい<wbr><ruby>研究所<rt>けんきゅうじょ</rt></ruby></span>
     </h1>
-    <p class="tagline">中身はどうでもいい。<ruby>出典<rt>しゅってん</rt></ruby>はガチ。</p>
+    <p class="tagline phrase">中身はどうでもいい。<wbr><ruby>出典<rt>しゅってん</rt></ruby>はガチ。</p>
   </header>
 
   <main>
@@ -36,11 +36,9 @@
 
       <div class="window">
         <div class="hakase" id="hakase" aria-hidden="true">
-          <img class="hakase-img" src="img/hakase.webp" width="128" height="128" alt="">
-          <span class="soot"></span>
-          <img class="hakase-badge" id="hakase-badge" src="img/dizzy.webp" width="44" height="44" alt="">
+          <img class="hakase-img" id="hakase-img" src="img/hakase-smile.webp" width="96" height="130" alt="">
         </div>
-        <p class="say" id="hakase-say">レバーをひいてみたまえ。</p>
+        <p class="say phrase" id="hakase-say">レバーを<br>ひいてみたまえ。</p>
       </div>
 
       <div class="reels" aria-hidden="true">
@@ -50,34 +48,10 @@
       </div>
 
       <div class="flask-stage" aria-hidden="true">
-        <svg viewBox="0 0 120 130" class="flask" id="flask">
-          <defs>
-            <linearGradient id="glass" x1="0" x2="1">
-              <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
-              <stop offset=".55" stop-color="#eaf6fb" stop-opacity=".9"/>
-              <stop offset="1" stop-color="#cfe6f2" stop-opacity=".95"/>
-            </linearGradient>
-            <linearGradient id="potion" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#7cf0dc"/>
-              <stop offset="1" stop-color="#14a594"/>
-            </linearGradient>
-            <clipPath id="flask-clip">
-              <path d="M49 12 V48 L18 108 Q13 120 27 120 H93 Q107 120 102 108 L71 48 V12 Z"/>
-            </clipPath>
-          </defs>
-          <path d="M49 12 V48 L18 108 Q13 120 27 120 H93 Q107 120 102 108 L71 48 V12 Z" fill="url(#glass)"/>
-          <g clip-path="url(#flask-clip)">
-            <path class="wave" d="M-40 80 Q-25 74 -10 80 T20 80 T50 80 T80 80 T110 80 T140 80 T170 80 V130 H-40 Z" fill="url(#potion)"/>
-            <g class="bubbles" fill="#fff" fill-opacity=".85">
-              <circle class="b b1" cx="44" cy="112" r="4"/><circle class="b b2" cx="62" cy="116" r="3"/>
-              <circle class="b b3" cx="76" cy="112" r="2.5"/><circle class="b b4" cx="54" cy="118" r="2"/>
-              <circle class="b b5" cx="68" cy="110" r="3.5"/>
-            </g>
-          </g>
-          <path d="M49 12 V48 L18 108 Q13 120 27 120 H93 Q107 120 102 108 L71 48 V12" fill="none" stroke="#1b2a4a" stroke-width="5" stroke-linejoin="round"/>
-          <rect x="43" y="6" width="34" height="9" rx="4.5" fill="#fff" stroke="#1b2a4a" stroke-width="5"/>
-          <path d="M30 100 Q34 90 40 84" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".8"/>
-        </svg>
+        <div class="flask" id="flask">
+          <img src="img/flask.webp" width="64" height="100" alt="">
+          <span class="bub b1"></span><span class="bub b2"></span><span class="bub b3"></span><span class="bub b4"></span>
+        </div>
       </div>
 
       <button class="lever" id="lever" type="button">
@@ -88,10 +62,9 @@
 
     <section class="result" aria-live="polite">
       <div class="smoke" id="smoke" aria-hidden="true">
-        <img class="puff" src="img/cloud.webp" alt=""><img class="puff" src="img/cloud.webp" alt="">
-        <img class="puff" src="img/cloud.webp" alt=""><img class="puff" src="img/cloud.webp" alt="">
-        <img class="puff" src="img/cloud.webp" alt=""><img class="puff" src="img/cloud.webp" alt="">
-        <img class="puff" src="img/cloud.webp" alt=""><img class="boom" src="img/boom.webp" alt="">
+        <img class="puff" src="img/boom.webp" alt=""><img class="puff" src="img/boom.webp" alt="">
+        <img class="puff" src="img/boom.webp" alt=""><img class="puff" src="img/boom.webp" alt="">
+        <img class="puff" src="img/boom.webp" alt=""><img class="boom" src="img/boom.webp" alt="">
         <span class="bon">ボンッ！</span>
       </div>
       <article class="card empty" id="card">
@@ -99,7 +72,7 @@
           <span class="card-no" id="card-no">研究報告 No.----</span>
           <span class="card-genre" id="card-genre">まだない</span>
         </header>
-        <div class="card-body" id="card-body"><p class="fact">レバーをひくと、ここに<br><ruby>研究<rt>けんきゅう</rt></ruby>報告が出るぞ。</p></div>
+        <div class="card-body" id="card-body"><p class="fact phrase">レバーをひくと、<br>ここに<ruby>研究<rt>けんきゅう</rt></ruby>報告が<br>出るぞ。</p></div>
         <div class="stamp" id="stamp" aria-label="出典確認済">
           <span class="stamp-top">出典</span><span class="stamp-main">確認済</span>
         </div>
@@ -116,22 +89,22 @@
     </section>
 
     <nav class="genre-nav" aria-label="ジャンルべつ 研究報告いちらん">
-      <h2><ruby>研究<rt>けんきゅう</rt></ruby>報告いちらん</h2>
+      <h2><ruby>研究<rt>けんきゅう</rt></ruby>報告<wbr>いちらん</h2>
       <ul>
         <li><a href="g/animal.html"><img src="img/animal.webp" alt="" width="40" height="40">どうぶつ</a></li>
         <li><a href="g/food.html"><img src="img/food.webp" alt="" width="40" height="40">たべもの</a></li>
         <li><a href="g/body.html"><img src="img/body.webp" alt="" width="40" height="40">からだ</a></li>
         <li><a href="g/space.html"><img src="img/space.webp" alt="" width="40" height="40">うちゅう</a></li>
-        <li><a href="g/ride.html"><img src="img/ride.webp" alt="" width="40" height="40">のりもの・たてもの</a></li>
+        <li><a href="g/ride.html"><img src="img/ride.webp" alt="" width="40" height="40"><span class="phrase">のりもの・<wbr>たてもの</span></a></li>
         <li><a href="g/word.html"><img src="img/word.webp" alt="" width="40" height="40">ことば・もの</a></li>
       </ul>
     </nav>
   </main>
 
   <footer class="site-foot">
-    <p>ぜんぶの雑学に<ruby>出典<rt>しゅってん</rt></ruby>があります。数字は<ruby>出典<rt>しゅってん</rt></ruby>のページで確かめた日のものです。</p>
+    <p class="phrase">ぜんぶの雑学に<wbr><ruby>出典<rt>しゅってん</rt></ruby>があります。<br>数字は<wbr><ruby>出典<rt>しゅってん</rt></ruby>のページで<wbr>確かめた日の<wbr>ものです。</p>
     <p>収録：<span id="count-trivia">-</span>この雑学 ＋ <span id="count-pairs">-</span>通りの比べっこ</p>
-    <p class="credit">生成AIは使っていません。絵：<a href="https://github.com/microsoft/fluentui-emoji">Fluent Emoji</a>（MIT）／文字：M PLUS Rounded 1c（OFL）</p>
+    <p class="credit phrase">生成AIは<wbr>使っていません。<br>イラスト：<a href="https://www.irasutoya.com/">いらすとや</a>／<wbr>文字：M PLUS Rounded 1c</p>
   </footer>
 </div>
 
