@@ -1,0 +1,350 @@
+[
+  {
+    "id": "body-001",
+    "genre": "body",
+    "text": "{宇宙|うちゅう}に行って、{背|せ}が7センチ{以上|いじょう}ものびた{宇宙|うちゅう}{飛行士|ひこうし}がいる。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/224.html",
+      "title": "宇宙に行くと背が伸びるって本当ですか？",
+      "publisher": "JAXA（宇宙航空研究開発機構）ファン!ファン!JAXA!",
+      "checked": "2026-12-01",
+      "quote": "中には7センチ以上伸びた人もいます。"
+    }
+  },
+  {
+    "id": "body-003",
+    "genre": "body",
+    "text": "人は、夜ねる前より、朝おきたときのほうが、ちょっとだけ{背|せ}が高い。",
+    "source": {
+      "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/humans-in-space/",
+      "title": "Humans in Space (Houston We Have a Podcast)",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "you are a little taller in the morning when you stand up than you are when you go to bed at night"
+    }
+  },
+  {
+    "id": "body-004",
+    "genre": "body",
+    "text": "{宇宙|うちゅう}では、{心臓|しんぞう}の形が、たまごのような形から、まるいボールのような形にかわる。",
+    "source": {
+      "url": "https://www.nasa.gov/missions/station/cardiovascular-health-in-microgravity/",
+      "title": "Cardiovascular Health in Microgravity",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "In microgravity the heart changes it shape from an oval (like a water-filled balloon) to a round ball"
+    }
+  },
+  {
+    "id": "body-005",
+    "genre": "body",
+    "text": "コンタクトレンズは、体がふわふわうく{宇宙|うちゅう}でも、まったくへいきで使える。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/186.html",
+      "title": "無重量でもコンタクトレンズは使えるのですか？",
+      "publisher": "JAXA（宇宙航空研究開発機構）ファン!ファン!JAXA!",
+      "checked": "2026-12-01",
+      "quote": "無重量状態の影響を全く受けません。"
+    }
+  },
+  {
+    "id": "body-006",
+    "genre": "body",
+    "text": "{宇宙|うちゅう}ステーションでの体のトレーニングは、じゅんびと{片|かた}づけもふくめて、およそ2時間30分。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/177.html",
+      "title": "国際宇宙ステーション（ISS）ではどんな生活をするのですか？",
+      "publisher": "JAXA（宇宙航空研究開発機構）ファン!ファン!JAXA!",
+      "checked": "2026-12-01",
+      "quote": "後片付け30分＝合計およそ2時間30分"
+    }
+  },
+  {
+    "id": "body-007",
+    "genre": "body",
+    "text": "長いあいだ{宇宙|うちゅう}にいた人は、{染色体|せんしょくたい}のはしっこ「テロメア」が、なぜか{宇宙|うちゅう}で長くなった。",
+    "source": {
+      "url": "https://www.nasa.gov/news-release/nasas-landmark-twins-study-reveals-resilience-of-human-body-in-space/",
+      "title": "NASA’s Landmark Twins Study Reveals Resilience of Human Body in Space",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "were unexpectedly longer in space then shorter after his return to Earth"
+    }
+  },
+  {
+    "id": "body-008",
+    "genre": "body",
+    "text": "目のおくにうつる{景色|けしき}は、じつは上下さかさま。{脳|のう}がひっくり{返|かえ}して見ている。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-does-human-eye-work.html",
+      "title": "How does the human eye work?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "The image projected onto the back of our eyes is upside down."
+    }
+  },
+  {
+    "id": "body-009",
+    "genre": "body",
+    "text": "人の{脳|のう}は、たった13ミリ{秒|びょう}見ただけの{絵|え}でも、何がうつっているか見分けられる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-does-human-eye-work.html",
+      "title": "How does the human eye work?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "correctly identify images seen for as little as 13 milliseconds"
+    }
+  },
+  {
+    "id": "body-010",
+    "genre": "body",
+    "text": "目を動かす{筋肉|きんにく}は、体の中でいちばんよく{働|はたら}いている{筋肉|きんにく}。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-does-human-eye-work.html",
+      "title": "How does the human eye work?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "The muscles that control your eyes are the most active muscles in your body."
+    }
+  },
+  {
+    "id": "body-011",
+    "genre": "body",
+    "text": "夜空の暗い星は、まっすぐ見るより、目のはしっこで見たほうが見えることがある。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-does-human-eye-work.html",
+      "title": "How does the human eye work?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "you can sometimes see stars out of the corner of your eye at night, but when you look straight at them they seem to disappear"
+    }
+  },
+  {
+    "id": "body-012",
+    "genre": "body",
+    "text": "人の目は、まっ暗な{部屋|へや}なら、光のつぶ、たったひとつでも感じとれる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-does-human-eye-work.html",
+      "title": "How does the human eye work?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "they can detect a single photon (particle of light) in a dark room"
+    }
+  },
+  {
+    "id": "body-013",
+    "genre": "body",
+    "text": "目には光を感じない「{盲点|もうてん}」があるのに、{脳|のう}がまわりの{様子|ようす}でうめるので気づかない。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-does-human-eye-work.html",
+      "title": "How does the human eye work?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "At the point where the optic nerve leaves the eye there aren't any light receptor cells. This creates a blind spot."
+    }
+  },
+  {
+    "id": "body-014",
+    "genre": "body",
+    "text": "耳のおくには、とても小さな{骨|ほね}が三つならんでいる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/are-neanderthals-same-species-as-us.html",
+      "title": "Are Neanderthals the same species as us?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "the three tiny bones of our middle ear"
+    }
+  },
+  {
+    "id": "body-015",
+    "genre": "body",
+    "text": "アフリカの外でくらした{祖先|そせん}をもつ人の{遺伝子|いでんし}の{約|やく}2%は、ネアンデルタール人ゆずり。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/are-neanderthals-same-species-as-us.html",
+      "title": "Are Neanderthals the same species as us?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "which makes up about 2% of their genomes"
+    }
+  },
+  {
+    "id": "body-016",
+    "genre": "body",
+    "text": "{仲間|なかま}の{人類|じんるい}とちがって、下あごに「あご先」があるのは、わたしたちホモ・サピエンスだけ。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/modern-humans-homo-sapiens-when-where-how-did-we-evolve.html",
+      "title": "Modern humans, Homo sapiens: When, where and how did we evolve?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Unlike our relatives, Homo sapiens has a chin on the lower jaw"
+    }
+  },
+  {
+    "id": "body-017",
+    "genre": "body",
+    "text": "わたしたちの{脳|のう}の大きさは、およそ1330立方センチメートル。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/modern-humans-homo-sapiens-when-where-how-did-we-evolve.html",
+      "title": "Modern humans, Homo sapiens: When, where and how did we evolve?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Brain size: about 1,330cm"
+    }
+  },
+  {
+    "id": "body-018",
+    "genre": "body",
+    "text": "{泣|な}いている赤ちゃんをだっこして歩くと、すわっているときより{泣|な}く{量|りょう}が{約|やく}10分の1になる。",
+    "source": {
+      "url": "https://www.riken.jp/press/2013/20130419_2/index.html",
+      "title": "抱っこして歩くと赤ちゃんがリラックスする仕組みの一端を解明",
+      "publisher": "理化学研究所",
+      "checked": "2026-12-01",
+      "quote": "母親が歩いている時は、座っている時に比べて赤ちゃんの泣く量が約10分の1に"
+    }
+  },
+  {
+    "id": "body-019",
+    "genre": "body",
+    "text": "赤ちゃんをだっこして歩きはじめると、{約|やく}3{秒|びょう}で赤ちゃんの{心拍|しんぱく}がぐっと下がる。",
+    "source": {
+      "url": "https://www.riken.jp/press/2013/20130419_2/index.html",
+      "title": "抱っこして歩くと赤ちゃんがリラックスする仕組みの一端を解明",
+      "publisher": "理化学研究所",
+      "checked": "2026-12-01",
+      "quote": "心拍数が歩き始めて約3秒程度で顕著に低下"
+    }
+  },
+  {
+    "id": "body-020",
+    "genre": "body",
+    "text": "{泣|な}いている赤ちゃんをだっこして5分歩いたら、全員{泣|な}きやみ、45.5%がねむってしまった。",
+    "source": {
+      "url": "https://www.riken.jp/press/2022/20220914_1/index.html",
+      "title": "赤ちゃんの泣きやみと寝かしつけの科学",
+      "publisher": "理化学研究所",
+      "checked": "2026-12-01",
+      "quote": "抱っこ歩きを5分間行うと、全員が泣きやみ、45.5％が寝てしまいました"
+    }
+  },
+  {
+    "id": "body-022",
+    "genre": "body",
+    "text": "お母さんが赤ちゃんに話しかける声は、大人どうしで話すときより、{発音|はつおん}がはっきりしていない。",
+    "source": {
+      "url": "https://www.riken.jp/press/2015/20150206_2/index.html",
+      "title": "赤ちゃんに話かけるときは、はっきり発音していない",
+      "publisher": "理化学研究所",
+      "checked": "2026-12-01",
+      "quote": "大人同士で話すときほど明瞭ではないことを発見しました"
+    }
+  },
+  {
+    "id": "body-023",
+    "genre": "body",
+    "text": "2人でおしゃべりするとき、話すリズムがそろうほど、{脳波|のうは}のリズムもそろう。",
+    "source": {
+      "url": "https://www.riken.jp/press/2013/20130422_2/index.html",
+      "title": "2人の間の発話リズムがそろうと、脳波リズムもそろうことを発見",
+      "publisher": "理化学研究所",
+      "checked": "2026-12-01",
+      "quote": "発話リズムが同調するほど、脳波リズムも同調する"
+    }
+  },
+  {
+    "id": "body-024",
+    "genre": "body",
+    "text": "体ができていくときの「{体節|たいせつ}時計」は、ヒトは5時間、ネズミは2時間ごとにリズムをきざむ。",
+    "source": {
+      "url": "https://www.riken.jp/press/2020/20200918_1/index.html",
+      "title": "ヒトの時間ネズミの時間",
+      "publisher": "理化学研究所",
+      "checked": "2026-12-01",
+      "quote": "ヒトの時間（5時間周期）、ヒトの遺伝子を持ったマウス細胞はマウスの時間（2時間周期）"
+    }
+  },
+  {
+    "id": "body-025",
+    "genre": "body",
+    "text": "しゃっくりが、なんと68年間も止まらなかった人がいた。",
+    "source": {
+      "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000012963",
+      "title": "しゃっくりを100万回したら死ぬというのは本当か？",
+      "publisher": "国立国会図書館 レファレンス協同データベース",
+      "checked": "2026-12-01",
+      "quote": "しゃっくりは、68年後の1990年2月のある朝まで続いた"
+    }
+  },
+  {
+    "id": "body-026",
+    "genre": "body",
+    "text": "生まれたばかりの赤ちゃんの{骨|ほね}は{約|やく}350こ。大人になると206こにへる。",
+    "source": {
+      "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000233028",
+      "title": "人間の骨の数が知りたい。",
+      "publisher": "国立国会図書館 レファレンス協同データベース",
+      "checked": "2026-12-01",
+      "quote": "平均して２０６個の骨がある。」と記載されている。新生児では約３５０個"
+    }
+  },
+  {
+    "id": "body-027",
+    "genre": "body",
+    "text": "大人の{舌|した}などには、味を感じる「{味蕾|みらい}」が5000〜9000こもある。",
+    "source": {
+      "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000025525",
+      "title": "人間の味(み)蕾(らい)数を知りたい",
+      "publisher": "国立国会図書館 レファレンス協同データベース",
+      "checked": "2026-12-01",
+      "quote": "成人で5000個から9000個"
+    }
+  },
+  {
+    "id": "body-028",
+    "genre": "body",
+    "text": "{世界|せかい}の人の{約|やく}90%は、右ききである。",
+    "source": {
+      "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000114063",
+      "title": "右利きの人と左利きの人の割合を知りたい。世界および日本における割合もわかるとよい。",
+      "publisher": "国立国会図書館 レファレンス協同データベース",
+      "checked": "2026-12-01",
+      "quote": "右手が利き手のものが全人口の約90％"
+    }
+  },
+  {
+    "id": "body-030",
+    "genre": "body",
+    "text": "人だけでなく、コアラの手のひらにも{指紋|しもん}がある。",
+    "source": {
+      "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000367610",
+      "title": "指紋のはたらき（機能）を知りたい。人間以外で指紋のある動物についても知りたい。",
+      "publisher": "国立国会図書館 レファレンス協同データベース",
+      "checked": "2026-12-01",
+      "quote": "ヒト以外にもみられる指紋の例として、コアラとオランウータンの手のひら"
+    }
+  },
+  {
+    "id": "body-031",
+    "genre": "body",
+    "text": "まぶしい光を見ると、くしゃみが出る「光くしゃみ{反射|はんしゃ}」という{現象|げんしょう}がある。",
+    "source": {
+      "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000270348",
+      "title": "くしゃみをする時に目を閉じてしまうのはなぜか。",
+      "publisher": "国立国会図書館 レファレンス協同データベース",
+      "checked": "2026-12-01",
+      "quote": "まぶしさを感じたときに反射的にくしゃみが出る「光くしゃみ反射」"
+    }
+  },
+  {
+    "id": "body-032",
+    "genre": "body",
+    "text": "人がふだん聞いている音は、だいたい80ヘルツから15000ヘルツ。",
+    "source": {
+      "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000248707",
+      "title": "人間に聴こえる音と聴こえない音についてわかりやすく書かれた本がみたい。",
+      "publisher": "国立国会図書館 レファレンス協同データベース",
+      "checked": "2026-12-01",
+      "quote": "日常生活で人間が聞いているのは、だいたい80Ｈｚから15000Ｈｚの音です。"
+    }
+  }
+]
