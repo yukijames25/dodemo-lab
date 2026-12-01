@@ -21,7 +21,7 @@ export function roundSig(x, digits) {
 }
 
 const BIG_UNITS = [
-  [1e24, "𥝱"], [1e20, "垓"], [1e16, "京"], [1e12, "兆"], [1e8, "億"], [1e4, "万"],
+  [1e20, "垓"], [1e16, "京"], [1e12, "兆"], [1e8, "億"], [1e4, "万"],
 ];
 
 /** 日本語の大きな数の書き方にする（例: 12000 → "1万2000"）。sig は有効数字 */
@@ -36,10 +36,12 @@ export function formatJa(x, sig = 3) {
     if (n >= base) {
       const head = Math.floor(n / base + 1e-9);
       const rest = n - head * base;
+      // 垓より大きい単位（𥝱など）は表示できない機械が多いので、「1万9000垓」のように書く
+      const headStr = head >= 10000 ? formatJa(head, sig) : String(head);
       const restStr = rest >= 1 ? formatJa(rest, sig) : "";
       // 上の位だけで有効数字が足りるときは下を省く
-      if (head >= Math.pow(10, sig - 1) || restStr === "") return `${head}${label}`;
-      return `${head}${label}${restStr}`;
+      if (head >= Math.pow(10, sig - 1) || restStr === "") return `${headStr}${label}`;
+      return `${headStr}${label}${restStr}`;
     }
   }
   return String(n);

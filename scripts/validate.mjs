@@ -81,7 +81,7 @@ export function validateMaterials(items) {
     if (m.approx && !m.note?.includes("代表値")) e("幅のある数字は note に「代表値」であることと出典の書き方を書いてください");
     for (const w of NG_WORDS) if (plain(`${m.name}${m.note ?? ""}`).includes(w)) e(`子ども向けにしない言葉「${w}」があります`);
     for (const s of checkSource(m.source, 1)) e(s);
-    if (m.source?.quote && !/\d/.test(m.source.quote)) e("quote に数字が入っていません");
+    if (m.source?.quote && !/\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|hundred|thousand|million)\b/i.test(m.source.quote)) e("quote に数字が入っていません");
   }
   return errors;
 }

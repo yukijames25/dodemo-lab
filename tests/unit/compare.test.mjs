@@ -37,6 +37,7 @@ test("日本語の大きな数", () => {
   assert.equal(formatJa(634), "634");
   assert.equal(formatJa(3.5), "3.5");
   assert.equal(formatJa(5.97e21, 3), "59垓7000京");
+  assert.equal(formatJa(1.9e24, 2), "1万9000垓");
 });
 
 test("単位の書き方", () => {

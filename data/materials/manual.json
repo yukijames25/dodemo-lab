@@ -1,0 +1,1655 @@
+[
+  {
+    "id": "tokyo-skytree",
+    "name": "{東京|とうきょう}スカイツリー",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 634,
+    "unit": "m",
+    "group": "tower",
+    "counter": "本",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://www.tokyo-skytree.jp/about/outline/",
+      "title": "アウトライン【公式】東京スカイツリー TOKYO SKYTREE",
+      "publisher": "東京スカイツリー（東武タワースカイツリー株式会社）",
+      "checked": "2026-12-01",
+      "quote": "タワーの高さ 634 m"
+    }
+  },
+  {
+    "id": "tokyo-skytree-mass",
+    "name": "{東京|とうきょう}スカイツリー",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 36000000,
+    "unit": "kg",
+    "group": "tower",
+    "counter": "本",
+    "approx": false,
+    "note": "出典の『約36,000t』（タワー鉄骨総重量・展望台をふくむ）をkgになおした値",
+    "source": {
+      "url": "https://www.tokyo-skytree.jp/about/outline/",
+      "title": "アウトライン【公式】東京スカイツリー TOKYO SKYTREE",
+      "publisher": "東京スカイツリー（東武タワースカイツリー株式会社）",
+      "checked": "2026-12-01",
+      "quote": "重さ 約 36,000 t タワー鉄骨総重量"
+    }
+  },
+  {
+    "id": "tokyo-tower",
+    "name": "{東京|とうきょう}タワー",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 333,
+    "unit": "m",
+    "group": "tower",
+    "counter": "本",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://www.tokyotower.co.jp/about/",
+      "title": "東京タワー",
+      "publisher": "株式会社TOKYO TOWER",
+      "checked": "2026-12-01",
+      "quote": "東京タワーは高さ333メートル"
+    }
+  },
+  {
+    "id": "tokyo-dome-area",
+    "name": "{東京|とうきょう}ドーム",
+    "kind": "area",
+    "dim": "{建築|けんちく}面積",
+    "value": 46755,
+    "unit": "m2",
+    "group": "stadium",
+    "counter": "こ",
+    "approx": false,
+    "note": "「東京ドーム○こ分」と言うときの面積（建築面積）",
+    "source": {
+      "url": "https://www.tokyo-dome.co.jp/dome/about/",
+      "title": "東京ドームとは | 東京ドーム",
+      "publisher": "株式会社東京ドーム",
+      "checked": "2026-12-01",
+      "quote": "建築面積 46,755㎡"
+    }
+  },
+  {
+    "id": "tokyo-dome-ground",
+    "name": "{東京|とうきょう}ドームのグラウンド",
+    "kind": "area",
+    "dim": "面積",
+    "value": 13000,
+    "unit": "m2",
+    "group": "stadium",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://www.tokyo-dome.co.jp/dome/about/",
+      "title": "東京ドームとは | 東京ドーム",
+      "publisher": "株式会社東京ドーム",
+      "checked": "2026-12-01",
+      "quote": "グラウンド 面積 13,000㎡"
+    }
+  },
+  {
+    "id": "tokyo-dome-height",
+    "name": "{東京|とうきょう}ドーム",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 56.19,
+    "unit": "m",
+    "group": "stadium",
+    "counter": "こ",
+    "approx": false,
+    "note": "出典の『最高部の高さ 地上56.190m』",
+    "source": {
+      "url": "https://www.tokyo-dome.co.jp/dome/about/",
+      "title": "東京ドームとは | 東京ドーム",
+      "publisher": "株式会社東京ドーム",
+      "checked": "2026-12-01",
+      "quote": "最高部の高さ 地上56.190m"
+    }
+  },
+  {
+    "id": "tokyo-dome-roof",
+    "name": "{東京|とうきょう}ドームの{屋根|やね}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 400000,
+    "unit": "kg",
+    "group": "stadium",
+    "counter": "こ",
+    "approx": false,
+    "note": "出典の『総重量は400トン』（屋根膜）をkgになおした値",
+    "source": {
+      "url": "https://www.tokyo-dome.co.jp/dome/about/",
+      "title": "東京ドームとは | 東京ドーム",
+      "publisher": "株式会社東京ドーム",
+      "checked": "2026-12-01",
+      "quote": "総重量は400トン"
+    }
+  },
+  {
+    "id": "h3-rocket",
+    "name": "H3ロケット",
+    "kind": "length",
+    "dim": "全長",
+    "value": 63,
+    "unit": "m",
+    "group": "rocket",
+    "counter": "機",
+    "approx": false,
+    "note": "ロングフェアリングの場合（ショートフェアリングでは57m）",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/countdown/h3f5/files/h3f5_presskit_20250131.pdf",
+      "title": "H3ロケット5号機 プレスキット",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "全長……63m（ロングフェアリングの場合）"
+    }
+  },
+  {
+    "id": "h3-rocket-mass",
+    "name": "H3ロケット",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 575000,
+    "unit": "kg",
+    "group": "rocket",
+    "counter": "機",
+    "approx": false,
+    "note": "いちばん大きい形（H3-24L）の打ち上げ時質量575tをkgになおした値",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/countdown/h3f5/files/h3f5_presskit_20250131.pdf",
+      "title": "H3ロケット5号機 プレスキット",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "打ち上げ時質量……575t（H3-24L）"
+    }
+  },
+  {
+    "id": "h2a-rocket",
+    "name": "H-IIAロケット",
+    "kind": "length",
+    "dim": "全長",
+    "value": 53,
+    "unit": "m",
+    "group": "rocket",
+    "counter": "機",
+    "approx": false,
+    "note": "標準型",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/292.html",
+      "title": "ロケットはどのくらいの大きさですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "H-IIAロケット標準型の全長は53m、質量は289tです"
+    }
+  },
+  {
+    "id": "h2a-rocket-mass",
+    "name": "H-IIAロケット",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 289000,
+    "unit": "kg",
+    "group": "rocket",
+    "counter": "機",
+    "approx": false,
+    "note": "標準型。出典の『289t』をkgになおした値",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/292.html",
+      "title": "ロケットはどのくらいの大きさですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "H-IIAロケット標準型の全長は53m、質量は289tです"
+    }
+  },
+  {
+    "id": "epsilon-rocket",
+    "name": "イプシロンロケット",
+    "kind": "length",
+    "dim": "全長",
+    "value": 24,
+    "unit": "m",
+    "group": "rocket",
+    "counter": "機",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/292.html",
+      "title": "ロケットはどのくらいの大きさですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "イプシロンロケットの全長は24m、質量は91tです"
+    }
+  },
+  {
+    "id": "epsilon-rocket-mass",
+    "name": "イプシロンロケット",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 91000,
+    "unit": "kg",
+    "group": "rocket",
+    "counter": "機",
+    "approx": false,
+    "note": "出典の『91t』をkgになおした値",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/292.html",
+      "title": "ロケットはどのくらいの大きさですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "イプシロンロケットの全長は24m、質量は91tです"
+    }
+  },
+  {
+    "id": "s310-rocket",
+    "name": "{観測|かんそく}ロケットS-310",
+    "kind": "length",
+    "dim": "全長",
+    "value": 7,
+    "unit": "m",
+    "group": "rocket",
+    "counter": "機",
+    "approx": false,
+    "note": "出典の『全長約7m』",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/292.html",
+      "title": "ロケットはどのくらいの大きさですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "S-310は全長約7m（重量約700kg）"
+    }
+  },
+  {
+    "id": "s310-rocket-mass",
+    "name": "{観測|かんそく}ロケットS-310",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 700,
+    "unit": "kg",
+    "group": "rocket",
+    "counter": "機",
+    "approx": false,
+    "note": "出典の『重量約700kg』",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/faq/detail/292.html",
+      "title": "ロケットはどのくらいの大きさですか？ | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "S-310は全長約7m（重量約700kg）"
+    }
+  },
+  {
+    "id": "h3-dolly",
+    "name": "ロケットを{運|はこ}ぶ{台車|だいしゃ}（ドーリー）",
+    "kind": "length",
+    "dim": "全長",
+    "value": 25,
+    "unit": "m",
+    "group": "vehicle",
+    "counter": "台",
+    "approx": false,
+    "note": "1台あたりの全長（出典は『約25m』）",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/countdown/h3f5/files/h3f5_presskit_20250131.pdf",
+      "title": "H3ロケット5号機 プレスキット",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "1 台あたりの全長は約 25m"
+    }
+  },
+  {
+    "id": "h3-dolly-speed",
+    "name": "ロケットを{運|はこ}ぶ{台車|だいしゃ}（ドーリー）",
+    "kind": "speed",
+    "dim": "最高速度",
+    "value": 2,
+    "unit": "km/h",
+    "group": "vehicle",
+    "counter": "台",
+    "approx": false,
+    "note": "出典の『最高速度は約2km/h』",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/countdown/h3f5/files/h3f5_presskit_20250131.pdf",
+      "title": "H3ロケット5号機 プレスキット",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "最高速度は約 2km/h"
+    }
+  },
+  {
+    "id": "iss",
+    "name": "{国際|こくさい}{宇宙|うちゅう}ステーション（ISS）",
+    "kind": "length",
+    "dim": "はしからはしまでの長さ",
+    "value": 109,
+    "unit": "m",
+    "group": "space-station",
+    "counter": "こ",
+    "approx": false,
+    "note": "出典の『356 feet (109 meters) end-to-end』",
+    "source": {
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "title": "International Space Station Facts and Figures - NASA",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "The space station is 356 feet (109 meters) end-to-end"
+    }
+  },
+  {
+    "id": "iss-mass",
+    "name": "{国際|こくさい}{宇宙|うちゅう}ステーション（ISS）",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 419725,
+    "unit": "kg",
+    "group": "space-station",
+    "counter": "こ",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "title": "International Space Station Facts and Figures - NASA",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Mass: 925,335 pounds (419,725 kilograms)"
+    }
+  },
+  {
+    "id": "iss-speed",
+    "name": "{国際|こくさい}{宇宙|うちゅう}ステーション（ISS）",
+    "kind": "speed",
+    "dim": "{地球|ちきゅう}を回る速さ",
+    "value": 28968,
+    "unit": "km/h",
+    "group": "space-station",
+    "counter": "こ",
+    "approx": true,
+    "note": "代表値。出典の『秒速5マイル（five miles per second）』を時速になおした値（1マイル=1.609344km）",
+    "source": {
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "title": "International Space Station Facts and Figures - NASA",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "traveling at a speed of five miles per second"
+    }
+  },
+  {
+    "id": "airbus-a380",
+    "name": "{旅客機|りょかくき}エアバスA380",
+    "kind": "length",
+    "dim": "つばさのはば",
+    "value": 80,
+    "unit": "m",
+    "group": "plane",
+    "counter": "機",
+    "approx": false,
+    "note": "NASAのISS紹介ページで、ISSの太陽電池パネルのはばとくらべて書かれている値",
+    "source": {
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "title": "International Space Station Facts and Figures - NASA",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "the Airbus A380 (262 feet, 80 meters)"
+    }
+  },
+  {
+    "id": "space-shuttle-orbiter",
+    "name": "スペースシャトル（オービター）",
+    "kind": "length",
+    "dim": "全長",
+    "value": 37.19,
+    "unit": "m",
+    "group": "spacecraft",
+    "counter": "機",
+    "approx": false,
+    "note": "出典の『122 feet』をmになおした値（1フィート=0.3048m）",
+    "source": {
+      "url": "https://www.nasa.gov/reference/the-space-shuttle/",
+      "title": "The Space Shuttle - NASA",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Orbiter: 122 feet"
+    }
+  },
+  {
+    "id": "space-shuttle-liftoff-mass",
+    "name": "スペースシャトル（打ち上げのときの{全体|ぜんたい}）",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 2041166,
+    "unit": "kg",
+    "group": "spacecraft",
+    "counter": "機",
+    "approx": false,
+    "note": "出典の『Liftoff Weight 4.5 million pounds』をkgになおした値（1ポンド=0.45359237kg）。つみ荷によってかわる",
+    "source": {
+      "url": "https://www.nasa.gov/reference/the-space-shuttle/",
+      "title": "The Space Shuttle - NASA",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Liftoff Weight* 4.5 million pounds"
+    }
+  },
+  {
+    "id": "space-shuttle-speed",
+    "name": "スペースシャトル",
+    "kind": "speed",
+    "dim": "{地球|ちきゅう}を回る速さ",
+    "value": 27875,
+    "unit": "km/h",
+    "group": "spacecraft",
+    "counter": "機",
+    "approx": false,
+    "note": "出典の『17,321 mph』を時速kmになおした値（1マイル=1.609344km）",
+    "source": {
+      "url": "https://www.nasa.gov/reference/the-space-shuttle/",
+      "title": "The Space Shuttle - NASA",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Velocity 17,321 mph"
+    }
+  },
+  {
+    "id": "orion-speed",
+    "name": "{宇宙船|うちゅうせん}オリオン",
+    "kind": "speed",
+    "dim": "月へむかう速さ",
+    "value": 39429,
+    "unit": "km/h",
+    "group": "spacecraft",
+    "counter": "機",
+    "approx": false,
+    "note": "出典の『24,500 mph』（月へ向かうのに必要な速さ）を時速kmになおした値",
+    "source": {
+      "url": "https://www.nasa.gov/reference/space-launch-system/",
+      "title": "Space Launch System - NASA",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "help Orion reach a speed of 24,500 mph"
+    }
+  },
+  {
+    "id": "hayabusa2-mass",
+    "name": "{小惑星|しょうわくせい}{探査機|たんさき}「はやぶさ2」",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 600,
+    "unit": "kg",
+    "group": "spacecraft",
+    "counter": "機",
+    "approx": false,
+    "note": "出典の『約600kg（打上げ時）』",
+    "source": {
+      "url": "https://www.jaxa.jp/press/2014/09/files/20140930_h2af26.pdf",
+      "title": "H-IIAロケット26号機による小惑星探査機「はやぶさ2」の打上げについて",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "質量 約600kg（打上げ時）"
+    }
+  },
+  {
+    "id": "jwst-sunshield",
+    "name": "ジェイムズ・ウェッブ{宇宙|うちゅう}{望遠鏡|ぼうえんきょう}の日よけ",
+    "kind": "length",
+    "dim": "長さ",
+    "value": 21.197,
+    "unit": "m",
+    "group": "telescope",
+    "counter": "機",
+    "approx": false,
+    "note": "サンシールド（21.197m×14.162m）の長いほうの辺",
+    "source": {
+      "url": "https://science.nasa.gov/mission/webb/fact-sheet/",
+      "title": "Fact Sheet - NASA Science",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Size of Sun Shield 21.197 m x 14.162 m"
+    }
+  },
+  {
+    "id": "jwst-mirror-area",
+    "name": "ジェイムズ・ウェッブ{宇宙|うちゅう}{望遠鏡|ぼうえんきょう}の{鏡|かがみ}",
+    "kind": "area",
+    "dim": "面積",
+    "value": 25,
+    "unit": "m2",
+    "group": "telescope",
+    "counter": "機",
+    "approx": false,
+    "note": "主鏡の光を集める面積（Clear Aperture）",
+    "source": {
+      "url": "https://science.nasa.gov/mission/webb/fact-sheet/",
+      "title": "Fact Sheet - NASA Science",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Clear Aperture of Primary Mirror 25 m 2"
+    }
+  },
+  {
+    "id": "jwst-mass",
+    "name": "ジェイムズ・ウェッブ{宇宙|うちゅう}{望遠鏡|ぼうえんきょう}",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 6200,
+    "unit": "kg",
+    "group": "telescope",
+    "counter": "機",
+    "approx": false,
+    "note": "出典の『Approx 6200 kg』（打ち上げたときの全体。燃料などをふくむ）",
+    "source": {
+      "url": "https://science.nasa.gov/mission/webb/fact-sheet/",
+      "title": "Fact Sheet - NASA Science",
+      "publisher": "NASA",
+      "checked": "2026-12-01",
+      "quote": "Total Payload Mass Approx 6200 kg"
+    }
+  },
+  {
+    "id": "moon-orbit-speed",
+    "name": "月",
+    "kind": "speed",
+    "dim": "{公転|こうてん}の速さ",
+    "value": 3679.2,
+    "unit": "km/h",
+    "group": "moon",
+    "counter": "こ",
+    "approx": false,
+    "note": "地球のまわりを回る速さ。出典の平均公転速度『1.022 km/s』を時速になおした値",
+    "source": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "title": "Moon Fact Sheet",
+      "publisher": "NASA Goddard Space Flight Center (NSSDCA)",
+      "checked": "2026-12-01",
+      "quote": "Mean orbital velocity (km/s) 1.022"
+    }
+  },
+  {
+    "id": "usuda-antenna",
+    "name": "{臼田|うすだ}の大きなパラボラアンテナ",
+    "kind": "length",
+    "dim": "{直径|ちょっけい}",
+    "value": 64,
+    "unit": "m",
+    "group": "antenna",
+    "counter": "基",
+    "approx": false,
+    "note": "JAXA臼田宇宙空間観測所のアンテナ",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/visit/usuda/",
+      "title": "臼田宇宙空間観測所 | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "直径64メートルの反射鏡"
+    }
+  },
+  {
+    "id": "usuda-antenna-mass",
+    "name": "{臼田|うすだ}の大きなパラボラアンテナ",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 2000000,
+    "unit": "kg",
+    "group": "antenna",
+    "counter": "基",
+    "approx": false,
+    "note": "出典の『総重量およそ2000トン』をkgになおした値",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/visit/usuda/",
+      "title": "臼田宇宙空間観測所 | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "総重量およそ2000トン"
+    }
+  },
+  {
+    "id": "tanegashima-space-center",
+    "name": "{種子島|たねがしま}{宇宙|うちゅう}センター",
+    "kind": "area",
+    "dim": "面積",
+    "value": 9700000,
+    "unit": "m2",
+    "group": "space-center",
+    "counter": "こ",
+    "approx": false,
+    "note": "出典の『総面積約970万平方メートル』",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/visit/tanegashima/",
+      "title": "種子島宇宙センター | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "総面積約970万平方メートル"
+    }
+  },
+  {
+    "id": "tsukuba-space-center",
+    "name": "{筑波|つくば}{宇宙|うちゅう}センター",
+    "kind": "area",
+    "dim": "面積",
+    "value": 530000,
+    "unit": "m2",
+    "group": "space-center",
+    "counter": "こ",
+    "approx": false,
+    "note": "出典の『約53万平方メートルの敷地』",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/visit/tsukuba/",
+      "title": "筑波宇宙センター | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "約53万平方メートルの敷地"
+    }
+  },
+  {
+    "id": "uchinoura-space-center",
+    "name": "{内之浦|うちのうら}{宇宙|うちゅう}{空間|くうかん}{観測所|かんそくじょ}",
+    "kind": "area",
+    "dim": "面積",
+    "value": 700000,
+    "unit": "m2",
+    "group": "space-center",
+    "counter": "こ",
+    "approx": false,
+    "note": "出典の『敷地は約70万平方メートル』",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/visit/uchinoura/",
+      "title": "内之浦宇宙空間観測所 | ファン!ファン!JAXA!",
+      "publisher": "JAXA（宇宙航空研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "敷地は約70万平方メートル"
+    }
+  },
+  {
+    "id": "chikyu",
+    "name": "{地球|ちきゅう}{深部|しんぶ}{探査船|たんさせん}「ちきゅう」",
+    "kind": "length",
+    "dim": "全長",
+    "value": 210,
+    "unit": "m",
+    "group": "ship",
+    "counter": "隻",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/equipment/ships/chikyu.html",
+      "title": "地球深部探査船「ちきゅう」 | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "全長 210m"
+    }
+  },
+  {
+    "id": "chikyu-speed",
+    "name": "{地球|ちきゅう}{深部|しんぶ}{探査船|たんさせん}「ちきゅう」",
+    "kind": "speed",
+    "dim": "ふだんの速さ",
+    "value": 14.8,
+    "unit": "km/h",
+    "group": "ship",
+    "counter": "隻",
+    "approx": false,
+    "note": "出典の巡航速力『8ノット』を時速kmになおした値（1ノット=1.852km/h）",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/equipment/ships/chikyu.html",
+      "title": "地球深部探査船「ちきゅう」 | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "巡航速力 8ノット"
+    }
+  },
+  {
+    "id": "mirai",
+    "name": "{海洋|かいよう}{地球|ちきゅう}{研究船|けんきゅうせん}「みらい」",
+    "kind": "length",
+    "dim": "全長",
+    "value": 128.5,
+    "unit": "m",
+    "group": "ship",
+    "counter": "隻",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/equipment/ships/mirai.html",
+      "title": "海洋地球研究船「みらい」 | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "全長 128.5m"
+    }
+  },
+  {
+    "id": "shinkai6500",
+    "name": "{有人|ゆうじん}{潜水|せんすい}{調査船|ちょうさせん}「しんかい6500」",
+    "kind": "length",
+    "dim": "全長",
+    "value": 9.7,
+    "unit": "m",
+    "group": "submarine",
+    "counter": "隻",
+    "approx": false,
+    "note": "",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/equipment/ships/shinkai6500.html",
+      "title": "有人潜水調査船「しんかい6500」 | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "全長 9.7m"
+    }
+  },
+  {
+    "id": "shinkai6500-mass",
+    "name": "{有人|ゆうじん}{潜水|せんすい}{調査船|ちょうさせん}「しんかい6500」",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 26700,
+    "unit": "kg",
+    "group": "submarine",
+    "counter": "隻",
+    "approx": false,
+    "note": "出典の『空中重量 26.7トン』をkgになおした値",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/equipment/ships/shinkai6500.html",
+      "title": "有人潜水調査船「しんかい6500」 | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "空中重量 26.7トン"
+    }
+  },
+  {
+    "id": "shinkai6500-speed",
+    "name": "{有人|ゆうじん}{潜水|せんすい}{調査船|ちょうさせん}「しんかい6500」",
+    "kind": "speed",
+    "dim": "最高速度",
+    "value": 5,
+    "unit": "km/h",
+    "group": "submarine",
+    "counter": "隻",
+    "approx": false,
+    "note": "出典の最大速力『2.7ノット』を時速kmになおした値（1ノット=1.852km/h、約5.0km/h）",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/equipment/ships/shinkai6500.html",
+      "title": "有人潜水調査船「しんかい6500」 | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "最大速力 2.7ノット"
+    }
+  },
+  {
+    "id": "sound-in-water",
+    "name": "水の中を{伝|つた}わる音",
+    "kind": "speed",
+    "dim": "速さ",
+    "value": 5400,
+    "unit": "km/h",
+    "group": "sound",
+    "counter": "こ",
+    "approx": false,
+    "note": "出典の『水中で１秒間に約1500m進む』を時速になおした値",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/equipment/ships/yokosuka.html",
+      "title": "深海潜水調査船支援母船「よこすか」 | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-01",
+      "quote": "音波は水中で１秒間に約1500m進む"
+    }
+  },
+  {
+    "id": "violent-typhoon-wind",
+    "name": "「{猛烈|もうれつ}な」{台風|たいふう}の風",
+    "kind": "speed",
+    "dim": "風の速さ",
+    "value": 194.4,
+    "unit": "km/h",
+    "group": "weather",
+    "counter": "こ",
+    "approx": false,
+    "note": "気象庁が「猛烈な」台風とよぶ最大風速『54 m/s以上』の下限を時速になおした値",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/typhoon/1-3.html",
+      "title": "台風の大きさと強さ | 気象庁",
+      "publisher": "気象庁",
+      "checked": "2026-12-01",
+      "quote": "猛烈な 54 m/s（105ノット）以上"
+    }
+  },
+  {
+    "id": "child-10-height",
+    "name": "10さいの{男|おとこ}の子（{全国|ぜんこく}{平均|へいきん}）",
+    "kind": "length",
+    "dim": "身長",
+    "value": 1.395,
+    "unit": "m",
+    "group": "human",
+    "counter": "人",
+    "approx": false,
+    "note": "令和7年度学校保健統計調査の10歳男子の平均身長『139.5cm』をmになおした値",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20260213-mxt_chousa01-000046876_3.pdf",
+      "title": "令和7年度学校保健統計調査（参考資料）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "10 139.5 34.4 35.1"
+    }
+  },
+  {
+    "id": "child-10-weight",
+    "name": "10さいの{男|おとこ}の子（{全国|ぜんこく}{平均|へいきん}）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 35.1,
+    "unit": "kg",
+    "group": "human",
+    "counter": "人",
+    "approx": false,
+    "note": "令和7年度学校保健統計調査の10歳男子の平均体重『35.1kg』",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20260213-mxt_chousa01-000046876_3.pdf",
+      "title": "令和7年度学校保健統計調査（参考資料）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-01",
+      "quote": "10 139.5 34.4 35.1"
+    }
+  },
+  {
+    "id": "giraffe-height",
+    "name": "キリン（オス）",
+    "kind": "length",
+    "dim": "高さ",
+    "value": 5.3,
+    "unit": "m",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『頭頂高：オス5.3m』（オスの頭のてっぺんまでの高さ）",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/giraffe/index.html",
+      "title": "キリン",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "頭頂高：オス5.3m"
+    }
+  },
+  {
+    "id": "giraffe-weight",
+    "name": "キリン（オス）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 1200,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：オス1,200kg』",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/giraffe/index.html",
+      "title": "キリン",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：オス1,200kg"
+    }
+  },
+  {
+    "id": "asian-elephant-length",
+    "name": "アジアゾウ（オス）",
+    "kind": "length",
+    "dim": "体長",
+    "value": 4,
+    "unit": "m",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『額からおしりまでの長さ：オス3.5～4.5m』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/asian-elephant/index.html",
+      "title": "アジアゾウ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "額からおしりまでの長さ：オス3.5～4.5m"
+    }
+  },
+  {
+    "id": "asian-elephant-weight",
+    "name": "アジアゾウ（オス）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 4250,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：オス2,500～6,000kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/asian-elephant/index.html",
+      "title": "アジアゾウ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：オス2,500～6,000kg"
+    }
+  },
+  {
+    "id": "hippo-length",
+    "name": "カバ",
+    "kind": "length",
+    "dim": "体長",
+    "value": 3.57,
+    "unit": "m",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『頭胴長：209～505cm』のまんなかの値（357cm）",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/hippopotamus/index.html",
+      "title": "カバ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "頭胴長：209～505cm"
+    }
+  },
+  {
+    "id": "hippo-weight",
+    "name": "カバ",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 2750,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：1,000～4,500kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/hippopotamus/index.html",
+      "title": "カバ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：1,000～4,500kg"
+    }
+  },
+  {
+    "id": "gorilla-weight",
+    "name": "ニシゴリラ（オス）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 150,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：オス140～160kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/western-lowland-gorilla/index.html",
+      "title": "ニシゴリラ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：オス140～160kg"
+    }
+  },
+  {
+    "id": "polar-bear-length",
+    "name": "ホッキョクグマ",
+    "kind": "length",
+    "dim": "体長",
+    "value": 2.3,
+    "unit": "m",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『頭胴長：2.0～2.6m』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/polar-bear/index.html",
+      "title": "ホッキョクグマ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "頭胴長：2.0～2.6m"
+    }
+  },
+  {
+    "id": "polar-bear-weight",
+    "name": "ホッキョクグマ（オス）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 550,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：オス300～800kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/polar-bear/index.html",
+      "title": "ホッキョクグマ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：オス300～800kg"
+    }
+  },
+  {
+    "id": "giant-panda-length",
+    "name": "ジャイアントパンダ",
+    "kind": "length",
+    "dim": "体長",
+    "value": 1.5,
+    "unit": "m",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『頭胴長：約150cm』",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/giant-panda/index.html",
+      "title": "ジャイアントパンダ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "頭胴長：約150cm"
+    }
+  },
+  {
+    "id": "giant-panda-weight",
+    "name": "ジャイアントパンダ（オス）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 110,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：オス100～120kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/giant-panda/index.html",
+      "title": "ジャイアントパンダ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：オス100～120kg"
+    }
+  },
+  {
+    "id": "lion-length",
+    "name": "ライオン（オス）",
+    "kind": "length",
+    "dim": "体長",
+    "value": 1.95,
+    "unit": "m",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『頭胴長：オス1.8～2.1m』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/lion/index.html",
+      "title": "ライオン",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "頭胴長：オス1.8～2.1m"
+    }
+  },
+  {
+    "id": "lion-weight",
+    "name": "ライオン（オス）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 200,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：オス150～250kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/lion/index.html",
+      "title": "ライオン",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：オス150～250kg"
+    }
+  },
+  {
+    "id": "cheetah-length",
+    "name": "チーター",
+    "kind": "length",
+    "dim": "体長",
+    "value": 1.285,
+    "unit": "m",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『頭胴長：105～152cm』のまんなかの値（128.5cm）",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/cheetah/index.html",
+      "title": "チーター",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "頭胴長：105～152cm"
+    }
+  },
+  {
+    "id": "cheetah-weight",
+    "name": "チーター",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 50,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：35～65kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/cheetah/index.html",
+      "title": "チーター",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：35～65kg"
+    }
+  },
+  {
+    "id": "cheetah-speed",
+    "name": "チーター",
+    "kind": "speed",
+    "dim": "走る速さ",
+    "value": 103,
+    "unit": "km/h",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『時速約96～110km』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/cheetah/index.html",
+      "title": "チーター",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "走る速さは時速約96～110kmに達します"
+    }
+  },
+  {
+    "id": "koala-weight",
+    "name": "コアラ",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 6,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "匹",
+    "approx": true,
+    "note": "代表値。出典の『体重：5～7kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/koala/index.html",
+      "title": "コアラ",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：5～7kg"
+    }
+  },
+  {
+    "id": "japanese-macaque-weight",
+    "name": "ニホンザル（オス）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 14,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "匹",
+    "approx": true,
+    "note": "代表値。出典の『体重：オス10～18kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-macaque/index.html",
+      "title": "ニホンザル",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：オス10～18kg"
+    }
+  },
+  {
+    "id": "red-kangaroo-weight",
+    "name": "アカカンガルー（オス）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 55,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：オス25kg～85kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/red-kangaroo/index.html",
+      "title": "アカカンガルー",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：オス25kg～85kg"
+    }
+  },
+  {
+    "id": "grevys-zebra-weight",
+    "name": "グレビーシマウマ",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 385,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：350～420kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/grevys-zebra/index.html",
+      "title": "グレビーシマウマ",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：350～420kg"
+    }
+  },
+  {
+    "id": "malayan-tapir-length",
+    "name": "マレーバク",
+    "kind": "length",
+    "dim": "体長",
+    "value": 2.4,
+    "unit": "m",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『頭胴長：2.3～2.5m』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/malayan-tapir/index.html",
+      "title": "マレーバク",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "頭胴長：2.3～2.5m"
+    }
+  },
+  {
+    "id": "amur-tiger-length",
+    "name": "アムールトラ（オス）",
+    "kind": "length",
+    "dim": "体長",
+    "value": 3,
+    "unit": "m",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『頭胴長：オス2.7～3.3m』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/amur-tiger/index.html",
+      "title": "トラ",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "頭胴長：オス2.7～3.3m"
+    }
+  },
+  {
+    "id": "amur-tiger-weight",
+    "name": "アムールトラ（オス）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 243,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：オス180～306kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/amur-tiger/index.html",
+      "title": "トラ",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：オス180～306kg"
+    }
+  },
+  {
+    "id": "japanese-black-bear-weight",
+    "name": "ツキノワグマ（オス）",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 130,
+    "unit": "kg",
+    "group": "animal",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。出典の『体重：オス110～150kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-black-bear/index.html",
+      "title": "ツキノワグマ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：オス110～150kg"
+    }
+  },
+  {
+    "id": "emu-length",
+    "name": "エミュー",
+    "kind": "length",
+    "dim": "全長",
+    "value": 1.7,
+    "unit": "m",
+    "group": "bird",
+    "counter": "羽",
+    "approx": true,
+    "note": "代表値。出典の『全長：150～190cm』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/emu/index.html",
+      "title": "エミュー",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "全長：150～190cm"
+    }
+  },
+  {
+    "id": "emu-weight",
+    "name": "エミュー",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 42.5,
+    "unit": "kg",
+    "group": "bird",
+    "counter": "羽",
+    "approx": true,
+    "note": "代表値。出典の『体重：30～55kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/emu/index.html",
+      "title": "エミュー",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：30～55kg"
+    }
+  },
+  {
+    "id": "shoebill-length",
+    "name": "ハシビロコウ",
+    "kind": "length",
+    "dim": "全長",
+    "value": 1.2,
+    "unit": "m",
+    "group": "bird",
+    "counter": "羽",
+    "approx": true,
+    "note": "代表値。出典の『全長：1.0～1.4m』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/shoebill/index.html",
+      "title": "ハシビロコウ",
+      "publisher": "東京都恩賜上野動物園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "全長：1.0～1.4m"
+    }
+  },
+  {
+    "id": "greater-flamingo-weight",
+    "name": "ヨーロッパフラミンゴ",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 3.1,
+    "unit": "kg",
+    "group": "bird",
+    "counter": "羽",
+    "approx": true,
+    "note": "代表値。出典の『体重：2.1～4.1kg』のまんなかの値",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/greater-flamingo/index.html",
+      "title": "ヨーロッパフラミンゴ",
+      "publisher": "東京都多摩動物公園（東京動物園協会）",
+      "checked": "2026-12-01",
+      "quote": "体重：2.1～4.1kg"
+    }
+  },
+  {
+    "id": "whale-shark-length",
+    "name": "ジンベエザメ",
+    "kind": "length",
+    "dim": "体長",
+    "value": 11,
+    "unit": "m",
+    "group": "sea-animal",
+    "counter": "匹",
+    "approx": true,
+    "note": "代表値。出典の『成長すると最大で10～12m』のまんなかの値（大きく育ったときの大きさ）",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/48.html",
+      "title": "ジンベエザメ | 生きもの図鑑 | 生きものを知る | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-01",
+      "quote": "成長すると最大で10～12m"
+    }
+  },
+  {
+    "id": "blue-whale-hope-length",
+    "name": "シロナガスクジラの{骨格|こっかく}「ホープ」",
+    "kind": "length",
+    "dim": "全長",
+    "value": 25.2,
+    "unit": "m",
+    "group": "sea-animal",
+    "counter": "頭",
+    "approx": false,
+    "note": "ロンドン自然史博物館にかざられている実物の骨格標本",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-display.html",
+      "title": "Hope the blue whale (Natural History Museum)",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "How long is Hope the whale? 25.2 metres"
+    }
+  },
+  {
+    "id": "blue-whale-hope-mass",
+    "name": "シロナガスクジラの{骨格|こっかく}「ホープ」",
+    "kind": "mass",
+    "dim": "重さ",
+    "value": 4500,
+    "unit": "kg",
+    "group": "sea-animal",
+    "counter": "頭",
+    "approx": false,
+    "note": "骨格標本の重さ（生きていたときの体重ではない）",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-display.html",
+      "title": "Hope the blue whale (Natural History Museum)",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "How heavy is Hope the whale? 4,500 kilogrammes"
+    }
+  },
+  {
+    "id": "tyrannosaurus-length",
+    "name": "ティラノサウルス",
+    "kind": "length",
+    "dim": "全長",
+    "value": 12,
+    "unit": "m",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Length: 12.0 m』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+      "title": "Tyrannosaurus | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Length: 12.0 m Weight: 7000 kg"
+    }
+  },
+  {
+    "id": "tyrannosaurus-weight",
+    "name": "ティラノサウルス",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 7000,
+    "unit": "kg",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Weight: 7000 kg』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+      "title": "Tyrannosaurus | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Length: 12.0 m Weight: 7000 kg"
+    }
+  },
+  {
+    "id": "diplodocus-length",
+    "name": "ディプロドクス",
+    "kind": "length",
+    "dim": "全長",
+    "value": 26,
+    "unit": "m",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Length: 26.0 m』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html",
+      "title": "Diplodocus | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Length: 26.0 m Weight: 15000 kg"
+    }
+  },
+  {
+    "id": "diplodocus-weight",
+    "name": "ディプロドクス",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 15000,
+    "unit": "kg",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Weight: 15000 kg』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html",
+      "title": "Diplodocus | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Length: 26.0 m Weight: 15000 kg"
+    }
+  },
+  {
+    "id": "brachiosaurus-length",
+    "name": "ブラキオサウルス",
+    "kind": "length",
+    "dim": "全長",
+    "value": 22,
+    "unit": "m",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Length: 22.0 m』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html",
+      "title": "Brachiosaurus | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Length: 22.0 m Weight: 46900 kg"
+    }
+  },
+  {
+    "id": "brachiosaurus-weight",
+    "name": "ブラキオサウルス",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 46900,
+    "unit": "kg",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Weight: 46900 kg』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html",
+      "title": "Brachiosaurus | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Length: 22.0 m Weight: 46900 kg"
+    }
+  },
+  {
+    "id": "triceratops-length",
+    "name": "トリケラトプス",
+    "kind": "length",
+    "dim": "全長",
+    "value": 9,
+    "unit": "m",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Length: 9.0 m』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html",
+      "title": "Triceratops | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Length: 9.0 m Weight: 10000 kg"
+    }
+  },
+  {
+    "id": "triceratops-weight",
+    "name": "トリケラトプス",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 10000,
+    "unit": "kg",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Weight: 10000 kg』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html",
+      "title": "Triceratops | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Length: 9.0 m Weight: 10000 kg"
+    }
+  },
+  {
+    "id": "stegosaurus-length",
+    "name": "ステゴサウルス",
+    "kind": "length",
+    "dim": "全長",
+    "value": 9,
+    "unit": "m",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Length: 9.0 m』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html",
+      "title": "Stegosaurus | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Stegosaurus Pronunciation: STEG-oh-SORE-us Name meaning: ' roof lizard ' Type of dinosaur: armoured dinosaur Length: 9.0 m"
+    }
+  },
+  {
+    "id": "velociraptor-length",
+    "name": "ヴェロキラプトル",
+    "kind": "length",
+    "dim": "全長",
+    "value": 1.8,
+    "unit": "m",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Length: 1.8 m』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/velociraptor.html",
+      "title": "Velociraptor | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Length: 1.8 m Weight: 7 kg"
+    }
+  },
+  {
+    "id": "velociraptor-weight",
+    "name": "ヴェロキラプトル",
+    "kind": "mass",
+    "dim": "体重",
+    "value": 7,
+    "unit": "kg",
+    "group": "dinosaur",
+    "counter": "頭",
+    "approx": true,
+    "note": "代表値。化石から推定された値で、出典（Dino Directory）の『Weight: 7 kg』",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/velociraptor.html",
+      "title": "Velociraptor | Natural History Museum",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-01",
+      "quote": "Length: 1.8 m Weight: 7 kg"
+    }
+  }
+]
