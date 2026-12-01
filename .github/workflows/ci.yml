@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 検証（出典なし・伝聞・比べっこの数字）
+        run: npm run validate
+      - name: 単体テスト
+        run: npm test
+      - name: site/ が data/ と同じ内容か（build し忘れチェック）
+        run: |
+          npm run build
+          git diff --exit-code -- site/data.json site/sw.js

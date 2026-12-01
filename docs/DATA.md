@@ -45,7 +45,8 @@
 }
 ```
 
-- `kind`：`length`(m) / `mass`(kg) / `speed`(km/h) / `area`(m²) / `energy`(kcal/100g)。`value` はこの単位にそろえる。
+- `kind`：`length`(m) / `mass`(kg) / `speed`(km/h) / `area`(m2) / `energy`(kcal/100g)。`value` はこの単位にそろえる。
 - `approx: true`：幅のある数字（動物の大きさなど）。比べっこの丸めが粗くなる。`note` に「代表値」であることを書く。
-- `group`：同じグループどうしは比べない。
+- `group`：ランダムに選ぶときのかたまり。グループごとに同じくらい出るようにする。
+- `source.dataUrl`（任意）：CSV など、原文を確かめるデータファイルの URL。`url` は人が開くページにする。
 - `counter`：「〜頭分」「〜本分」の助数詞。
