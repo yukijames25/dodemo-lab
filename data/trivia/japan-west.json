@@ -1,0 +1,650 @@
+[
+  {
+    "id": "japan-w001",
+    "genre": "japan",
+    "text": "{三重県|みえけん}の{鳥羽|とば}・{志摩|しま}は、海にもぐって貝などをとる「{海女|あま}」さんの数が日本一多い。",
+    "source": {
+      "url": "https://www.pref.mie.lg.jp/SUISAN/HP/m0114000010.htm",
+      "title": "海女もん",
+      "publisher": "三重県",
+      "checked": "2026-12-01",
+      "quote": "鳥羽・志摩は、海女の人数が日本一多い地域であり"
+    }
+  },
+  {
+    "id": "japan-w002",
+    "genre": "japan",
+    "text": "{三重県|みえけん}は、南北に{約|やく}170km、東西に約80km。たてに細長い形の県。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-24.pdf",
+      "title": "三重県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "三重県は、南北約170kmに対し東西約80kmと南北に細長く"
+    }
+  },
+  {
+    "id": "japan-w003",
+    "genre": "japan",
+    "text": "{琵琶湖|びわこ}の広さは、{滋賀県|しがけん}の{約|やく}6分の1。サイコロの6つの面のうち1つ分。",
+    "source": {
+      "url": "https://www.pref.shiga.lg.jp/sa30/press-release/29171.html",
+      "title": "7月1日は「びわ湖の日」ビワコロ（サイコロ）チャレンジ",
+      "publisher": "滋賀県",
+      "checked": "2026-12-01",
+      "quote": "琵琶湖の面積は、滋賀県の約6分の1"
+    }
+  },
+  {
+    "id": "japan-w004",
+    "genre": "japan",
+    "text": "{滋賀県|しがけん}の「{近江牛|おうみうし}」は{約|やく}400年前から{育|そだ}てられている、とても古いブランド牛のひとつ。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-25.pdf",
+      "title": "滋賀県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "約400年前から生産が続く最も古い銘柄牛のひとつ"
+    }
+  },
+  {
+    "id": "japan-w005",
+    "genre": "japan",
+    "text": "{京都府|きょうとふ}の山は、どれも1,000メートル{以下|いか}。とびぬけて高い山はない。",
+    "source": {
+      "url": "https://www.pref.kyoto.jp/kodomo/03.html",
+      "title": "京都府のすがた",
+      "publisher": "京都府",
+      "checked": "2026-12-01",
+      "quote": "府内の山には、とくに高い山はなく、すべて1,000メートル以下となっています"
+    }
+  },
+  {
+    "id": "japan-w006",
+    "genre": "japan",
+    "text": "{国宝|こくほう}の{建物|たてもの}は全国に303{棟|とう}。そのうち81棟が{京都府|きょうとふ}にあって、全国1{位|い}（2026年4月）。",
+    "source": {
+      "url": "https://www.pref.kyoto.jp/t-ptl/kodomo/1ban/index.html",
+      "title": "京都府のいちばん",
+      "publisher": "京都府",
+      "checked": "2026-12-01",
+      "quote": "全国47都道府県のうち、京都府が1位の主なもの 2024年度の大学数（人口10万人当たり） 京都府 1.35校 全国 0.66校 資料：総務省統計局 統計でみる都道府県のすがた2026 地域団体商標出願・登録件数 京都府 出願154件、有効登録69件 全国 出願1,376件、有効登録789件 資料：特許庁（令和8年2月末現在） 国宝の建造物数（棟数） 京都府 81棟 全国 303棟 資料：文化庁（令和8年4月1日現在）"
+    }
+  },
+  {
+    "id": "japan-w007",
+    "genre": "japan",
+    "text": "{大阪府|おおさかふ}の広さは日本の0.5%。47{都道府県|とどうふけん}のうち、広さは46番目（2022年）。",
+    "source": {
+      "url": "https://www.pref.osaka.lg.jp/documents/26790/n2022-01_1.pdf",
+      "title": "大阪府統計年鑑 第1章 土地",
+      "publisher": "大阪府",
+      "checked": "2026-12-01",
+      "quote": "1,905.34km2(令和 4 年 10 月 1 日現在)で、日本の総面積(37 万 7,973.26 ㎞ 2)の 0.5%を占めており、都道府県別では 46 位です"
+    }
+  },
+  {
+    "id": "japan-w008",
+    "genre": "japan",
+    "text": "{森林|しんりん}の{割合|わりあい}がいちばん小さいのは{大阪府|おおさかふ}。29.9%で47{位|い}（2020年）。",
+    "source": {
+      "url": "https://www.pref.kochi.lg.jp/doc/2026syuyousihyou/file_contents/R8-kenseinosyuyousihyou.pdf",
+      "title": "県勢の主要指標（令和８年度版）",
+      "publisher": "高知県",
+      "checked": "2026-12-01",
+      "quote": "千葉 30.1 46 大阪 29.9 47"
+    }
+  },
+  {
+    "id": "japan-w009",
+    "genre": "japan",
+    "text": "{大阪府|おおさかふ}は、なべによく入れる「しゅんぎく」の{生産|せいさん}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-27.pdf",
+      "title": "大阪府の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "農畜産物の生産状況は、しゅんぎくが全国１位"
+    }
+  },
+  {
+    "id": "japan-w010",
+    "genre": "japan",
+    "text": "{兵庫県|ひょうごけん}は北が日本海、南が{瀬戸内海|せとないかい}。本州で2つの海に面する{数少|かずすく}ない県。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/kobe-c/climate/kiko/kiko.html",
+      "title": "兵庫県の気候特性",
+      "publisher": "神戸地方気象台（気象庁）",
+      "checked": "2026-12-01",
+      "quote": "北部は日本海、南部は瀬戸内海に面しており、本州では青森県、山口県と共に2つの海に面する数少ない県"
+    }
+  },
+  {
+    "id": "japan-w011",
+    "genre": "japan",
+    "text": "日本の時こくを決める{東経|とうけい}135度の線は、{兵庫県|ひょうごけん}を通っている。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/kobe-c/climate/kiko/kiko.html",
+      "title": "兵庫県の気候特性",
+      "publisher": "神戸地方気象台（気象庁）",
+      "checked": "2026-12-01",
+      "quote": "日本の標準時を定める子午線(東経135度)が通っています"
+    }
+  },
+  {
+    "id": "japan-w012",
+    "genre": "japan",
+    "text": "{兵庫県|ひょうごけん}は、しらすとまだいのとれる{量|りょう}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-28.pdf",
+      "title": "兵庫県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "海面漁業のしらす、まだいが全国１位"
+    }
+  },
+  {
+    "id": "japan-w013",
+    "genre": "japan",
+    "text": "{奈良県|ならけん}の{柿|かき}のとれる{量|りょう}は全国2{位|い}。でもビニールハウスで{育|そだ}てる柿なら全国1位。",
+    "source": {
+      "url": "https://www.pref.nara.lg.jp/documents/14386/r7_narakennnonousann_enngei_suisann.pdf",
+      "title": "奈良県の農産・園芸・水産（令和７年度）",
+      "publisher": "奈良県",
+      "checked": "2026-12-01",
+      "quote": "カキは全国２位の収穫量があり、五條・吉野地域 や天理市、御所市で多く栽培されています。主な品 種は“刀根早生（とねわせ）”、 “平核無（ひらたね なし）”、“松本早生富有（まつもとわせふゆう）”、 “富有（ふゆう）”です。品種や栽培法、貯蔵法を組 み合わせることによって７月上旬から12月まで出荷 されています。輸出にも取り組んでおり、香港等に 輸出しています。 ハウス栽培は、昭和55年に始まり、五條市、下 市町で行われており、その収穫量は全国１位"
+    }
+  },
+  {
+    "id": "japan-w014",
+    "genre": "japan",
+    "text": "{奈良県|ならけん}は、「くろあわびたけ」というキノコの{生産|せいさん}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-29.pdf",
+      "title": "奈良県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "素材生産量が全国37位、くろあわびたけが全国１位"
+    }
+  },
+  {
+    "id": "japan-w015",
+    "genre": "japan",
+    "text": "本州でいちばん南のはしは、{和歌山県|わかやまけん}{串本町|くしもとちょう}の{潮岬|しおのみさき}。",
+    "source": {
+      "url": "https://www.pref.wakayama.lg.jp/prefg/020300/kids/wakadata/chisei.html",
+      "title": "和歌山県の地勢（ちせい）と気候",
+      "publisher": "和歌山県",
+      "checked": "2026-12-01",
+      "quote": "串本（くしもと）町の潮岬（しおのみさき）は、本州の最南端（さいなんたん）に当たります"
+    }
+  },
+  {
+    "id": "japan-w016",
+    "genre": "japan",
+    "text": "{和歌山県|わかやまけん}のうめのとれる{量|りょう}は、60年{連続|れんぞく}で日本一（2024年）。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_content/001040067.pdf",
+      "title": "ふるさと納税 和歌山県紹介資料",
+      "publisher": "総務省",
+      "checked": "2026-12-01",
+      "quote": "うめは60年連続日本一"
+    }
+  },
+  {
+    "id": "japan-w017",
+    "genre": "japan",
+    "text": "{和歌山県|わかやまけん}のみかんのとれる{量|りょう}は、2004年から21年{連続|れんぞく}で日本一。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-30.pdf",
+      "title": "和歌山県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "みかんの収穫量は、平成16年産以降、21年連続日本一を維持している"
+    }
+  },
+  {
+    "id": "japan-w018",
+    "genre": "japan",
+    "text": "{鳥取県|とっとりけん}は、人口が全国でいちばん少ない県。",
+    "source": {
+      "url": "https://www.pref.tottori.lg.jp/295237.htm",
+      "title": "鳥取ってどんなとこ",
+      "publisher": "鳥取県",
+      "checked": "2026-12-01",
+      "quote": "人口約57万人(全国最少)"
+    }
+  },
+  {
+    "id": "japan-w019",
+    "genre": "japan",
+    "text": "{鳥取県|とっとりけん}は、ずわいがにと「はたはた」という魚のとれる{量|りょう}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-31.pdf",
+      "title": "鳥取県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "海面漁業のずわいがに、はたはたが全国１位"
+    }
+  },
+  {
+    "id": "japan-w020",
+    "genre": "japan",
+    "text": "{島根県|しまねけん}は、川や{湖|みずうみ}でとれる「しじみ」の{量|りょう}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-32.pdf",
+      "title": "島根県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "内水面漁業のしじみが１位"
+    }
+  },
+  {
+    "id": "japan-w021",
+    "genre": "japan",
+    "text": "{島根県|しまねけん}は、海でとれる「あなご」の{量|りょう}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-32.pdf",
+      "title": "島根県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "海面漁業のあなご類が全国１位"
+    }
+  },
+  {
+    "id": "japan-w022",
+    "genre": "japan",
+    "text": "{岡山県|おかやまけん}は、ひのきの木の{生産|せいさん}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-33.pdf",
+      "title": "岡山県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "素材生産量が全国17位、ひのきが全国１位"
+    }
+  },
+  {
+    "id": "japan-w023",
+    "genre": "japan",
+    "text": "{岡山県|おかやまけん}は、川や{湖|みずうみ}でとれる魚「ふな」の{量|りょう}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-33.pdf",
+      "title": "岡山県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "内水面漁業のふなが１位"
+    }
+  },
+  {
+    "id": "japan-w024",
+    "genre": "japan",
+    "text": "{広島県|ひろしまけん}の「しまなみ{海道|かいどう}」は、島々を7つの橋でむすぶ道。日本で初めて{海峡|かいきょう}をわたれる自転車道がある。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_content/001040072.pdf",
+      "title": "ふるさと納税 広島県紹介資料",
+      "publisher": "総務省",
+      "checked": "2026-12-01",
+      "quote": "瀬戸内海に浮かぶ島々を７つの橋で結んだ「瀬戸内しまなみ海道」のサイクリングロードは、日本で初めて海峡を横断できる自転車道"
+    }
+  },
+  {
+    "id": "japan-w025",
+    "genre": "japan",
+    "text": "{広島県|ひろしまけん}は、レモンの{生産|せいさん}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-34.pdf",
+      "title": "広島県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "ネーブルオレンジ、レモン、くわい、わけぎが全国１位"
+    }
+  },
+  {
+    "id": "japan-w026",
+    "genre": "japan",
+    "text": "{広島県|ひろしまけん}は、{養殖|ようしょく}のかき（貝）のとれる{量|りょう}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-34.pdf",
+      "title": "広島県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "海面養殖業のかき類が１位"
+    }
+  },
+  {
+    "id": "japan-w027",
+    "genre": "japan",
+    "text": "{山口県|やまぐちけん}は本州のいちばん西のはし。3つの{方向|ほうこう}が海にひらけている。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-35.pdf",
+      "title": "山口県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "山口県は本州の西端に位置し、三方が海に開かれ"
+    }
+  },
+  {
+    "id": "japan-w028",
+    "genre": "japan",
+    "text": "{山口県|やまぐちけん}は、「あまだい」という魚のとれる{量|りょう}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-35.pdf",
+      "title": "山口県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "海面漁業のあまだい類が全国１位"
+    }
+  },
+  {
+    "id": "japan-w029",
+    "genre": "japan",
+    "text": "{徳島県|とくしまけん}は、すだちの{出荷量|しゅっかりょう}の98%をしめている。ほぼ徳島だけでつくられている。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0129/pdf/0129_register.pdf",
+      "title": "地理的表示登録簿 徳島すだち",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "その生産はほぼ県内に限られ、全国のすだち出荷量の 98％を占"
+    }
+  },
+  {
+    "id": "japan-w030",
+    "genre": "japan",
+    "text": "{徳島県|とくしまけん}の生しいたけの{生産量|せいさんりょう}は、21年{連続|れんぞく}で全国1{位|い}（2024年）。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-36.pdf",
+      "title": "徳島県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "生しいたけの生産量が21年連続全国第１位（令和６年）"
+    }
+  },
+  {
+    "id": "japan-w031",
+    "genre": "japan",
+    "text": "日本一小さな県は{香川県|かがわけん}。広さは1,876.91平方キロメートル（2022年）。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_content/000981106.pdf",
+      "title": "ふるさと納税 香川県紹介資料",
+      "publisher": "総務省",
+      "checked": "2026-12-01",
+      "quote": "日本一小さな県 面積1,876.91㎢（令和4年10月1日時点）"
+    }
+  },
+  {
+    "id": "japan-w032",
+    "genre": "japan",
+    "text": "{香川県|かがわけん}は、高速道路を使えば車で1時間ほどで{横断|おうだん}できる。",
+    "source": {
+      "url": "https://www.pref.kagawa.lg.jp/tokei/sogo/kurashi.html",
+      "title": "香川県の暮らしやすさに関する指標",
+      "publisher": "香川県",
+      "checked": "2026-12-01",
+      "quote": "車で走っても高速道路を使えば1時間ほどで横断できる"
+    }
+  },
+  {
+    "id": "japan-w033",
+    "genre": "japan",
+    "text": "{香川県|かがわけん}は、オリーブの{生産|せいさん}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-37.pdf",
+      "title": "香川県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "農畜産物の生産状況は、オリーブが全国１位"
+    }
+  },
+  {
+    "id": "japan-w034",
+    "genre": "japan",
+    "text": "{愛媛県|えひめけん}でとれるみかんのなかまは40{品目|ひんもく}。{種類|しゅるい}の数も全国1{位|い}（2021年）。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_content/001040076.pdf",
+      "title": "ふるさと納税 愛媛県紹介資料",
+      "publisher": "総務省",
+      "checked": "2026-12-01",
+      "quote": "品目数でも、愛媛県は４０品目（温州みかん１と中晩柑類３９）もあり、全国１位"
+    }
+  },
+  {
+    "id": "japan-w035",
+    "genre": "japan",
+    "text": "{愛媛県|えひめけん}は、{養殖|ようしょく}のまだいのとれる{量|りょう}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-38.pdf",
+      "title": "愛媛県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "海面養殖業のまだいが１位"
+    }
+  },
+  {
+    "id": "japan-w036",
+    "genre": "japan",
+    "text": "{高知県|こうちけん}は県の83.3%が{森林|しんりん}。森林の{割合|わりあい}が全国1{位|い}（2020年）。",
+    "source": {
+      "url": "https://www.pref.kochi.lg.jp/doc/2026syuyousihyou/file_contents/R8-kenseinosyuyousihyou.pdf",
+      "title": "県勢の主要指標（令和８年度版）",
+      "publisher": "高知県",
+      "checked": "2026-12-01",
+      "quote": "森林面積割合 都道府県名 ％ 順位 高知 83.3 1"
+    }
+  },
+  {
+    "id": "japan-w037",
+    "genre": "japan",
+    "text": "{高知県|こうちけん}は、なす・しょうが・にら・ゆずの{生産|せいさん}が、どれも全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-39.pdf",
+      "title": "高知県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "なす、しょうが、にら、ユズ（柚）、ブンタン（文旦）、花みょうがが全国１位"
+    }
+  },
+  {
+    "id": "japan-w038",
+    "genre": "japan",
+    "text": "びんのふた「{王冠|おうかん}」の{出荷額|しゅっかがく}は{福岡県|ふくおかけん}が全国1{位|い}。全国の69.8%（2023年）。",
+    "source": {
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/278639.pdf",
+      "title": "統計でみる福岡県の全国ベスト3",
+      "publisher": "福岡県",
+      "checked": "2026-12-01",
+      "quote": "王冠 9,475 百万円 13,584 百万円 69.8 1 2023年"
+    }
+  },
+  {
+    "id": "japan-w039",
+    "genre": "japan",
+    "text": "{福岡県|ふくおかけん}は、たけのこの{生産量|せいさんりょう}が全国1{位|い}（2024年）。",
+    "source": {
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/278639.pdf",
+      "title": "統計でみる福岡県の全国ベスト3",
+      "publisher": "福岡県",
+      "checked": "2026-12-01",
+      "quote": "たけのこ生産量 6,163 t 20,865 t 29.5 1 2024年"
+    }
+  },
+  {
+    "id": "japan-w040",
+    "genre": "japan",
+    "text": "{佐賀県|さがけん}の{有明海|ありあけかい}は、しおがみちたり引いたりして、海の高さが{最大|さいだい}6mもかわる。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-41.pdf",
+      "title": "佐賀県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "有明海は、干満の差が最大６ｍと大きく"
+    }
+  },
+  {
+    "id": "japan-w041",
+    "genre": "japan",
+    "text": "{佐賀県|さがけん}は二毛作などで田畑を何度も使う。{耕地利用率|こうちりようりつ}133.7%は39年{連続|れんぞく}全国1{位|い}（2024年）。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-41.pdf",
+      "title": "佐賀県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "二毛作等による耕地利用率は 133.7％（令和６年）と39年連続で全国１位"
+    }
+  },
+  {
+    "id": "japan-w042",
+    "genre": "japan",
+    "text": "{長崎県|ながさきけん}には、人の住んでいない島もふくめると1,479もの島がある。",
+    "source": {
+      "url": "https://www.pref.nagasaki.jp/bunrui/kurashi-kankyo/chiikidukuri/rito-hanto-kaso/sima/",
+      "title": "ながさきの離島",
+      "publisher": "長崎県",
+      "checked": "2026-12-01",
+      "quote": "長崎県には、無人島を含めると、1,479の島々があり"
+    }
+  },
+  {
+    "id": "japan-w043",
+    "genre": "japan",
+    "text": "{長崎県|ながさきけん}は、びわのとれる{量|りょう}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-42.pdf",
+      "title": "長崎県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "農畜産物の生産状況は、びわが全国１位"
+    }
+  },
+  {
+    "id": "japan-w044",
+    "genre": "japan",
+    "text": "{熊本県|くまもとけん}が面する{有明海|ありあけかい}には、日本でいちばん大きな{干潟|ひがた}がある。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-43.pdf",
+      "title": "熊本県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "日本最大の干潟を有する有明海"
+    }
+  },
+  {
+    "id": "japan-w045",
+    "genre": "japan",
+    "text": "{熊本県|くまもとけん}は、トマト・すいか・い草の{生産|せいさん}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-43.pdf",
+      "title": "熊本県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "トマト、すいか、宿根かすみそう、い（い草）、シラヌヒが全国１位"
+    }
+  },
+  {
+    "id": "japan-w046",
+    "genre": "japan",
+    "text": "{大分県|おおいたけん}の{温泉|おんせん}は1分間に298.3キロリットルもわき出る。全国1{位|い}（2022年3月末）。",
+    "source": {
+      "url": "https://www.pref.oita.jp/uploaded/attachment/2190213.pdf",
+      "title": "大分県の温泉湧出量",
+      "publisher": "大分県",
+      "checked": "2026-12-01",
+      "quote": "298.3kl/分 で、全国の温泉湧出量の11.8％を占め、全国1位"
+    }
+  },
+  {
+    "id": "japan-w047",
+    "genre": "japan",
+    "text": "{大分県|おおいたけん}は、カボスとぎんなんの{生産|せいさん}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-44.pdf",
+      "title": "大分県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "カボス、ギンナン（イチョウ）が全国１位"
+    }
+  },
+  {
+    "id": "japan-w048",
+    "genre": "japan",
+    "text": "{宮崎県|みやざきけん}のスギの{丸太|まるた}の{生産量|せいさんりょう}は、34年{連続|れんぞく}で日本一。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-45.pdf",
+      "title": "宮崎県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "スギ素材(丸太)生産量は34年連続して日本一"
+    }
+  },
+  {
+    "id": "japan-w049",
+    "genre": "japan",
+    "text": "{宮崎県|みやざきけん}は、きゅうり・きんかん・{日向夏|ひゅうがなつ}の{生産|せいさん}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-45.pdf",
+      "title": "宮崎県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "きゅうり、キンカン（金柑）、ヒュウガナツ（日向夏）が全国１位"
+    }
+  },
+  {
+    "id": "japan-w050",
+    "genre": "japan",
+    "text": "{鹿児島県|かごしまけん}は南北に{約|やく}590km。北のはしから南のはしまで、とても長い。",
+    "source": {
+      "url": "https://www.pref.kagoshima.jp/aa02/pr/gaiyou/shizen/chiri/tirigaiyo.html",
+      "title": "地理（概要）",
+      "publisher": "鹿児島県",
+      "checked": "2026-12-01",
+      "quote": "南北は北緯27度1分から32度18分まで約590キロにわたり"
+    }
+  },
+  {
+    "id": "japan-w051",
+    "genre": "japan",
+    "text": "{鹿児島県|かごしまけん}は、{離島|りとう}にくらす人の数も、離島の広さも全国1{位|い}。",
+    "source": {
+      "url": "https://www.pref.kagoshima.jp/aa02/pr/gaiyou/shizen/chiri/tirigaiyo.html",
+      "title": "地理（概要）",
+      "publisher": "鹿児島県",
+      "checked": "2026-12-01",
+      "quote": "離島人口（182,602人）及び離島面積（2,485平方キロメートル）は全国第1位"
+    }
+  },
+  {
+    "id": "japan-w052",
+    "genre": "japan",
+    "text": "{鹿児島県|かごしまけん}は、かんしょ（さつまいも）・お茶・ぶた・にわとりのたまごなどが全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-46.pdf",
+      "title": "鹿児島県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "かんしょ、茶（荒茶）（主産県）、さやえんどう、そらまめ、豚、ブロイラー、鶏卵、タンカンが全国１位"
+    }
+  },
+  {
+    "id": "japan-w053",
+    "genre": "japan",
+    "text": "{沖縄県|おきなわけん}は、パイナップル・マンゴー・シークヮーサーの{生産|せいさん}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-47.pdf",
+      "title": "沖縄県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "さとうきび、パインアップル、シークヮーサー、マンゴー、にがうり、とうがんが全国１位"
+    }
+  },
+  {
+    "id": "japan-w054",
+    "genre": "japan",
+    "text": "{沖縄県|おきなわけん}は、{海藻|かいそう}の「もずく」の{養殖|ようしょく}が全国1{位|い}。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-47.pdf",
+      "title": "沖縄県の農林水産業の概要（令和８年版）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-01",
+      "quote": "海面養殖業のもずく類、くるまえびが１位"
+    }
+  }
+]
