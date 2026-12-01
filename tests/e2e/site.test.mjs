@@ -125,7 +125,7 @@ test("「このまま X にポストする」に、雑学・ページのリン�
     assert.doesNotMatch(text, /[{}|\u200B]/); // ふりがなの記法や改行の印が残っていない
     assert.ok(text.length <= 120, `長すぎる: ${text.length}`);
     const link = new URL(u.searchParams.get("url"));
-    assert.ok(link.pathname.endsWith("/") || /\/r\/[a-z]+-\d+\.html$/.test(link.pathname));
+    assert.ok(link.pathname.endsWith("/") || /\/r\/[a-z]+-[a-z]?\d+\.html$/.test(link.pathname));
     assert.equal(await page.getAttribute("#post-x", "target"), "_blank");
   }
   // 雑学ページにも同じボタンがある

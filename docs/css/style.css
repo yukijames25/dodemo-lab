@@ -218,10 +218,10 @@ img { display: block; }
   display: flex; justify-content: space-between; align-items: center; gap: 8px;
   border-bottom: 3px double var(--ink); padding-bottom: 8px;
 }
-.card-no { font-weight: 800; font-size: 0.95rem; letter-spacing: 0.04em; }
+.card-no { font-weight: 800; font-size: 0.95rem; letter-spacing: 0.04em; white-space: nowrap; }
 .card-genre {
   display: inline-flex; align-items: center; gap: 4px;
-  font-size: 0.8rem; font-weight: 800; white-space: nowrap;
+  font-size: 0.75rem; font-weight: 800; white-space: nowrap; min-width: 0;
   background: var(--signal); border: 2px solid var(--ink); border-radius: 999px; padding: 0 10px;
 }
 .card-genre img { width: 22px; height: 20px; object-fit: contain; }
@@ -359,7 +359,7 @@ img { display: block; }
 }
 .genre-list li { padding: 8px 0; border-bottom: 1px dashed var(--grid-strong); line-height: 2.1; font-weight: 800; }
 .genre-list li:last-child { border-bottom: 0; }
-.genre-list a { color: var(--ink); text-decoration-color: var(--grid-strong); text-underline-offset: 3px; }
+.genre-list a { display: block; padding: 4px 0; color: var(--ink); text-decoration-color: var(--grid-strong); text-underline-offset: 3px; } /* 行ぜんぶを押せるように */
 
 /* ---------- フッター ---------- */
 .site-foot { margin: 32px 0 24px; font-size: 0.8rem; color: var(--ink-soft); text-align: center; line-height: 2.2; }
@@ -374,8 +374,8 @@ img { display: block; }
   .smoke { display: none; }
 }
 
-/* とても細い画面（〜359px）：報告書の見出しが2行にならないように、ジャンル札を小さくする */
-@media (max-width: 359px) {
+/* 細い画面（〜379px）：報告書の見出しが2行にならないように、ジャンル札を小さくする */
+@media (max-width: 379px) {
   .card-no { font-size: 0.85rem; white-space: nowrap; }
   .card-genre { font-size: 0.72rem; padding: 0 8px; }
   .card-genre img { display: none; }
