@@ -290,6 +290,7 @@ img { display: block; }
 /* ---------- 煙（ボンッ！）：画面いっぱい。形は JS が毎回ランダムに作る ---------- */
 .smoke { position: fixed; inset: 0; z-index: 50; pointer-events: none; overflow: hidden; visibility: hidden; }
 .smoke.on { visibility: visible; }
+.smoke.soft .cloud, .smoke.soft .bon { animation: none; }
 .cloud {
   position: absolute; left: 0; top: 0; opacity: 0;
   background: radial-gradient(circle at 34% 28%, #ffffff 0 30%, #eef0f4 55%, #d3d9e2 100%);
@@ -371,12 +372,24 @@ img { display: block; }
 .credit { font-size: 0.75rem; }
 
 /* ---------- 動きをへらす設定：ゆれ・煙・回転をやめて、ふわっと出すだけ ---------- */
-@media (prefers-reduced-motion: reduce) {
-  .hakase-img, .bub { animation: none; }
-  .reel.spinning .reel-strip { filter: none; }
-  .lever, .lever-knob, .genre-nav img { transition: none; }
-  .smoke { display: none; }
+/* 「ひかえめ」のとき（スマホの「動きをへらす」設定、またはページの切りかえボタンで選んだとき）。
+   html に motion-calm がつく（つけ方は <head> の小さなスクリプトと app.js） */
+.motion-calm .hakase-img, .motion-calm .bub { animation: none; }
+.motion-calm .reel.spinning .reel-strip { filter: none; }
+.motion-calm .lever, .motion-calm .lever-knob, .motion-calm .genre-nav img { transition: none; }
+.motion-calm .cloud { animation: none; } /* 煙は出すが、動かさない。出し方は app.js の softExplode */
+
+/* 演出の切りかえボタン */
+.motion-toggle {
+  align-self: center;
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 0 16px;
+  font: inherit; font-size: 0.85rem; font-weight: 800; color: var(--white);
+  background: rgba(27, 42, 74, .35); border: 2px solid var(--white); border-radius: 999px;
+  cursor: pointer; touch-action: manipulation;
 }
+.motion-toggle b { color: var(--signal); }
+.motion-toggle:focus-visible { outline: 4px solid var(--tomato); outline-offset: 3px; }
 
 /* 細い画面（〜379px）：報告書の見出しが2行にならないように、ジャンル札を小さくする */
 @media (max-width: 379px) {

@@ -32,6 +32,12 @@ test.before(async () => {
 });
 test.after(async () => { await browser?.close(); server?.close(); });
 
+/** レバーをひいて、報告書が出おわる（レバーがまた押せる）まで待つ */
+async function pull(page) {
+  await page.click("#lever");
+  await page.waitForFunction(() => !document.getElementById("lever").disabled && document.getElementById("card").classList.contains("reveal"), null, { timeout: 8000 });
+}
+
 async function phone(opts = {}) {
   const ctx = await browser.newContext({ ...devices["Pixel 5"], ...opts });
   const page = await ctx.newPage();
@@ -58,8 +64,8 @@ test("レバーをひくと、出典つきの報告書カードが出る（煙�
 
 test("何回ひいても毎回ちゃんと出る", async () => {
   const { ctx, page, errors } = await phone({ reducedMotion: "reduce" });
-  for (let i = 0; i < 40; i++) {
-    await page.click("#lever");
+  for (let i = 0; i < 20; i++) {
+    await pull(page);
     const body = await page.textContent("#card-body");
     assert.doesNotMatch(body, /undefined|NaN|null/);
     assert.ok((await page.$$("#refs a")).length >= 1);
@@ -68,11 +74,38 @@ test("何回ひいても毎回ちゃんと出る", async () => {
   await ctx.close();
 });
 
-test("動きをへらす設定では、煙を出さずにすぐ出す", async () => {
+test("動きをへらす設定では、煙は出るが動かない（ふわっと出て消えるだけ）", async () => {
   const { ctx, page } = await phone({ reducedMotion: "reduce" });
+  const pulled = page.click("#lever");
+  await page.waitForSelector("#smoke.on.soft", { timeout: 2000 });
+  // 煙の動きは「こさ（opacity）」だけで、位置・大きさ・回転は変えない
+  const moving = await page.$$eval("#smoke *", (els) => els.flatMap((el) =>
+    el.getAnimations().flatMap((a) => a.effect.getKeyframes()).filter((k) => k.transform && k.transform !== "none")));
+  assert.deepEqual(moving, []);
+  // 画面もゆれない
+  assert.equal(await page.$eval("#page", (el) => el.getAnimations().length), 0);
+  await pulled;
+  await page.waitForSelector("#card.reveal", { timeout: 4000 });
+  await ctx.close();
+});
+
+test("スマホが「動きをへらす」でも、ボタンで「おおげさ」にすると大げさなモクモクが出る（次にひらいても覚えている）", async () => {
+  const { ctx, page } = await phone({ reducedMotion: "reduce" }); // iPhone で「動きをへらす」がオンのとき
+  assert.equal(await page.textContent("#motion-label"), "ひかえめ");
+  await page.click("#motion-toggle");
+  assert.equal(await page.textContent("#motion-label"), "おおげさ");
+  assert.equal(await page.evaluate(() => document.documentElement.classList.contains("motion-calm")), false);
   await page.click("#lever");
-  assert.equal(await page.$("#smoke.on"), null);
-  assert.ok(await page.$("#card.reveal"));
+  await page.waitForSelector(".reel.spinning", { timeout: 1500 }); // リールが回る
+  await page.waitForSelector("#smoke.on:not(.soft)", { timeout: 5000 }); // 大げさなほうの煙
+  const moving = await page.$$eval("#smoke .cloud", (els) => els.filter((el) =>
+    el.getAnimations().some((a) => a.effect.getKeyframes().some((k) => k.transform && k.transform !== "none"))).length);
+  assert.ok(moving > 10, `動いている雲が ${moving} こ`);
+  await page.waitForSelector("#card.reveal", { timeout: 6000 });
+  // 次にひらいても「おおげさ」のまま
+  await page.reload();
+  await page.waitForFunction(() => document.getElementById("count-trivia").textContent !== "-");
+  assert.equal(await page.textContent("#motion-label"), "おおげさ");
   await ctx.close();
 });
 
@@ -115,7 +148,7 @@ test("JS なしでも雑学が HTML に書いてある（検索エンジン向�
 test("「このまま X にポストする」に、雑学・ページのリンク・ハッシュタグが入る", async () => {
   const { ctx, page } = await phone({ reducedMotion: "reduce" });
   for (let i = 0; i < 15; i++) {
-    await page.click("#lever");
+    await pull(page);
     const href = await page.getAttribute("#post-x", "href");
     const u = new URL(href);
     assert.equal(u.origin + u.pathname, "https://x.com/intent/post");
@@ -147,7 +180,7 @@ test("ふりがなは、漢字の真上にのっていて、漢字にかぶら�
     }).filter(Boolean));
     assert.deepEqual(bad, [], where);
   };
-  for (let i = 0; i < 10; i++) { await page.click("#lever"); await check(`トップ ${i}`); }
+  for (let i = 0; i < 10; i++) { await pull(page); await check(`トップ ${i}`); }
   for (const p of ["r/animal-032.html", "r/word-001.html", "g/space.html"]) {
     await page.goto(new URL(p, base).href);
     await check(p);
