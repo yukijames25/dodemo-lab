@@ -554,7 +554,7 @@ async function init() {
   $("share").addEventListener("click", share);
   for (let i = 0; i < 3; i++) fillReel($(`reel${i}`), randomIcons(1));
   try {
-    const res = await fetch("data.json");
+    const res = await fetch("data.json", { cache: "no-cache" });
     data = await res.json();
     $("count-trivia").textContent = data.trivia.length.toLocaleString("ja-JP");
     $("count-pairs").textContent = data.pairCount.toLocaleString("ja-JP");
