@@ -382,5 +382,149 @@
       "checked": "2026-12-01",
       "quote": "流れ星の見えている時間は、たいていの場合1秒以下で、長くても5秒程度ですが"
     }
+  },
+  {
+    "id": "space-033",
+    "genre": "space",
+    "text": "{火星|かせい}の{衛星|えいせい}フォボスは、1日に3回も{火星|かせい}のまわりを回る。",
+    "source": {
+      "url": "https://science.nasa.gov/mars/moons/phobos/",
+      "title": "Phobos",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "It orbits Mars three times a day"
+    }
+  },
+  {
+    "id": "space-034",
+    "genre": "space",
+    "text": "フォボスのクレーター「スティックニー」は、{数学者|すうがくしゃ}で、{天文学者|てんもんがくしゃ}ホールの{妻|つま}だった人の名前から。",
+    "source": {
+      "url": "https://science.nasa.gov/mars/moons/phobos/",
+      "title": "Phobos",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "which is named for Chloe Angeline Stickney Hall, mathematician and wife of astronomer Asaph Hall"
+    }
+  },
+  {
+    "id": "space-035",
+    "genre": "space",
+    "text": "{土星|どせい}の{衛星|えいせい}エンケラドゥスは、{太陽系|たいようけい}でいちばん光をよくはね返す天体。",
+    "source": {
+      "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "title": "Enceladus",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "Enceladus is the most reflective body in the solar system"
+    }
+  },
+  {
+    "id": "space-036",
+    "genre": "space",
+    "text": "{海王星|かいおうせい}の{衛星|えいせい}トリトンは、{惑星|わくせい}の回る向きと{逆|ぎゃく}に回る。大きな{衛星|えいせい}ではただひとつ。",
+    "source": {
+      "url": "https://science.nasa.gov/neptune/moons/triton/",
+      "title": "Triton",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "the only large moon in our solar system that orbits in the opposite direction of its planet's rotation"
+    }
+  },
+  {
+    "id": "space-037",
+    "genre": "space",
+    "text": "トリトンは、1949年に2つ目の{衛星|えいせい}が見つかるまで、ただ「{海王星|かいおうせい}の{衛星|えいせい}」とよばれていた。",
+    "source": {
+      "url": "https://science.nasa.gov/neptune/moons/triton/",
+      "title": "Triton",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "Until the discovery of the second moon Nereid in 1949, Triton was commonly known as simply \"the satellite of Neptune.\""
+    }
+  },
+  {
+    "id": "space-038",
+    "genre": "space",
+    "text": "{探査機|たんさき}ボイジャー1号は2026年11月、{電波|でんぱ}がとどくのに丸1日かかるほど遠くまで行った。",
+    "source": {
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+      "title": "Voyager 1",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "a radio signal takes an entire day to reach the spacecraft now"
+    }
+  },
+  {
+    "id": "space-039",
+    "genre": "space",
+    "text": "1986年、日本の{探査機|たんさき}「すいせい」と「さきがけ」も、ハレー{彗星|すいせい}を調べに行った。",
+    "source": {
+      "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+      "title": "1P/Halley",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "In 1986, an international fleet spacecraft met the comet for an unprecedented study from a variety of vantage points. The science fleet included Japan's Suisei and Sakigake spacecraft"
+    }
+  },
+  {
+    "id": "space-040",
+    "genre": "space",
+    "text": "ハレー{彗星|すいせい}は、とても黒い天体。当たった光の3%しかはね返さない。",
+    "source": {
+      "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+      "title": "1P/Halley",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "it reflects only 3% of the light that falls on it"
+    }
+  },
+  {
+    "id": "space-041",
+    "genre": "space",
+    "text": "5月のみずがめ{座|ざ}η{流星群|りゅうせいぐん}と10月のオリオン{座|ざ}{流星群|りゅうせいぐん}は、ハレー{彗星|すいせい}が出したちりでおこる。",
+    "source": {
+      "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+      "title": "1P/Halley",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "This debris stream results in two weak meteor showers each year: the Eta Aquarids in May and the Orionids in October"
+    }
+  },
+  {
+    "id": "space-042",
+    "genre": "space",
+    "text": "新しく見つかった{彗星|すいせい}には、見つけた人の名前がつく。早く見つけた{順|じゅん}に3人まで。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a1004.html",
+      "title": "質問10-4 自分で星に名前をつけることはできるの？",
+      "publisher": "国立天文台",
+      "checked": "2026-12-03",
+      "quote": "発見した順番の早い順に3人までの名前がつきます"
+    }
+  },
+  {
+    "id": "space-043",
+    "genre": "space",
+    "text": "地球の{軸|じく}の向きはゆっくりかわる。だから、ずっと先には、こと{座|ざ}のベガが「北極星」になる。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a1007.html",
+      "title": "質問10-7 歳差ってなに？",
+      "publisher": "国立天文台",
+      "checked": "2026-12-03",
+      "quote": "その円周上付近にある恒星（例えば、こと座のベガ）が、将来の“北極星”となるわけです"
+    }
+  },
+  {
+    "id": "space-044",
+    "genre": "space",
+    "text": "しし{座|ざ}{流星群|りゅうせいぐん}は{約|やく}33年ごとに{活発|かっぱつ}になる。次は2034〜2037年。",
+    "source": {
+      "url": "https://www.nao.ac.jp/faq/a0502.html",
+      "title": "質問5-2 流れ星はいつ見える？",
+      "publisher": "国立天文台",
+      "checked": "2026-12-03",
+      "quote": "しし座流星群 11月6日 - 11月30日 11月18日頃 2034 - 2037年 約33年"
+    }
   }
 ]

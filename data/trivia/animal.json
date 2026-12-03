@@ -802,5 +802,101 @@
       "checked": "2026-12-03",
       "quote": "Anura 88%"
     }
+  },
+  {
+    "id": "animal-068",
+    "genre": "animal",
+    "text": "ニホンザルの鳴き声は、さけび声やささやきなど、30{種類|しゅるい}{以上|いじょう}も見つかっている。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-macaque/index.html",
+      "title": "ニホンザル | 上野動物園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "30種類以上の音声が報告されています"
+    }
+  },
+  {
+    "id": "animal-069",
+    "genre": "animal",
+    "text": "ニホンカモシカは、目の下に黒っぽい「もう1つの目」のような所がある。そこからにおいの出る{液|えき}が出る。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/japanese-serow/index.html",
+      "title": "ニホンカモシカ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "本当の目の下に、すこしふくらんだ黒っぽい目のようなものがあります"
+    }
+  },
+  {
+    "id": "animal-070",
+    "genre": "animal",
+    "text": "ユキヒョウは、自分の体長の6{倍|ばい}もの{距離|きょり}をジャンプできる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/snow-leopard/index.html",
+      "title": "ユキヒョウ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "体長の6倍もの距離を跳躍することができます"
+    }
+  },
+  {
+    "id": "animal-071",
+    "genre": "animal",
+    "text": "ハダカデバネズミのむれでは、子どもを{産|う}めるのは1頭の{女王|じょおう}だけ。アリやハチのようなくらしをする。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/naked-mole-rat/index.html",
+      "title": "ハダカデバネズミ | 上野動物園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "出産できるのは１頭の女王だけで"
+    }
+  },
+  {
+    "id": "animal-072",
+    "genre": "animal",
+    "text": "エミューは、メスが{卵|たまご}を{産|う}んだあと、オスが{卵|たまご}をあたため、ヒナの世話もする。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/emu/index.html",
+      "title": "エミュー | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "オスが抱卵とヒナの世話をおこないます"
+    }
+  },
+  {
+    "id": "animal-073",
+    "genre": "animal",
+    "text": "カバは水の中で赤ちゃんを{産|う}む。赤ちゃんは水の中でおっぱいを飲む。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/hippopotamus/index.html",
+      "title": "カバ | 上野動物園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "出産も水中でおこない、子どもは水中で乳を飲みます"
+    }
+  },
+  {
+    "id": "animal-074",
+    "genre": "animal",
+    "text": "チーターは、ほかのネコのなかまとちがい、つめを{完全|かんぜん}にしまえない。走るときはつめをスパイクのように使う。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/cheetah/index.html",
+      "title": "チーター | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "爪を完全に引っ込めることはできません"
+    }
+  },
+  {
+    "id": "animal-075",
+    "genre": "animal",
+    "text": "ネコのなかまで、しっぽの先に黒いふさ毛があるのはライオンだけ。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/lion/index.html",
+      "title": "ライオン | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "ネコ科の中で尾の先に黒い房毛を持つのはライオンだけです"
+    }
   }
 ]

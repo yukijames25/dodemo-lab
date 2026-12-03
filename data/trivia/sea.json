@@ -598,5 +598,113 @@
       "checked": "2026-12-03",
       "quote": "第一背びれは、背中側のポケットにきれいにしまうことができる"
     }
+  },
+  {
+    "id": "sea-051",
+    "genre": "sea",
+    "text": "ブリは{関東|かんとう}では、20cmでワカシ、40cmでイナダ、60cmでワラサ、80cmでやっとブリとよばれる。",
+    "source": {
+      "url": "https://fra.repo.nii.ac.jp/record/2010314/files/fra_s_11_2013_H25_1.pdf",
+      "title": "出世魚ブリの魅力 －大衆のための高級魚－（第11回成果発表会）",
+      "publisher": "水産総合研究センター（現 水産研究・教育機構）",
+      "checked": "2026-12-03",
+      "quote": "大きさ 20 センチ 40 センチ 60 センチ 80 センチ 関東 ワカシ イナダ ワラサ ブリ"
+    }
+  },
+  {
+    "id": "sea-052",
+    "genre": "sea",
+    "text": "ブリの赤ちゃんは「モジャコ」。2cmくらいになると、海をながれる{藻|も}のまわりにつくようになる。",
+    "source": {
+      "url": "https://fra.repo.nii.ac.jp/record/2010314/files/fra_s_11_2013_H25_1.pdf",
+      "title": "出世魚ブリの魅力 －大衆のための高級魚－（第11回成果発表会）",
+      "publisher": "水産総合研究センター（現 水産研究・教育機構）",
+      "checked": "2026-12-03",
+      "quote": "はモジャコと呼ばれ、体長 2 センチ程度になると流れ藻"
+    }
+  },
+  {
+    "id": "sea-053",
+    "genre": "sea",
+    "text": "ブリの{養殖|ようしょく}は、1928年に{香川県|かがわけん}で始まった。",
+    "source": {
+      "url": "https://fra.repo.nii.ac.jp/record/2010314/files/fra_s_11_2013_H25_1.pdf",
+      "title": "出世魚ブリの魅力 －大衆のための高級魚－（第11回成果発表会）",
+      "publisher": "水産総合研究センター（現 水産研究・教育機構）",
+      "checked": "2026-12-03",
+      "quote": "昭和 3 年（1928 年）に香川県で始められました"
+    }
+  },
+  {
+    "id": "sea-054",
+    "genre": "sea",
+    "text": "スズキは30cmくらいまでは「セイゴ」、60cmくらいまでは「ハネ」か「フッコ」とよばれる。",
+    "source": {
+      "url": "https://www.pref.kyoto.jp/kaiyo/suzuki.html",
+      "title": "丹後の海の生き物（スズキ）",
+      "publisher": "京都府農林水産技術センター海洋センター",
+      "checked": "2026-12-03",
+      "quote": "スズキは全長30センチ程度までをセイゴ、60センチ程度までをハネまたはフッコ、60センチ以上をスズキと呼んでいます"
+    }
+  },
+  {
+    "id": "sea-055",
+    "genre": "sea",
+    "text": "深海にすむアカチョウチンクラゲの{触手|しょくしゅ}は、{傘|かさ}の高さの6倍{以上|いじょう}の長さになる。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/press_release/archive/2008/20081017.pdf",
+      "title": "高解像度映像が解き明かした深海クラゲの生態と役割（プレスリリース）",
+      "publisher": "海洋研究開発機構（JAMSTEC）",
+      "checked": "2026-12-03",
+      "quote": "その長さは傘高の6倍以上にもなる"
+    }
+  },
+  {
+    "id": "sea-056",
+    "genre": "sea",
+    "text": "「クシクラゲ」は名前にクラゲとつくけど、ミズクラゲなどのクラゲとは{別|べつ}のグループの生き物。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/press_release/archive/2007/20070611.pdf",
+      "title": "沖縄本島南方の海底で奇妙な形態の深海生物を発見（プレスリリース）",
+      "publisher": "海洋研究開発機構（JAMSTEC）",
+      "checked": "2026-12-03",
+      "quote": "この二つは別のグループである"
+    }
+  },
+  {
+    "id": "sea-057",
+    "genre": "sea",
+    "text": "サメの歯の{化石|かせき}は、「{天狗|てんぐ}の{爪|つめ}」とよばれている。",
+    "source": {
+      "url": "https://fra.repo.nii.ac.jp/record/2001139/files/kawara_no55.pdf",
+      "title": "おさかな瓦版 No.55 さめ類",
+      "publisher": "水産総合研究センター（現 水産研究・教育機構）",
+      "checked": "2026-12-03",
+      "quote": "「天狗の爪」と呼ばれています"
+    }
+  },
+  {
+    "id": "sea-058",
+    "genre": "sea",
+    "text": "サメとエイはエラの{穴|あな}で見分ける。体のわきにあればサメ、おなか{側|がわ}にあればエイ。",
+    "source": {
+      "url": "https://fra.repo.nii.ac.jp/record/2001139/files/kawara_no55.pdf",
+      "title": "おさかな瓦版 No.55 さめ類",
+      "publisher": "水産総合研究センター（現 水産研究・教育機構）",
+      "checked": "2026-12-03",
+      "quote": "体のわきにあるのがサメ、おなか側にあるのがエイです"
+    }
+  },
+  {
+    "id": "sea-059",
+    "genre": "sea",
+    "text": "{沖縄美|おきなわちゅ}ら海水族館は、2007年に世界で{初|はじ}めてナンヨウマンタの{出産|しゅっさん}に{成功|せいこう}した。",
+    "source": {
+      "url": "https://churaumi.okinawa/userfiles/files/premiumbook.pdf",
+      "title": "沖縄美ら海水族館 プレミアムブック",
+      "publisher": "沖縄美ら海水族館（沖縄美ら島財団）",
+      "checked": "2026-12-03",
+      "quote": "2007 年にナンヨウマンタの世界初となる出産に成功"
+    }
   }
 ]

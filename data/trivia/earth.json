@@ -646,5 +646,101 @@
       "checked": "2026-12-03",
       "quote": "琴引浜は，古来鳴砂の浜として知られ、戦国時代の武将で丹後の田辺城主であった細川幽斎や、細川ガラシャが和歌に詠んでいる"
     }
+  },
+  {
+    "id": "earth-056",
+    "genre": "earth",
+    "text": "ダイヤモンドがいちばん多いアフリカの岩でも、ダイヤモンドは{約|やく}4000万分の1しか入っていない。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/gemstones/environment.html",
+      "title": "Natural Gemstones - Geologic Environment",
+      "publisher": "USGS",
+      "checked": "2026-12-03",
+      "quote": "The average grade of the richest diamond kimberlite pipes in Africa is about 1 part diamond in 40 million parts"
+    }
+  },
+  {
+    "id": "earth-057",
+    "genre": "earth",
+    "text": "ダイヤモンドが入っている岩「キンバーライト」は、地下100km{以上|いじょう}の深さからのぼってくる。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/gemstones/environment.html",
+      "title": "Natural Gemstones - Geologic Environment",
+      "publisher": "USGS",
+      "checked": "2026-12-03",
+      "quote": "Kimberlite, a plutonic igneous rock, ascends from a depth of at least 100 kilometers"
+    }
+  },
+  {
+    "id": "earth-058",
+    "genre": "earth",
+    "text": "{宝石|ほうせき}の「ジェット」は、まっ黒でよくみがける{石炭|せきたん}。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/gemstones/organic.html",
+      "title": "Natural Gemstones - Organic Gemstones",
+      "publisher": "USGS",
+      "checked": "2026-12-03",
+      "quote": "This compact velvet-black coal takes a good polish"
+    }
+  },
+  {
+    "id": "earth-059",
+    "genre": "earth",
+    "text": "アメリカのモンタナ州のサファイアは、金をとるために川の{砂利|じゃり}をほっていて見つかった。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/gemstones/environment.html",
+      "title": "Natural Gemstones - Geologic Environment",
+      "publisher": "USGS",
+      "checked": "2026-12-03",
+      "quote": "Sapphires in Judith Basin County, Montana, were first found when the gravels were worked for gold"
+    }
+  },
+  {
+    "id": "earth-060",
+    "genre": "earth",
+    "text": "{宮崎県|みやざきけん}の「県の石」の岩石は「{鬼|おに}の{洗濯岩|せんたくいわ}」。{青島|あおしま}の海岸にある。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/prefrock/index.html",
+      "title": "県の石｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター",
+      "checked": "2026-12-03",
+      "quote": "鬼の洗濯岩（砂岩泥岩互層） 主要産地： 青島海岸（日南海岸）"
+    }
+  },
+  {
+    "id": "earth-061",
+    "genre": "earth",
+    "text": "{山形県|やまがたけん}の「県の石」の{鉱物|こうぶつ}は、その名も「そろばん玉石」。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/prefrock/index.html",
+      "title": "県の石｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター",
+      "checked": "2026-12-03",
+      "quote": "そろばん玉石(カルセドニー) 主要産地： 西置賜郡小国町"
+    }
+  },
+  {
+    "id": "earth-062",
+    "genre": "earth",
+    "text": "{東京都|とうきょうと}の「県の石」の{化石|かせき}は「トウキョウホタテ」。主な{産地|さんち}は{文京区|ぶんきょうく}。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/prefrock/index.html",
+      "title": "県の石｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター",
+      "checked": "2026-12-03",
+      "quote": "トウキョウホタテ 主要産地：文京区関口"
+    }
+  },
+  {
+    "id": "earth-063",
+    "genre": "earth",
+    "text": "{長崎県|ながさきけん}の「県の石」の{鉱物|こうぶつ}は「日本{式|しき}{双晶|そうしょう}{水晶|すいしょう}」。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/prefrock/index.html",
+      "title": "県の石｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター",
+      "checked": "2026-12-03",
+      "quote": "日本式双晶水晶 主要産地： 五島市奈留町船廻水晶岳"
+    }
   }
 ]

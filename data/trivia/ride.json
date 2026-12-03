@@ -382,5 +382,269 @@
       "checked": "2026-12-01",
       "quote": "In 24 hours, the space station makes 16 orbits of Earth, traveling through 16 sunrises and sunsets."
     }
+  },
+  {
+    "id": "ride-033",
+    "genre": "ride",
+    "text": "{青函|せいかん}トンネルは海の{浅|あさ}いところを{選|えら}んでほったので、{海峡|かいきょう}のいちばんせまい所より4.3km長い。",
+    "source": {
+      "url": "https://www.jrhokkaido.co.jp/network/seikan/02.html",
+      "title": "青函トンネルの構造",
+      "publisher": "北海道旅客鉄道株式会社",
+      "checked": "2026-12-03",
+      "quote": "海底の浅いところを選んで掘ったため、津軽海峡の最短距離19kmより4.3km長くなっています"
+    }
+  },
+  {
+    "id": "ride-034",
+    "genre": "ride",
+    "text": "{青函|せいかん}トンネルは、{在来線|ざいらいせん}と{新幹線|しんかんせん}の両方が通れるように、レールを3本しける作りになっている。",
+    "source": {
+      "url": "https://www.jrhokkaido.co.jp/network/seikan/02.html",
+      "title": "青函トンネルの構造",
+      "publisher": "北海道旅客鉄道株式会社",
+      "checked": "2026-12-03",
+      "quote": "3本のレールが敷設可能な三線式スラブ軌道を採用し、将来は在来線に加え新幹線も通ることを想定して造られました"
+    }
+  },
+  {
+    "id": "ride-035",
+    "genre": "ride",
+    "text": "{八甲田|はっこうだ}トンネルは全長26.455km。上り下りの線路が通るトンネルでは、{陸|りく}の上で世界一長い。",
+    "source": {
+      "url": "https://www.pref.aomori.lg.jp/kids/07_best.html",
+      "title": "世界一と日本一（キッズページ）",
+      "publisher": "青森県",
+      "checked": "2026-12-03",
+      "quote": "八甲田（はっこうだ）トンネルは全長26.455キロメートルと、上下線が通る複線（ふくせん）トンネルでは世界一長い陸上鉄道トンネルです"
+    }
+  },
+  {
+    "id": "ride-036",
+    "genre": "ride",
+    "text": "日本で{最初|さいしょ}の地下鉄の電車は、地下でも明るく見えるように、レモン・イエローにぬられていた。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/389371",
+      "title": "東京地下鉄道一〇〇一号電車",
+      "publisher": "文化庁（文化遺産オンライン）",
+      "checked": "2026-12-03",
+      "quote": "地下でも明るく見えるレモン・イエロー色で車体を塗装した"
+    }
+  },
+  {
+    "id": "ride-037",
+    "genre": "ride",
+    "text": "1895年に京都で開通した路面電車は、{琵琶湖|びわこ}から引いた水の力でおこした電気で走った。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/591620",
+      "title": "京都電気鉄道電車（京都市交通局二号電車）",
+      "publisher": "文化庁（文化遺産オンライン）",
+      "checked": "2026-12-03",
+      "quote": "琵琶湖疏水の水力を利用した日本で最初の事業用水力発電所である蹴上発電所の電力を使用し、明治二十八年（一八九五）二月に市内と伏見を結ぶ伏見線を最初に開通させた"
+    }
+  },
+  {
+    "id": "ride-038",
+    "genre": "ride",
+    "text": "京都の{梅小路|うめこうじ}{機関車庫|きかんしゃこ}は、回る台「{転車台|てんしゃだい}」を中心に{扇|おうぎ}の形に広がっている。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/177132",
+      "title": "梅小路機関車庫",
+      "publisher": "文化庁（文化遺産オンライン）",
+      "checked": "2026-12-03",
+      "quote": "前面にある転車台を中心としてほぼ東西に扇形平面を描いている"
+    }
+  },
+  {
+    "id": "ride-039",
+    "genre": "ride",
+    "text": "東京駅の{丸|まる}の内{駅舎|えきしゃ}は、れんがを主にした{建物|たてもの}の中で日本{最大|さいだい}の大きさ。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/187936",
+      "title": "東京駅丸ノ内本屋",
+      "publisher": "文化庁（文化遺産オンライン）",
+      "checked": "2026-12-03",
+      "quote": "煉瓦を主体とする建造物のうち最大規模の建築"
+    }
+  },
+  {
+    "id": "ride-040",
+    "genre": "ride",
+    "text": "{関東大震災|かんとうだいしんさい}のあと東京市が走らせたバスは、トラックの荷台を客室に作りかえたものだった。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/542658",
+      "title": "東京市営乗合自動車（円太郎バス）",
+      "publisher": "文化庁（文化遺産オンライン）",
+      "checked": "2026-12-03",
+      "quote": "比較的安価な貨物用トラックを購入し、車台上の荷台を客室に変えて乗合自動車の代用とした"
+    }
+  },
+  {
+    "id": "ride-041",
+    "genre": "ride",
+    "text": "日本で{初|はじ}めてたくさん作られた{国産|こくさん}の{機関車|きかんしゃ}は、前の{窓|まど}の高さを日本人の体に合わせてあった。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/417402",
+      "title": "二三三号機関車",
+      "publisher": "文化庁（文化遺産オンライン）",
+      "checked": "2026-12-03",
+      "quote": "前面窓の高さ等を日本人の体格に合わせて改良する"
+    }
+  },
+  {
+    "id": "ride-042",
+    "genre": "ride",
+    "text": "{高尾山|たかおさん}のケーブルカーは、いちばん急なところで31度18分。ケーブルカーの線路では日本一の急な坂。",
+    "source": {
+      "url": "https://www.takaotozan.co.jp/timeprice/",
+      "title": "ケーブルカー・リフト",
+      "publisher": "高尾登山電鉄株式会社",
+      "checked": "2026-12-03",
+      "quote": "最急勾配は31度18分、ケーブルカーの線路では日本一の急勾配となっています"
+    }
+  },
+  {
+    "id": "ride-043",
+    "genre": "ride",
+    "text": "{浅草|あさくさ}花やしきは1853年、{牡丹|ぼたん}と{菊|きく}の{細工|さいく}を見せる花の園として生まれた。",
+    "source": {
+      "url": "https://www.hanayashiki.jp/our-history/",
+      "title": "花やしきの歴史",
+      "publisher": "株式会社花やしき",
+      "checked": "2026-12-03",
+      "quote": "嘉永6年（1853年）に造園師森田六三郎により、牡丹と菊細工を主とした花園（かえん）として誕生しました"
+    }
+  },
+  {
+    "id": "ride-044",
+    "genre": "ride",
+    "text": "{浅草|あさくさ}花やしきのローラーコースターは1953年生まれ。日本に今あるコースターでいちばん古い。",
+    "source": {
+      "url": "https://www.hanayashiki.jp/our-history/",
+      "title": "花やしきの歴史",
+      "publisher": "株式会社花やしき",
+      "checked": "2026-12-03",
+      "quote": "昭和28年（1953年）に日本現存最古のコースター『ローラーコースター』"
+    }
+  },
+  {
+    "id": "ride-045",
+    "genre": "ride",
+    "text": "花やしきには1960年、当時日本一の高さ{約|やく}40mの「{人工衛星塔|じんこうえいせいとう}」ができた。",
+    "source": {
+      "url": "https://www.hanayashiki.jp/our-history/",
+      "title": "花やしきの歴史",
+      "publisher": "株式会社花やしき",
+      "checked": "2026-12-03",
+      "quote": "1960 当時日本一の高さ約40ｍの「人工衛星塔」設置"
+    }
+  },
+  {
+    "id": "ride-046",
+    "genre": "ride",
+    "text": "{三重県|みえけん}の「スチールドラゴン2000」は長さ2.48km。世界でいちばん長いジェットコースター。",
+    "source": {
+      "url": "https://www.guinnessworldrecords.com/world-records/93601-longest-roller-coaster-absolute",
+      "title": "Longest rollercoaster (absolute)",
+      "publisher": "Guinness World Records",
+      "checked": "2026-12-03",
+      "quote": "It is 2.48 km (8,133 ft 2 in) long"
+    }
+  },
+  {
+    "id": "ride-047",
+    "genre": "ride",
+    "text": "{富士急|ふじきゅう}ハイランドの「ええじゃないか」は高さ76m。「4次元コースター」の中で世界一高い。",
+    "source": {
+      "url": "https://www.guinnessworldrecords.com/world-records/93605-tallest-fourth-dimension-roller-coaster",
+      "title": "Tallest fourth dimension rollercoaster",
+      "publisher": "Guinness World Records",
+      "checked": "2026-12-03",
+      "quote": "At 76 m (249 ft 4 in) tall, Eejanaika at Fuji-Q Highland in Yamanashi Prefecture, Japan, is the loftiest of the 4th dimension coasters"
+    }
+  },
+  {
+    "id": "ride-048",
+    "genre": "ride",
+    "text": "{新宿|しんじゅく}駅は世界一{混|こ}む駅。2022年は1日{平均|へいきん}2,704,703人が使った。",
+    "source": {
+      "url": "https://www.guinnessworldrecords.com/world-records/busiest-station",
+      "title": "Busiest railway station",
+      "publisher": "Guinness World Records",
+      "checked": "2026-12-03",
+      "quote": "which had an average daily passenger throughput of 2,704,703 in 2022"
+    }
+  },
+  {
+    "id": "ride-049",
+    "genre": "ride",
+    "text": "2019年の数で、日本のジェットコースターは244。中国、アメリカに{次|つ}いで世界で3番目に多い。",
+    "source": {
+      "url": "https://www.guinnessworldrecords.com/world-records/74421-most-roller-coasters-country",
+      "title": "Most rollercoasters (country)",
+      "publisher": "Guinness World Records",
+      "checked": "2026-12-03",
+      "quote": "As of 21 November 2019, the country with the largest number of roller-coasters of any kind is China, with 1,518. It is followed by the USA with 826 and by Japan, with 244"
+    }
+  },
+  {
+    "id": "ride-050",
+    "genre": "ride",
+    "text": "N700Sの{普通車|ふつうしゃ}の{座席|ざせき}のはばは、A・C{席|せき}が440mm、B{席|せき}が460mm。B{席|せき}のほうが広い。",
+    "source": {
+      "url": "https://railway.jr-central.co.jp/train/shinkansen/n700s/",
+      "title": "車両のご案内 N700S",
+      "publisher": "東海旅客鉄道株式会社",
+      "checked": "2026-12-03",
+      "quote": "座席幅（A、C席）440mm、（B席）460mm"
+    }
+  },
+  {
+    "id": "ride-051",
+    "genre": "ride",
+    "text": "C62形17{号機|ごうき}は1954年、線路のはばがせまい鉄道の{蒸気|じょうき}{機関車|きかんしゃ}として世界一速い時速129kmを出した。",
+    "source": {
+      "url": "https://museum.jr-central.co.jp/rolling-stock/",
+      "title": "車両展示",
+      "publisher": "東海旅客鉄道株式会社（リニア・鉄道館）",
+      "checked": "2026-12-03",
+      "quote": "1954年、狭軌鉄道の蒸気機関車としての世界最高速度（129km/h）を記録"
+    }
+  },
+  {
+    "id": "ride-052",
+    "genre": "ride",
+    "text": "{新幹線|しんかんせん}で{初|はじ}めての2階{建|だ}て車両は{食堂車|しょくどうしゃ}。2階が{客席|きゃくせき}で、1階がキッチンだった。",
+    "source": {
+      "url": "https://museum.jr-central.co.jp/rolling-stock/",
+      "title": "車両展示",
+      "publisher": "東海旅客鉄道株式会社（リニア・鉄道館）",
+      "checked": "2026-12-03",
+      "quote": "新幹線初の2階建て車両（食堂車）。2階が客席、1階がキッチン"
+    }
+  },
+  {
+    "id": "ride-053",
+    "genre": "ride",
+    "text": "「{蒸気動車|じょうきどうしゃ}」は、客室の中に小さな{蒸気|じょうき}{機関車|きかんしゃ}を組みこんだ車両。",
+    "source": {
+      "url": "https://museum.jr-central.co.jp/rolling-stock/",
+      "title": "車両展示",
+      "publisher": "東海旅客鉄道株式会社（リニア・鉄道館）",
+      "checked": "2026-12-03",
+      "quote": "客室内に小さな蒸気機関車を組み込んだ構造となっている現存する唯一の蒸気動車"
+    }
+  },
+  {
+    "id": "ride-054",
+    "genre": "ride",
+    "text": "{試験|しけん}用の{新幹線|しんかんせん}300Xは1996年、電車として当時の世界{最高|さいこう}、時速443kmを出した。",
+    "source": {
+      "url": "https://museum.jr-central.co.jp/rolling-stock/",
+      "title": "車両展示",
+      "publisher": "東海旅客鉄道株式会社（リニア・鉄道館）",
+      "checked": "2026-12-03",
+      "quote": "1996年、電車方式による当時の世界最高速度（443km/h）を記録しました"
+    }
   }
 ]
