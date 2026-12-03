@@ -467,6 +467,29 @@ function placeMachine() {
   stopY = Math.max(0, Math.round(hold - top)); // ここまでスクロールすると、マシンが止まる位置に来る
 }
 
+/** 研究マシンが画面のまんなかに来るスクロール位置（いまのレイアウトで計算する。上に足りないときはマイナス） */
+function machineCenterY() {
+  const m = document.querySelector(".machine");
+  const holdTop = m.parentElement.getBoundingClientRect().top + window.scrollY;
+  return Math.round(holdTop + m.offsetHeight / 2 - window.innerHeight / 2);
+}
+
+// 大きい画面（PC）では、いちばん上までもどってもマシンがまんなかより上にある。
+// そのときは、ページの上にすきまを足して、まんなかまで下げられるようにする（見た目が動かないように、すきまの分だけスクロールもずらす）
+let roomAbove = 0;
+function centerMachine() {
+  const need = -machineCenterY();
+  if (need > 0) {
+    const m = document.querySelector(".machine");
+    const before = m.getBoundingClientRect().top;
+    roomAbove += need;
+    document.querySelector(".page").style.paddingTop = `${roomAbove}px`;
+    window.scrollTo({ top: window.scrollY + m.getBoundingClientRect().top - before, behavior: "instant" });
+  }
+  placeMachine();
+  window.scrollTo({ top: Math.max(0, machineCenterY()), behavior: reduceMotion() ? "auto" : "smooth" });
+}
+
 // ---- 研究マシンのところで、スクロールを一回とめる
 // 下にスクロールしてマシンが止まる位置をこえたら、その位置にもどして、しばらく（指やホイールが落ち着くまで）
 // スクロールを受けつけない。もう一回スクロールすれば、その先へ進める。上へもどると、また止まるようになる。
@@ -507,13 +530,16 @@ async function init() {
   $("lever").addEventListener("click", pull);
   placeMachine();
   window.addEventListener("resize", placeMachine);
+  // 文字や絵が読みこまれると高さが変わるので、読みこみ後にも計算しなおす（PC で止まる位置が 0 になるのを防ぐ）
+  window.addEventListener("load", placeMachine);
+  document.fonts?.ready.then(placeMachine);
   lastY = window.scrollY;
   if (lastY > stopY) armed = false; // とちゅうから開いたときは止めない
   window.addEventListener("scroll", onScroll, { passive: true });
   // もういっかい：研究マシンが画面のまんなかに来る位置へもどってから、レバーをひく
   $("again").addEventListener("click", () => {
     skipStop();
-    window.scrollTo({ top: stopY, behavior: reduceMotion() ? "auto" : "smooth" });
+    centerMachine();
     pull();
   });
   $("share").addEventListener("click", share);
