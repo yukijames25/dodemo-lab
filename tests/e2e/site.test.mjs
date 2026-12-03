@@ -231,17 +231,20 @@ test("雑学wiki：さがすページで見つかり、出典元いちらんが�
   await ctx.close();
 });
 
-test("スクロールが研究マシンの近くで止まると、マシンが画面のまんなかにピタっと止まる。いちばん上にはもどれる", async () => {
-  const { ctx, page } = await phone({ viewport: { width: 390, height: 844 } });
-  const offCenter = () => page.evaluate(() => {
-    const r = document.querySelector(".machine").getBoundingClientRect();
-    return Math.abs(r.top + r.height / 2 - innerHeight / 2);
-  });
-  await page.evaluate(() => scrollTo(0, 120));
-  await page.waitForTimeout(600);
-  assert.ok((await offCenter()) <= 2, `まんなかから ${await offCenter()}px ずれています`);
-  await page.evaluate(() => scrollTo(0, 5));
-  await page.waitForTimeout(600);
-  assert.equal(await page.evaluate(() => scrollY), 0);
-  await ctx.close();
+test("下にスクロールすると、研究マシンが画面のまんなかで少し止まってから動きだす（スクロールはじゃましない）", async () => {
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
+    const { ctx, page } = await phone({ viewport, isMobile: false, hasTouch: false });
+    const offCenter = () => page.evaluate(() => {
+      const r = document.querySelector(".machine").getBoundingClientRect();
+      return Math.round(r.top + r.height / 2 - innerHeight / 2);
+    });
+    for (const y of [120, 200, 280]) {
+      await page.evaluate((y) => scrollTo(0, y), y);
+      assert.ok(Math.abs(await offCenter()) <= 2, `${viewport.width}px y=${y}: まんなかから ${await offCenter()}px ずれています`);
+      assert.equal(await page.evaluate(() => scrollY), y); // スクロールは引きもどされない
+    }
+    await page.evaluate(() => scrollTo(0, 900));
+    assert.ok((await offCenter()) < -200, "止まったあとは、また上へ流れていく");
+    await ctx.close();
+  }
 });

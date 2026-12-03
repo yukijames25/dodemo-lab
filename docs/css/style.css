@@ -30,10 +30,6 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
 /* 研究マシンの近くでだけ吸いつく（proximity）。はなれた所では、ふつうにスクロールできる */
-html:has(.machine) { scroll-snap-type: y proximity; }
-/* いちばん上（タイトル）と報告書にも止まる場所をつくる。ないと、上にもどろうとしてもマシンに引きもどされる */
-.site-head { scroll-snap-align: start; }
-.result .card { scroll-snap-align: start; scroll-margin-top: 20px; }
 
 body {
   margin: 0;
@@ -50,7 +46,7 @@ body {
     linear-gradient(90deg, var(--grid) 1px, transparent 1px);
   background-size: 96px 96px, 96px 96px, 16px 16px, 16px 16px;
   background-position: center top;
-  overflow-x: clip; /* hidden だとスクロールの箱になり、吸いつき（scroll-snap）がきかない */
+  overflow-x: clip; /* hidden だと、研究マシンの「止まる」動き（sticky）がきかない */
 }
 
 /* すべてのブロックを同じ幅・同じ左右の線にそろえる */
@@ -112,9 +108,18 @@ img { display: block; }
   display: flex; flex-direction: column; gap: 16px;
   background-image: radial-gradient(rgba(255,255,255,.18) 1.5px, transparent 1.6px);
   background-size: 12px 12px;
-  /* スクロールで近くまで来ると、研究マシンが画面のまんなかにピタっと止まる */
-  scroll-snap-align: center;
+  /* 下にスクロールすると、研究マシンが画面のまんなかで少しのあいだ止まってから、また動きだす。
+     止まる位置（--machine-top）は app.js が画面とマシンの高さから決める */
+  position: sticky;
+  top: var(--machine-top, 16px);
 }
+/* マシンが止まっているあいだに進む分のすきま（これが「止まる長さ」になる） */
+/* padding ではマシンが動ける場所にならないので、中に空の箱を入れて高さを足す */
+.result .card { scroll-margin-top: 24px; } /* 報告書までスクロールしたとき、レア度の札が切れないように */
+.machine-hold::after { content: ""; display: block; height: var(--machine-hold, 30vh); }
+.motion-calm .machine-hold::after { display: none; }
+.motion-calm .machine { position: relative; top: auto; }
+
 .machine-label {
   font-weight: 800; font-size: 0.85rem; color: var(--white);
   display: flex; align-items: center; gap: 8px;
