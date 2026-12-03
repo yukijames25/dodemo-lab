@@ -526,5 +526,149 @@
       "checked": "2026-12-03",
       "quote": "ヴァイオリンは 16 世紀初頭にヨーロッパに出現して以来、 今日に至るまで、 その形は変わっていません。"
     }
+  },
+  {
+    "id": "art-045",
+    "genre": "art",
+    "text": "モネの「{睡蓮|すいれん}、{柳|やなぎ}の{反映|はんえい}」は長いあいだ{行方不明|ゆくえふめい}だった。ルーヴル{美術館|びじゅつかん}の{収蔵|しゅうぞう}スペースのすみで見つかった。",
+    "source": {
+      "url": "https://nmwa.repo.nii.ac.jp/record/788/files/no52.pdf",
+      "title": "国立西洋美術館報 No.52（2017年4月–2018年3月）",
+      "publisher": "国立西洋美術館",
+      "checked": "2026-12-03",
+      "quote": "モネの《睡蓮、 柳の反映 》を松方家からご寄贈頂きました。後者は、前年の秋にルーヴル美術館の収蔵スペースの 一角で発見された破損作品で、長いあいだ行方不明になっていたものです"
+    }
+  },
+  {
+    "id": "art-046",
+    "genre": "art",
+    "text": "モネは「{睡蓮|すいれん}」をかくとき、自由に動かせるように車をつけたイーゼルを使っていた。",
+    "source": {
+      "url": "https://online.bunka.go.jp/db/heritages/detail/118289",
+      "title": "睡蓮（モネ）｜文化遺産オンライン",
+      "publisher": "文化庁（文化遺産オンライン）",
+      "checked": "2026-12-03",
+      "quote": "庭の隅にガラス張りの大きなアトリエを建て、自由に移動できるように車をつけたイーゼルを立てて"
+    }
+  },
+  {
+    "id": "art-047",
+    "genre": "art",
+    "text": "「サモトラケのニケ」が1863年に見つかったとき、かけらは{約|やく}110こ。頭とうではなかった。",
+    "source": {
+      "url": "https://www.louvre.fr/en/explore/the-palace/a-stairway-to-victory",
+      "title": "A stairway to Victory - The Daru staircase",
+      "publisher": "ルーヴル美術館",
+      "checked": "2026-12-03",
+      "quote": "where she was discovered in 1863 by Charles Champoiseau. What a find! The statue is breathtaking, but broken and incomplete. Some 110 fragments were unearthed, but there was no sign of her head or her arms"
+    }
+  },
+  {
+    "id": "art-048",
+    "genre": "art",
+    "text": "「サモトラケのニケ」の右手は、あとから見つかった。{親指|おやゆび}は1875年、手のひらは1950年。",
+    "source": {
+      "url": "https://www.louvre.fr/en/explore/the-palace/a-stairway-to-victory",
+      "title": "A stairway to Victory - The Daru staircase",
+      "publisher": "ルーヴル美術館",
+      "checked": "2026-12-03",
+      "quote": "first the thumb and part of the ring finger by an Austrian team in 1875, then the palm and the remainder of the ring finger by the archaeologist Jean Charbonneaux in 1950"
+    }
+  },
+  {
+    "id": "art-049",
+    "genre": "art",
+    "text": "「ミロのヴィーナス」の体は、上と下を{別|べつ}の大理石でほって、つなげてある。",
+    "source": {
+      "url": "https://www.louvre.fr/en/explore/the-palace/ideal-greek-beauty",
+      "title": "Ideal Greek Beauty - Venus de Milo and the Galerie des Antiques",
+      "publisher": "ルーヴル美術館",
+      "checked": "2026-12-03",
+      "quote": "The body was sculpted in two parts; the join between the torso and legs is difficult to see, hidden in the drapery at the hips"
+    }
+  },
+  {
+    "id": "art-050",
+    "genre": "art",
+    "text": "「ミロのヴィーナス」には、なくなったうでをつけたす{案|あん}もあった。{作品|さくひん}が{変|か}わってしまうので、やめた。",
+    "source": {
+      "url": "https://www.louvre.fr/en/explore/the-palace/ideal-greek-beauty",
+      "title": "Ideal Greek Beauty - Venus de Milo and the Galerie des Antiques",
+      "publisher": "ルーヴル美術館",
+      "checked": "2026-12-03",
+      "quote": "it was suggested that her missing arms should be restored, but the idea was eventually abandoned for fear of changing the nature of the work"
+    }
+  },
+  {
+    "id": "art-051",
+    "genre": "art",
+    "text": "{東京国立博物館|とうきょうこくりつはくぶつかん}は{国宝|こくほう}を89{件|けん}もっている（2022年10月）。1つの{博物館|はくぶつかん}としては日本一。",
+    "source": {
+      "url": "https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_100.html",
+      "title": "特別展「東京国立博物館の名品」…（文化庁広報誌 ぶんかる）",
+      "publisher": "文化庁",
+      "checked": "2026-12-03",
+      "quote": "現在（2022年10月）、国宝に指定されている美術工芸品は902件あります。東博はその約1割となる89件を所蔵（一つの博物館としては日本最多！）しています"
+    }
+  },
+  {
+    "id": "art-052",
+    "genre": "art",
+    "text": "{東京国立博物館|とうきょうこくりつはくぶつかん}のはじまりは、1872年に{湯島聖堂|ゆしませいどう}で開かれた{博覧会|はくらんかい}。",
+    "source": {
+      "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=143",
+      "title": "館の歴史",
+      "publisher": "東京国立博物館",
+      "checked": "2026-12-03",
+      "quote": "東京国立博物館は明治5年（1872）3月10日、文部省博物局が湯島聖堂大成殿において最初の博覧会を開催したとき、 その産声をあげました"
+    }
+  },
+  {
+    "id": "art-053",
+    "genre": "art",
+    "text": "{雅楽|ががく}の{笙|しょう}は、息をふいても{吸|す}っても音が出る。{雅楽|ががく}の{合奏|がっそう}で{和音|わおん}を出せるただ1つの{楽器|がっき}。",
+    "source": {
+      "url": "https://online.bunka.go.jp/db/heritages/detail/611831",
+      "title": "笙「鹿丸」｜文化遺産オンライン",
+      "publisher": "文化庁（文化遺産オンライン）／日本芸術文化振興会",
+      "checked": "2026-12-03",
+      "quote": "雅楽の管絃において、唯一、和音を奏でることのできる楽器で、メロディを包み込み、厚みや広がりをもたらす役割を果たす。匏（ほう・ふくべ・頭）の上面に、簧（した・リード）を付けた長短の竹管を差し込み、吹口から息を吹いたり吸ったりすることによって音を出す"
+    }
+  },
+  {
+    "id": "art-054",
+    "genre": "art",
+    "text": "{国立劇場|こくりつげきじょう}の{笙|しょう}「{白菊|しらぎく}」の竹の内がわには、1305年に作ったという文字が書いてある。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/639872",
+      "title": "笙「白菊」｜文化遺産オンライン",
+      "publisher": "文化庁（文化遺産オンライン）／日本芸術文化振興会",
+      "checked": "2026-12-03",
+      "quote": "竹管の内側には「嘉元三年（1305）乙巳十月之を造る」との銘を有する"
+    }
+  },
+  {
+    "id": "art-055",
+    "genre": "art",
+    "text": "レンブラントの{有名|ゆうめい}な{絵|え}「{夜警|やけい}」は、高さ379.5cm、はば453.5cmもある。",
+    "source": {
+      "url": "https://www.rijksmuseum.nl/en/collection/SK-C-5",
+      "title": "The Night Watch, Rembrandt van Rijn, 1642",
+      "publisher": "アムステルダム国立美術館",
+      "checked": "2026-12-03",
+      "quote": "height 379.5 cm x width 453.5 cm"
+    }
+  },
+  {
+    "id": "art-056",
+    "genre": "art",
+    "text": "レンブラントの{絵|え}が「{夜警|やけい}」という名前でよばれだしたのは、18{世紀|せいき}の{終|お}わりごろから。",
+    "source": {
+      "url": "https://www.rijksmuseum.nl/en/collection/SK-C-5",
+      "title": "The Night Watch, Rembrandt van Rijn, 1642",
+      "publisher": "アムステルダム国立美術館",
+      "checked": "2026-12-03",
+      "quote": "sinds het einde van de 18de eeuw bekend als ‘De Nachtwacht’"
+    }
   }
 ]

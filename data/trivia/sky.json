@@ -598,5 +598,161 @@
       "checked": "2026-12-03",
       "quote": "1893年に、尾翼がなく人が乗れる複葉機モデルである「玉虫型飛行器」を作りました"
     }
+  },
+  {
+    "id": "sky-051",
+    "genre": "sky",
+    "text": "日本の空には、毎日5,000{機|き}{以上|いじょう}の{航空機|こうくうき}が飛んでいる。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/content/002013001.pdf",
+      "title": "航空保安業務の概要（2026）",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "毎日、日本の空には5,000機以上もの航空機が飛び交っており"
+    }
+  },
+  {
+    "id": "sky-052",
+    "genre": "sky",
+    "text": "日本の空の{管制|かんせい}の{区域|くいき}「{福岡|ふくおか}FIR」は、2006年に東京と{那覇|なは}の2つがまとまってできた。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/content/002013001.pdf",
+      "title": "航空保安業務の概要（2026）",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "日本のFIRは、 2006年2月に東京FIR及び那覇FIR の2つのFIRが統合されて福岡FIRとなった"
+    }
+  },
+  {
+    "id": "sky-053",
+    "genre": "sky",
+    "text": "日本の空は、{巡航|じゅんこう}する{飛行機|ひこうき}が多い高い空と、上り下りする{飛行機|ひこうき}が多い{低|ひく}い空に、上下で分けて{管制|かんせい}している。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/content/002013001.pdf",
+      "title": "航空保安業務の概要（2026）",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "巡航機が中心の高高度と近距離便・上昇降下機が中心の低高度に空域を上下分離"
+    }
+  },
+  {
+    "id": "sky-054",
+    "genre": "sky",
+    "text": "空港の天気などを自動で放送する「ATIS」は、{情報|じょうほう}をA〜Zのアルファベットで見分ける。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/content/002013001.pdf",
+      "title": "航空保安業務の概要（2026）",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "②A～Zで情報を識別"
+    }
+  },
+  {
+    "id": "sky-055",
+    "genre": "sky",
+    "text": "{管制塔|かんせいとう}が長く使えなくなったときのため、運べる「{非常用|ひじょうよう}{管制塔|かんせいとう}」が{羽田|はねだ}・{伊丹|いたみ}・{福岡|ふくおか}の3か所にある。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/content/002013001.pdf",
+      "title": "航空保安業務の概要（2026）",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "非常用管制塔装置：３式 東京国際空港・大阪国際空港・福岡空港"
+    }
+  },
+  {
+    "id": "sky-056",
+    "genre": "sky",
+    "text": "空港の{非常用|ひじょうよう}発電{設備|せつび}は、1回{燃料|ねんりょう}を入れると72時間動きつづけられる。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/content/002013001.pdf",
+      "title": "航空保安業務の概要（2026）",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "非常用発電設備は、１回の給油で 72時間稼働することが可能"
+    }
+  },
+  {
+    "id": "sky-057",
+    "genre": "sky",
+    "text": "{滑走路|かっそうろ}の番号は、{磁石|じしゃく}の指す北から右回りにはかった方角の10分の1（{四捨五入|ししゃごにゅう}）。",
+    "source": {
+      "url": "https://www.mlit.go.jp/common/001287526.pdf",
+      "title": "陸上空港の施設の設置基準と解説",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "進入方向から見た滑走路の方位を磁北から右まわりに測っ たものの 10 分の 1（小数点以下第 1 位を四捨五入する。 ）の整数とする"
+    }
+  },
+  {
+    "id": "sky-058",
+    "genre": "sky",
+    "text": "{滑走路|かっそうろ}の番号が1けたになるときは、前に0をつけて2けたにする。",
+    "source": {
+      "url": "https://www.mlit.go.jp/common/001287526.pdf",
+      "title": "陸上空港の施設の設置基準と解説",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "一桁と なる場合は最初に 0 をつける"
+    }
+  },
+  {
+    "id": "sky-059",
+    "genre": "sky",
+    "text": "{旅客機|りょかくき}は{約|やく}300時間（{約|やく}1か月）飛ぶごとに、{約|やく}6時間かけて「A{整備|せいび}」という{点検|てんけん}をする。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/haneda/archive/sp/column/upgrading.html",
+      "title": "整備の取組み（羽田の空の安全を守る「舞台裏」）",
+      "publisher": "国土交通省",
+      "checked": "2026-12-03",
+      "quote": "約300時間（約1か月）の飛行ごとに約6時間かけて行うＡ整備"
+    }
+  },
+  {
+    "id": "sky-060",
+    "genre": "sky",
+    "text": "{飛行機|ひこうき}は1〜2年ごとに、{約|やく}10日かけて「C{整備|せいび}」という大がかりな{点検|てんけん}を受ける。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/haneda/archive/sp/column/upgrading.html",
+      "title": "整備の取組み（羽田の空の安全を守る「舞台裏」）",
+      "publisher": "国土交通省",
+      "checked": "2026-12-03",
+      "quote": "1〜2年ごとに約10日間かけて行うＣ整備"
+    }
+  },
+  {
+    "id": "sky-061",
+    "genre": "sky",
+    "text": "ジェットエンジンの中は、{内視鏡|ないしきょう}カメラのような{機器|きき}を入れて、{分解|ぶんかい}せずに{点検|てんけん}できる。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/haneda/archive/sp/column/upgrading.html",
+      "title": "整備の取組み（羽田の空の安全を守る「舞台裏」）",
+      "publisher": "国土交通省",
+      "checked": "2026-12-03",
+      "quote": "これは人体に使用する内視鏡カメラのような機器"
+    }
+  },
+  {
+    "id": "sky-062",
+    "genre": "sky",
+    "text": "パイロットの{訓練|くんれん}用シミュレーターは、{窓|まど}が{液晶|えきしょう}モニター。本物と同じ{景色|けしき}がうつる。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/haneda/archive/sp/column/pilot.html",
+      "title": "パイロットの取組み（羽田の空の安全を守る「舞台裏」）",
+      "publisher": "国土交通省",
+      "checked": "2026-12-03",
+      "quote": "窓は液晶モニターになっていて、実際の風景と同じ状態が再現されます"
+    }
+  },
+  {
+    "id": "sky-063",
+    "genre": "sky",
+    "text": "{翼|つばさ}の先を上に曲げた「ウイングレット」。NASAの研究で、空気のじゃまする力の一つが{約|やく}20%へると予想された。",
+    "source": {
+      "url": "https://spinoff.nasa.gov/node/10666",
+      "title": "Winglets Save Billions of Dollars in Fuel Costs",
+      "publisher": "NASA Spinoff",
+      "checked": "2026-12-03",
+      "quote": "predicting that winglets employed on transport-size aircraft could diminish induced drag by approximately 20 percent"
+    }
   }
 ]

@@ -171,5 +171,167 @@
       "ride-053",
       "ride-054"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "food",
+    "topic": "お菓子",
+    "ids": [
+      "food-033",
+      "food-034",
+      "food-035",
+      "food-036",
+      "food-037",
+      "food-038",
+      "food-039",
+      "food-040",
+      "food-041",
+      "food-042",
+      "food-043"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "word",
+    "topic": "文房具",
+    "ids": [
+      "word-033",
+      "word-034",
+      "word-035",
+      "word-036",
+      "word-037",
+      "word-038",
+      "word-039",
+      "word-040",
+      "word-041",
+      "word-042",
+      "word-043",
+      "word-044",
+      "word-045"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "tech",
+    "topic": "コンピュータ",
+    "ids": [
+      "tech-052",
+      "tech-053",
+      "tech-054",
+      "tech-055",
+      "tech-056",
+      "tech-057",
+      "tech-058",
+      "tech-059",
+      "tech-060",
+      "tech-061",
+      "tech-062",
+      "tech-063",
+      "tech-064"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "art",
+    "topic": "美術・楽器",
+    "ids": [
+      "art-045",
+      "art-046",
+      "art-047",
+      "art-048",
+      "art-049",
+      "art-050",
+      "art-051",
+      "art-052",
+      "art-053",
+      "art-054",
+      "art-055",
+      "art-056"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "weather",
+    "topic": "雲・気象観測",
+    "ids": [
+      "weather-054",
+      "weather-055",
+      "weather-056",
+      "weather-057",
+      "weather-058",
+      "weather-059",
+      "weather-060",
+      "weather-061",
+      "weather-062",
+      "weather-063",
+      "weather-064",
+      "weather-065",
+      "weather-066",
+      "weather-067",
+      "weather-068"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "sports",
+    "topic": "ルール・道具",
+    "ids": [
+      "sports-046",
+      "sports-047",
+      "sports-048",
+      "sports-049",
+      "sports-050",
+      "sports-051",
+      "sports-052",
+      "sports-053",
+      "sports-054",
+      "sports-055",
+      "sports-056",
+      "sports-057",
+      "sports-058",
+      "sports-059"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "dino",
+    "topic": "恐竜・化石",
+    "ids": [
+      "dino-056",
+      "dino-057",
+      "dino-058",
+      "dino-059",
+      "dino-060",
+      "dino-061",
+      "dino-062",
+      "dino-063",
+      "dino-064",
+      "dino-065",
+      "dino-066",
+      "dino-067",
+      "dino-068",
+      "dino-069",
+      "dino-070"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "sky",
+    "topic": "飛行機・空港",
+    "ids": [
+      "sky-051",
+      "sky-052",
+      "sky-053",
+      "sky-054",
+      "sky-055",
+      "sky-056",
+      "sky-057",
+      "sky-058",
+      "sky-059",
+      "sky-060",
+      "sky-061",
+      "sky-062",
+      "sky-063"
+    ]
   }
 ]

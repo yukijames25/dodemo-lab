@@ -658,5 +658,185 @@
       "checked": "2026-12-03",
       "quote": "アンモナイトの化石は，それを含む地層の時代を決定することに役立つ示準化石です．「菊石」とも呼ばれ"
     }
+  },
+  {
+    "id": "dino-056",
+    "genre": "dino",
+    "text": "{恐竜|きょうりゅう}の{骨|ほね}が{初|はじ}めて本に絵でのったのは1677年。そのころはゾウの{骨|ほね}だと思われていた。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02016.html",
+      "title": "世界で最初に恐竜の化石が発見されたのはいつ？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "最初に恐竜の骨が図示されたのは、オックスフォード大学のロバート・プロットによる1677年の本です"
+    }
+  },
+  {
+    "id": "dino-057",
+    "genre": "dino",
+    "text": "アメリカの2人の学者コープとマーシュは化石{発掘|はっくつ}を{競|きそ}い合い、2人で120{以上|いじょう}の{恐竜|きょうりゅう}に名前をつけた。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02017.html",
+      "title": "コープとマーシュの“化石戦争”ってなに？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "数十年の間に2人合わせて120以上の恐竜を命名したといいます"
+    }
+  },
+  {
+    "id": "dino-058",
+    "genre": "dino",
+    "text": "鳥に近い{恐竜|きょうりゅう}の{卵|たまご}は、かえるまでに{約|やく}74日かかった。今の鳥の{平均|へいきん}44日より長い。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02021.html",
+      "title": "恐竜の卵がかえるためにはどれくらい時間がかかるの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "卵がふ化するまでに約74日かかったとされています。これは現在の鳥（平均44日）と"
+    }
+  },
+  {
+    "id": "dino-059",
+    "genre": "dino",
+    "text": "カモノハシ{竜|りゅう}のなかまは、{歯|は}を数百〜数千本ももっていた。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02031.html",
+      "title": "歯の数が一番多い恐竜は？一番少ない恐竜は？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "非常に多くの（数百～数千本）歯をもっていた"
+    }
+  },
+  {
+    "id": "dino-060",
+    "genre": "dino",
+    "text": "いちばん足の{速|はや}い{恐竜|きょうりゅう}は「ダチョウ{恐竜|きょうりゅう}」のなかま。時速60kmほどで走れたと考えられている。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02050.html",
+      "title": "一番足の速い恐竜は？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "時速60㎞ほどのスピードを出せたと推測されています"
+    }
+  },
+  {
+    "id": "dino-061",
+    "genre": "dino",
+    "text": "{恐竜|きょうりゅう}の化石は、{南極|なんきょく}もふくめて、すべての{大陸|たいりく}から見つかっている。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02065.html",
+      "title": "恐竜化石がまだ発見されていない大陸はどこ？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "恐竜の化石は、全ての大陸から発見されています"
+    }
+  },
+  {
+    "id": "dino-062",
+    "genre": "dino",
+    "text": "{福井県|ふくいけん}のフクイサウルスは全身の3〜4{割|わり}、フクイラプトルは2{割|わり}くらいしか{骨|ほね}が見つかっていない。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02077.html",
+      "title": "フクイラプトルやフクイサウルスの化石はすべての骨が見つかっているの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "フクイサウルスは全身の3～4割くらい、フクイラプトルは2割くらいの骨が見つかっています"
+    }
+  },
+  {
+    "id": "dino-063",
+    "genre": "dino",
+    "text": "{福井県|ふくいけん}の{恐竜|きょうりゅう}フクイベナトルは、全身の{約|やく}70%の{骨|ほね}が見つかっている。{発見|はっけん}は2007年。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/en/dinosaurs.html",
+      "title": "Dinosaurs (Fukui Prefectural Dinosaur Museum)",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "The specimen, which preserves about 70% of the whole skeleton, was discovered in 2007"
+    }
+  },
+  {
+    "id": "dino-064",
+    "genre": "dino",
+    "text": "日本で{初|はじ}めて名前がついた首の長い{竜脚類|りゅうきゃくるい}は、{福井県|ふくいけん}のフクイティタン（2010年）。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/en/dinosaurs.html",
+      "title": "Dinosaurs (Fukui Prefectural Dinosaur Museum)",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "The description of Fukuititan was published in June of 2010 and it became the first Japanese sauropod to be named"
+    }
+  },
+  {
+    "id": "dino-065",
+    "genre": "dino",
+    "text": "{北海道|ほっかいどう}の{恐竜|きょうりゅう}パラリテリジノサウルス・ジャポニクスの名前は「日本の海岸にすむテリジノサウルス」という意味。",
+    "source": {
+      "url": "https://www.hokudai.ac.jp/news/pdf/220509_pr3.pdf",
+      "title": "北海道中川町の恐竜化石を新属新種「パラリテリジノサウルス・ジャポニクス」と命名",
+      "publisher": "北海道大学",
+      "checked": "2026-12-03",
+      "quote": "パラリテリジノサウルス・ジャポニクス（日本の海岸に棲むテリジノサウルスという意）"
+    }
+  },
+  {
+    "id": "dino-066",
+    "genre": "dino",
+    "text": "パラリテリジノサウルスは、つめを使って、くま手のように{枝|えだ}を引きよせて葉を食べていた{可能性|かのうせい}がある。",
+    "source": {
+      "url": "https://www.hokudai.ac.jp/news/pdf/220509_pr3.pdf",
+      "title": "北海道中川町の恐竜化石を新属新種「パラリテリジノサウルス・ジャポニクス」と命名",
+      "publisher": "北海道大学",
+      "checked": "2026-12-03",
+      "quote": "弱い力で熊手のように近くの枝をた ぐり寄せて葉っぱを食べていたという可能性を示唆しました"
+    }
+  },
+  {
+    "id": "dino-067",
+    "genre": "dino",
+    "text": "{首長竜|くびながりゅう}フタバスズキリュウが正式に新{種|しゅ}とされたのは、見つかってから38年後の2006年。",
+    "source": {
+      "url": "https://www.sekitankasekikan.or.jp/%E6%9C%AA%E5%88%86%E9%A1%9E/3829.html",
+      "title": "フタバサウルス(フタバスズキリュウ):Futabasaurus suzukii",
+      "publisher": "いわき市石炭・化石館 ほるる",
+      "checked": "2026-12-03",
+      "quote": "発見から38年後の2006年にようやく新属新種として正式に記載された"
+    }
+  },
+  {
+    "id": "dino-068",
+    "genre": "dino",
+    "text": "ヒプシロフォドンは昔、木の上でくらすと思われていた。足の指の{骨|ほね}の見まちがいだった。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/hypsilophodon.html",
+      "title": "Hypsilophodon",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "Scientists used to think Hypsilophodon spent a lot of time in trees. This came from a misunderstanding of the dinosaur’s toe bones."
+    }
+  },
+  {
+    "id": "dino-069",
+    "genre": "dino",
+    "text": "ヒプシロフォドンの名前は、もとをたどると、イグアノドンと同じ「イグアナの{歯|は}」という意味になる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/hypsilophodon.html",
+      "title": "Hypsilophodon",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "So in a way, both Iguanodon and Hypsilophodon mean ‘iguana tooth’."
+    }
+  },
+  {
+    "id": "dino-070",
+    "genre": "dino",
+    "text": "パキケファロサウルスの{骨|ほね}が{最初|さいしょ}に見つかったとき、アルマジロのような生き物のものだと思われた。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/pachycephalosaurus.html",
+      "title": "Pachycephalosaurus",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "Experts at the time thought it might be from an armadillo-like creature."
+    }
   }
 ]

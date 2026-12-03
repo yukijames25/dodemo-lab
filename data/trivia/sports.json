@@ -538,5 +538,173 @@
       "checked": "2026-12-03",
       "quote": "Wall to Wall without touch panels: Minimum 50.020m - Maximum 50.030m"
     }
+  },
+  {
+    "id": "sports-046",
+    "genre": "sports",
+    "text": "サッカーのセンターサークルは{半径|はんけい}9.15m。ヤードで{測|はか}ると、ちょうど10ヤード。",
+    "source": {
+      "url": "https://www.theifab.com/laws/latest/the-field-of-play",
+      "title": "Law 1 – The Field of Play",
+      "publisher": "The IFAB",
+      "checked": "2026-12-03",
+      "quote": "A circle with a radius of 9.15 m (10 yds) is marked around it."
+    }
+  },
+  {
+    "id": "sports-047",
+    "genre": "sports",
+    "text": "サッカーのコーナーフラッグの{旗|はた}ざおは、高さ1.5m{以上|いじょう}。先がとがっていてはいけない。",
+    "source": {
+      "url": "https://www.theifab.com/laws/latest/the-field-of-play",
+      "title": "Law 1 – The Field of Play",
+      "publisher": "The IFAB",
+      "checked": "2026-12-03",
+      "quote": "A flagpost, at least 1.5 m (5 ft) high, with a non-pointed top and a flag must be placed at each corner."
+    }
+  },
+  {
+    "id": "sports-048",
+    "genre": "sports",
+    "text": "サッカーのラインの{幅|はば}は12cmまで。ゴールラインは、ゴールポストやバーと同じ{幅|はば}にする。",
+    "source": {
+      "url": "https://www.theifab.com/laws/latest/the-field-of-play",
+      "title": "Law 1 – The Field of Play",
+      "publisher": "The IFAB",
+      "checked": "2026-12-03",
+      "quote": "All lines must be of the same width, which must not be more than 12 cm (5 ins). The goal lines must be of the same width as the goalposts and the crossbar."
+    }
+  },
+  {
+    "id": "sports-049",
+    "genre": "sports",
+    "text": "{織田信長|おだのぶなが}は{相撲|すもう}が大すきで、{各地|かくち}から{力士|りきし}を集めて{取組|とりくみ}を見て、勝ちぬいた人を{家来|けらい}にした。",
+    "source": {
+      "url": "https://www.sumo.or.jp/IrohaKnowledge/sumo_history/",
+      "title": "相撲の歴史",
+      "publisher": "公益財団法人日本相撲協会",
+      "checked": "2026-12-03",
+      "quote": "各地から力士を集めて上覧相撲を催し、勝ち抜いた者を家臣として召し抱えた"
+    }
+  },
+  {
+    "id": "sports-050",
+    "genre": "sports",
+    "text": "{両国|りょうごく}{国技館|こくぎかん}の{定員|ていいん}は11,098人。",
+    "source": {
+      "url": "https://www.sumo.or.jp/Kokugikan/",
+      "title": "国技館のご案内 概要",
+      "publisher": "公益財団法人日本相撲協会",
+      "checked": "2026-12-03",
+      "quote": "定員は11,098人です"
+    }
+  },
+  {
+    "id": "sports-051",
+    "genre": "sports",
+    "text": "走り高とびのバーの重さは2kgまで。{金属|きんぞく}でできたバーは使ってはいけない。",
+    "source": {
+      "url": "https://worldathletics.org/disciplines/jumps/high-jump",
+      "title": "High Jump",
+      "publisher": "World Athletics",
+      "checked": "2026-12-03",
+      "quote": "its maximum weight is 2kg. Metal is explicitly not allowed."
+    }
+  },
+  {
+    "id": "sports-052",
+    "genre": "sports",
+    "text": "{棒高|ぼうたか}とびで、落ちそうなバーを手でもどす「ボルジング」というわざは、1983年に{禁止|きんし}された。",
+    "source": {
+      "url": "https://worldathletics.org/disciplines/jumps/pole-vault",
+      "title": "Pole Vault",
+      "publisher": "World Athletics",
+      "checked": "2026-12-03",
+      "quote": "However, it was banned by the IAAF in 1983."
+    }
+  },
+  {
+    "id": "sports-053",
+    "genre": "sports",
+    "text": "ハンマー投げでいちばん遠くまでとんだ{記録|きろく}は86.74m。1986年に出た。",
+    "source": {
+      "url": "https://worldathletics.org/disciplines/throws/hammer-throw",
+      "title": "Hammer Throw",
+      "publisher": "World Athletics",
+      "checked": "2026-12-03",
+      "quote": "The farthest hammer throw recorded was by Soviet athlete Yuriy Sedykh in 1986, with an incredible distance of 86.74m"
+    }
+  },
+  {
+    "id": "sports-054",
+    "genre": "sports",
+    "text": "メジャーリーグのバットは、太さ2.61インチ{以下|いか}、長さ42インチ{以下|いか}。1本の木でつくると決まっている。",
+    "source": {
+      "url": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf",
+      "title": "Official Baseball Rules 2026",
+      "publisher": "Major League Baseball",
+      "checked": "2026-12-03",
+      "quote": "not more than 2.61 inches in diameter at the thickest part and not more than 42 inches in length. The bat shall be one piece of solid wood."
+    }
+  },
+  {
+    "id": "sports-055",
+    "genre": "sports",
+    "text": "メジャーリーグの{規則|きそく}では、ピッチャーのプレートは、ホームベースより10インチ高くする。",
+    "source": {
+      "url": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf",
+      "title": "Official Baseball Rules 2026",
+      "publisher": "Major League Baseball",
+      "checked": "2026-12-03",
+      "quote": "The pitcher’s plate shall be 10 inches above the level of home plate."
+    }
+  },
+  {
+    "id": "sports-056",
+    "genre": "sports",
+    "text": "メジャーリーグでは、ピッチャーのグラブを白や{灰色|はいいろ}にしてはいけない。",
+    "source": {
+      "url": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf",
+      "title": "Official Baseball Rules 2026",
+      "publisher": "Major League Baseball",
+      "checked": "2026-12-03",
+      "quote": "The pitcher’s glove may not, exclusive of piping, be white, gray"
+    }
+  },
+  {
+    "id": "sports-057",
+    "genre": "sports",
+    "text": "バットのにぎりにすべり止めをつけていいのは、はしから18インチまで（メジャーリーグの{規則|きそく}）。",
+    "source": {
+      "url": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf",
+      "title": "Official Baseball Rules 2026",
+      "publisher": "Major League Baseball",
+      "checked": "2026-12-03",
+      "quote": "The bat handle, for not more than 18 inches from its end, may be covered or treated with any material or substance to improve the grip."
+    }
+  },
+  {
+    "id": "sports-058",
+    "genre": "sports",
+    "text": "{競泳|きょうえい}の「自由形」は、どんな泳ぎ方をしてもいい{種目|しゅもく}。",
+    "source": {
+      "url": "https://resources.fina.org/fina/document/2025/07/01/ed3110a4-2291-411d-8526-6f641bd9237a/Competition-Regulations_June-2025_Clean-updated-01.07.2025-.pdf",
+      "title": "Competition Regulations (Swimming)",
+      "publisher": "World Aquatics",
+      "checked": "2026-12-03",
+      "quote": "Freestyle means that in an event so designated the swimmer may swim any style"
+    }
+  },
+  {
+    "id": "sports-059",
+    "genre": "sports",
+    "text": "{競泳|きょうえい}のコースロープは、プールの両はしから5mの部分が赤い色と決まっている。",
+    "source": {
+      "url": "https://resources.fina.org/fina/document/2025/07/01/ed3110a4-2291-411d-8526-6f641bd9237a/Competition-Regulations_June-2025_Clean-updated-01.07.2025-.pdf",
+      "title": "Competition Regulations (Swimming)",
+      "publisher": "World Aquatics",
+      "checked": "2026-12-03",
+      "quote": "The floats extending for a distance of 5.0 metres from each end of the pool shall be of RED colour."
+    }
   }
 ]
