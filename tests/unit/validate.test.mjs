@@ -27,6 +27,10 @@ test("「〜らしい」などの伝聞は失敗する", () => {
 test("子ども向けでない言葉は失敗する。「〜したばかり」は大丈夫", () => {
   assert.ok(validateTrivia([{ ...good, text: "ばかな話。" }]).length > 0);
   assert.deepEqual(validateTrivia([{ ...good, text: "生まれたばかりの星。" }]), []);
+  assert.deepEqual(validateTrivia([{ ...good, text: "アホウドリは海の鳥。" }]), []);
+  assert.deepEqual(validateTrivia([{ ...good, text: "お札の紙にはアバカも使う。" }]), []);
+  assert.ok(validateTrivia([{ ...good, text: "アホなはなし。" }]).length > 0);
+  assert.ok(validateTrivia([{ ...good, text: "バカなはなし。" }]).length > 0);
 });
 
 test("ウィキペディアやトップページは出典にできない", () => {
