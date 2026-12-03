@@ -406,5 +406,125 @@
       "checked": "2026-12-01",
       "quote": "十円青銅貨幣 昭和34年～ <表>平等院鳳凰堂"
     }
+  },
+  {
+    "id": "japan-035",
+    "genre": "japan",
+    "text": "{犬山城|いぬやまじょう}の{天守|てんしゅ}の入り口は{石垣|いしがき}の中。せまい地下を通って1階に上がる。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/200169",
+      "title": "犬山城天守（文化遺産オンライン）",
+      "publisher": "文化庁",
+      "checked": "2026-12-03",
+      "quote": "石垣内の狭い地下二、地下一階を経て一階に出る"
+    }
+  },
+  {
+    "id": "japan-036",
+    "genre": "japan",
+    "text": "{犬山城|いぬやまじょう}の{天守|てんしゅ}の中には、{畳|たたみ}をしいた「{上段|じょうだん}の間」という部屋がある。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/200169",
+      "title": "犬山城天守（文化遺産オンライン）",
+      "publisher": "文化庁",
+      "checked": "2026-12-03",
+      "quote": "上段の間は畳敷で"
+    }
+  },
+  {
+    "id": "japan-037",
+    "genre": "japan",
+    "text": "{国宝|こくほう}の{犬山城|いぬやまじょう}は、2004年まで{個人|こじん}が持ち主の{城|しろ}だった。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/common/001553956.pdf",
+      "title": "犬山城 天守（地域観光資源の多言語解説文データベース）",
+      "publisher": "観光庁",
+      "checked": "2026-12-03",
+      "quote": "2004 年まで個人所有のままでした"
+    }
+  },
+  {
+    "id": "japan-038",
+    "genre": "japan",
+    "text": "{松本城|まつもとじょう}の「月見{櫓|やぐら}」は、{天守|てんしゅ}ができたあと、{寛永|かんえい}年間に新しく{建|た}てられた。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/121734",
+      "title": "松本城天守 月見櫓（文化遺産オンライン）",
+      "publisher": "文化庁",
+      "checked": "2026-12-03",
+      "quote": "その後寛永年間（一六二四～四四）に大増築があり、辰巳附櫓、月見櫓の新築が行われて"
+    }
+  },
+  {
+    "id": "japan-039",
+    "genre": "japan",
+    "text": "{松江城|まつえじょう}の{天守|てんしゅ}には、「{富|とみ}」の字がほられた{木材|もくざい}が{使|つか}われている。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/195610",
+      "title": "松江城天守（文化遺産オンライン）",
+      "publisher": "文化庁",
+      "checked": "2026-12-03",
+      "quote": "分銅紋に「富」の字を刻む部材"
+    }
+  },
+  {
+    "id": "japan-040",
+    "genre": "japan",
+    "text": "{松江城|まつえじょう}の{天守|てんしゅ}が1611年に{完成|かんせい}したことは、見つかった2まいのお{札|ふだ}でわかった。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/195610",
+      "title": "松江城天守（文化遺産オンライン）",
+      "publisher": "文化庁",
+      "checked": "2026-12-03",
+      "quote": "二枚の祈祷札から、慶長十六年（一六一一）の完成が明らかとなった"
+    }
+  },
+  {
+    "id": "japan-041",
+    "genre": "japan",
+    "text": "{姫路城|ひめじじょう}で{重要文化財|じゅうようぶんかざい}になっている{建物|たてもの}は、{櫓|やぐら}や門など82{棟|とう}もある。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/147461",
+      "title": "姫路城大天守（文化遺産オンライン）",
+      "publisher": "文化庁",
+      "checked": "2026-12-03",
+      "quote": "全部で八十二棟ある"
+    }
+  },
+  {
+    "id": "japan-042",
+    "genre": "japan",
+    "text": "{天守|てんしゅ}と{本丸御殿|ほんまるごてん}の両方が今ものこっている{城|しろ}は、{高知城|こうちじょう}だけ。",
+    "source": {
+      "url": "https://www.skr.mlit.go.jp/kikaku/88-kei/scenery/pdf/88-kei_27(jp).pdf",
+      "title": "歴史を感じる高知城天守と城下の眺め（四国八十八景）",
+      "publisher": "国土交通省 四国地方整備局",
+      "checked": "2026-12-03",
+      "quote": "天守と本丸御殿が唯一現存することで知られている高知城"
+    }
+  },
+  {
+    "id": "japan-043",
+    "genre": "japan",
+    "text": "{弘前城|ひろさきじょう}の{天守|てんしゅ}は、東北地方にただ1つのこる{天守|てんしゅ}。",
+    "source": {
+      "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kenzoubutu_7.html",
+      "title": "弘前城 天守、二の丸辰巳櫓ほか（青森県の文化財）",
+      "publisher": "青森県教育委員会 文化財保護課",
+      "checked": "2026-12-03",
+      "quote": "本丸東南隅に建つ独立天守で、東北地方に残る唯一の遺構である"
+    }
+  },
+  {
+    "id": "japan-044",
+    "genre": "japan",
+    "text": "{丸亀城|まるがめじょう}の{天守|てんしゅ}は高さ15m。江戸時代からのこる12の{天守|てんしゅ}の中で、いちばん小さい。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/common/001557974.pdf",
+      "title": "丸亀城（地域観光資源の多言語解説文データベース）",
+      "publisher": "観光庁",
+      "checked": "2026-12-03",
+      "quote": "高さ 15 メートルで、国内に残っている同様の 12 の建造物の中で最小です"
+    }
   }
 ]

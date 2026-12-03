@@ -550,5 +550,161 @@
       "checked": "2026-12-03",
       "quote": "「ソメイヨシノ」は国内の広い範囲に植栽されている人気のある品種で、挿し木等によって増殖させた 同一のクローン"
     }
+  },
+  {
+    "id": "nature-048",
+    "genre": "nature",
+    "text": "カイコの目は、{片方|かたほう}に6{個|こ}、{両方|りょうほう}で12{個|こ}もある。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/kodomo_kasumi/2022/content/kaiko.html",
+      "title": "工作やクイズに挑戦しながらカイコの生態を学ぼう！（マフ塾2022）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "片方に6個、両目あわせて12個あります"
+    }
+  },
+  {
+    "id": "nature-049",
+    "genre": "nature",
+    "text": "カイコには口が2つある。葉を食べる口と、糸をはき出すための口だ。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/kodomo_kasumi/2022/content/kaiko.html",
+      "title": "工作やクイズに挑戦しながらカイコの生態を学ぼう！（マフ塾2022）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "葉を食べる口と、糸を吐く特別な口「吐糸口（としこう）」の2つの口があります"
+    }
+  },
+  {
+    "id": "nature-050",
+    "genre": "nature",
+    "text": "カイコのまゆ1{個|こ}をほどくと、糸の長さは{約|やく}1,300mにもなる。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/kids/kodomo_kasumi/2022/content/kaiko.html",
+      "title": "工作やクイズに挑戦しながらカイコの生態を学ぼう！（マフ塾2022）",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "2～3日で約1,300mの糸を吐き続けまゆを作り上げます"
+    }
+  },
+  {
+    "id": "nature-051",
+    "genre": "nature",
+    "text": "カイコのおとな（ガ）は、はねがあるのに{飛|と}べない。人が世話をしないと生きていけない。",
+    "source": {
+      "url": "https://www.naro.go.jp/nias/gmo/files/kaikottesugoimushi2022.pdf",
+      "title": "カイコってすごい虫！（2022）",
+      "publisher": "国立研究開発法人 農業・食品産業技術総合研究機構（農研機構）",
+      "checked": "2026-12-03",
+      "quote": "成虫は羽があっても飛べません"
+    }
+  },
+  {
+    "id": "nature-052",
+    "genre": "nature",
+    "text": "カイコの{幼虫|ようちゅう}は、23〜25日で体重が1万倍{以上|いじょう}になる。",
+    "source": {
+      "url": "https://www.naro.go.jp/nias/gmo/files/kaikottesugoimushi2022.pdf",
+      "title": "カイコってすごい虫！（2022）",
+      "publisher": "国立研究開発法人 農業・食品産業技術総合研究機構（農研機構）",
+      "checked": "2026-12-03",
+      "quote": "カイコの体重はわずか23日～25日で1万倍以上になる"
+    }
+  },
+  {
+    "id": "nature-053",
+    "genre": "nature",
+    "text": "ミツバチの{女王|じょおう}バチは、多いときには1日に2,000{個|こ}ほども{卵|たまご}を{産|う}む。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/nouyaku/n_mitubati/qanda.html",
+      "title": "農薬による蜜蜂の被害に関するQ&A",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "女王蜂は多いときには1日に2,000個程度の卵を生んでいます"
+    }
+  },
+  {
+    "id": "nature-054",
+    "genre": "nature",
+    "text": "ミツバチの{巣|す}に新しい{女王|じょおう}が生まれると、古い{女王|じょおう}は{働|はたら}きバチの{約|やく}半分をつれて、新しい{巣|す}をさがしに出ていく。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/chikusan/kikaku/lin/sonota/attach/pdf/bee-32.pdf",
+      "title": "ミツバチについて",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "旧の女王蜂は約半数の働き蜂"
+    }
+  },
+  {
+    "id": "nature-055",
+    "genre": "nature",
+    "text": "ニホンミツバチは、{巣|す}に入ったオオスズメバチを数百{匹|びき}でとりかこみ、46〜47℃の{熱|ねつ}でやっつける。",
+    "source": {
+      "url": "https://kanazawa-u.ac.jp/wp/wp-content/uploads/2015/01/120315.pdf",
+      "title": "ニホンミツバチの攻撃行動（熱殺蜂球形成）における脳の活動を解明（プレスリリース）",
+      "publisher": "金沢大学・東京大学・玉川大学",
+      "checked": "2026-12-03",
+      "quote": "蜂球内の温度は46～47°Cという高温になります"
+    }
+  },
+  {
+    "id": "nature-056",
+    "genre": "nature",
+    "text": "クワガタのメスは、おなかに「マイカンギア」というポケットを持ち、{幼虫|ようちゅう}の役に立つ{酵母|こうぼ}を運ぶ。",
+    "source": {
+      "url": "https://www.nagoya-u.ac.jp/researchinfo/result/upload/20230315_agr.pdf",
+      "title": "クワガタムシは微生物の乗り物（プレスリリース）",
+      "publisher": "名古屋大学",
+      "checked": "2026-12-03",
+      "quote": "クワガタムシのメス成虫は腹部に特殊なポケット「マイカンギア」"
+    }
+  },
+  {
+    "id": "nature-057",
+    "genre": "nature",
+    "text": "カブトムシの角は、{幼虫|ようちゅう}の頭の中でおりたたまれて作られ、さなぎになるときエアバッグのように一気に広がる。",
+    "source": {
+      "url": "https://www.nig.ac.jp/nig/images/research_highlights/PR20201029.pdf",
+      "title": "カブトムシの角の形を決めるメカニズムを明らかに（プレスリリース）",
+      "publisher": "国立遺伝学研究所",
+      "checked": "2026-12-03",
+      "quote": "幼虫の頭の殻の内側で角を「折り畳んだ状態」で作り、脱皮時にエアバックのように角を展開する"
+    }
+  },
+  {
+    "id": "nature-058",
+    "genre": "nature",
+    "text": "チョウのアサギマダラは、春は北へ、秋は南へ長い{旅|たび}をする。2,500kmも{移動|いどう}したものもいる。",
+    "source": {
+      "url": "https://www.pref.kagoshima.jp/bc05/hakubutsukan/shien/documents/98095_20240409095816-1.pdf",
+      "title": "アサギマダラの長距離移動に関する気象学的考察（鹿児島県立博物館研究報告 第43号）",
+      "publisher": "鹿児島県立博物館",
+      "checked": "2026-12-03",
+      "quote": "2,500kmに及ぶものもある"
+    }
+  },
+  {
+    "id": "nature-059",
+    "genre": "nature",
+    "text": "アメリカの17年ゼミの{幼虫|ようちゅう}は、地上に出る前の年の秋までに、目の色が白から赤に{変|か}わる。",
+    "source": {
+      "url": "https://www.kyoto-u.ac.jp/sites/default/files/2025-08/2508_ProcRSB-BioSci_Sota_relj%20web_-75eecb58634cc1b630f5bc79af77320c.pdf",
+      "title": "17年ゼミはどう羽化のタイミングを決めているのか？（プレスリリース）",
+      "publisher": "京都大学",
+      "checked": "2026-12-03",
+      "quote": "周期ゼミの幼虫は羽化の前年の秋までに眼が白から赤に変わることが知られています"
+    }
+  },
+  {
+    "id": "nature-060",
+    "genre": "nature",
+    "text": "1{億|おく}年前のホタルの光を{研究|けんきゅう}でよみがえらせたら、今のホタルの黄緑色ではなく、深い緑色だった。",
+    "source": {
+      "url": "https://www.jst.go.jp/pr/announce/20201203/index.html",
+      "title": "１億年前のホタルの光を再現（共同発表）",
+      "publisher": "科学技術振興機構（JST）・中部大学・長浜バイオ大学・鹿児島大学",
+      "checked": "2026-12-03",
+      "quote": "黄緑色の発光とは異なる、深い緑色の発光が再現された"
+    }
   }
 ]

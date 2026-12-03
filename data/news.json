@@ -40,5 +40,136 @@
       "animal-066",
       "animal-067"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "japan",
+    "topic": "城",
+    "ids": [
+      "japan-035",
+      "japan-036",
+      "japan-037",
+      "japan-038",
+      "japan-039",
+      "japan-040",
+      "japan-041",
+      "japan-042",
+      "japan-043",
+      "japan-044"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "sea",
+    "topic": "魚・クラゲ",
+    "ids": [
+      "sea-051",
+      "sea-052",
+      "sea-053",
+      "sea-054",
+      "sea-055",
+      "sea-056",
+      "sea-057",
+      "sea-058",
+      "sea-059"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "earth",
+    "topic": "鉱物・石",
+    "ids": [
+      "earth-056",
+      "earth-057",
+      "earth-058",
+      "earth-059",
+      "earth-060",
+      "earth-061",
+      "earth-062",
+      "earth-063"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "space",
+    "topic": "天体観測",
+    "ids": [
+      "space-033",
+      "space-034",
+      "space-035",
+      "space-036",
+      "space-037",
+      "space-038",
+      "space-039",
+      "space-040",
+      "space-041",
+      "space-042",
+      "space-043",
+      "space-044"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "animal",
+    "topic": "動物",
+    "ids": [
+      "animal-068",
+      "animal-069",
+      "animal-070",
+      "animal-071",
+      "animal-072",
+      "animal-073",
+      "animal-074",
+      "animal-075"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "nature",
+    "topic": "昆虫",
+    "ids": [
+      "nature-048",
+      "nature-049",
+      "nature-050",
+      "nature-051",
+      "nature-052",
+      "nature-053",
+      "nature-054",
+      "nature-055",
+      "nature-056",
+      "nature-057",
+      "nature-058",
+      "nature-059",
+      "nature-060"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "ride",
+    "topic": "鉄道・テーマパーク",
+    "ids": [
+      "ride-033",
+      "ride-034",
+      "ride-035",
+      "ride-036",
+      "ride-037",
+      "ride-038",
+      "ride-039",
+      "ride-040",
+      "ride-041",
+      "ride-042",
+      "ride-043",
+      "ride-044",
+      "ride-045",
+      "ride-046",
+      "ride-047",
+      "ride-048",
+      "ride-049",
+      "ride-050",
+      "ride-051",
+      "ride-052",
+      "ride-053",
+      "ride-054"
+    ]
   }
 ]
