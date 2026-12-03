@@ -107,7 +107,11 @@ img { display: block; }
   display: flex; flex-direction: column; gap: 16px;
   background-image: radial-gradient(rgba(255,255,255,.18) 1.5px, transparent 1.6px);
   background-size: 12px 12px;
+  /* 磁石の動き：はなすと少し行きすぎてから、ぷるんと元にもどる */
+  transition: translate .45s cubic-bezier(.3, 1.6, .5, 1), rotate .45s cubic-bezier(.3, 1.6, .5, 1);
 }
+.machine.magnet-on { transition: translate .12s ease-out, rotate .12s ease-out; }
+.motion-calm .machine { translate: none !important; rotate: none !important; }
 .machine-label {
   font-weight: 800; font-size: 0.85rem; color: var(--white);
   display: flex; align-items: center; gap: 8px;

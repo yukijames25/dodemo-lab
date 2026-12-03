@@ -414,11 +414,36 @@ async function share() {
   } catch { /* キャンセルされたときは何もしない */ }
 }
 
+// 研究マシンが、指やマウスのほうへ磁石みたいに少しだけ引きよせられる。
+// はなすと、ぷるんと元にもどる。動きをへらす設定のときはしない。
+// （transform ではなく translate/rotate を使うので、ゆれのアニメーションとぶつからない）
+function magnet(el) {
+  const STRENGTH_X = 9, STRENGTH_Y = 8, TILT = 1.5;
+  const follow = (e) => {
+    if (reduceMotion()) return;
+    const r = el.getBoundingClientRect();
+    const dx = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (r.width / 2)));
+    const dy = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (r.height / 2)));
+    el.classList.add("magnet-on");
+    el.style.translate = `${(dx * STRENGTH_X).toFixed(1)}px ${(dy * STRENGTH_Y).toFixed(1)}px`;
+    el.style.rotate = `${(dx * TILT).toFixed(2)}deg`;
+  };
+  const release = () => {
+    el.classList.remove("magnet-on");
+    el.style.translate = "";
+    el.style.rotate = "";
+  };
+  el.addEventListener("pointermove", follow);
+  el.addEventListener("pointerdown", follow);
+  for (const ev of ["pointerleave", "pointerup", "pointercancel"]) el.addEventListener(ev, release);
+}
+
 async function init() {
   $("motion-toggle").addEventListener("click", toggleMotion);
   applyMotionUI();
   document.body.append($("smoke")); // ゆれる .page の外に出す（画面いっぱいに出すため）
   $("lever").addEventListener("click", pull);
+  magnet(document.querySelector(".machine"));
   $("again").addEventListener("click", () => { window.scrollTo({ top: 0, behavior: reduceMotion() ? "auto" : "smooth" }); pull(); });
   $("share").addEventListener("click", share);
   for (let i = 0; i < 3; i++) fillReel($(`reel${i}`), randomIcons(1));
