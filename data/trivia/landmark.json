@@ -1,0 +1,602 @@
+[
+  {
+    "id": "landmark-001",
+    "genre": "landmark",
+    "text": "アメリカの「{自由|じゆう}の{女神|めがみ}」の{王冠|おうかん}には、{窓|まど}が25こある。",
+    "source": {
+      "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+      "title": "Statue Statistics",
+      "publisher": "National Park Service",
+      "checked": "2026-12-03",
+      "quote": "25 windows and seven rays make up the crown"
+    }
+  },
+  {
+    "id": "landmark-002",
+    "genre": "landmark",
+    "text": "{自由|じゆう}の{女神|めがみ}の{銅|どう}の{板|いた}は、アメリカの1セント玉2まいを{重|かさ}ねたくらいのうすさ。",
+    "source": {
+      "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+      "title": "Statue Statistics",
+      "publisher": "National Park Service",
+      "checked": "2026-12-03",
+      "quote": "the thickness of two pennies placed together"
+    }
+  },
+  {
+    "id": "landmark-003",
+    "genre": "landmark",
+    "text": "{自由|じゆう}の{女神|めがみ}は、できたときは茶色だった。{約|やく}30年かけて今の{緑色|みどりいろ}になった。",
+    "source": {
+      "url": "https://www.nps.gov/stli/faqs.htm",
+      "title": "Frequently Asked Questions - Statue Of Liberty",
+      "publisher": "National Park Service",
+      "checked": "2026-12-03",
+      "quote": "Why is the Statue green? The Statue's copper has naturally oxidized to form the outer patina or green coating. Upon completion in 1886, the Statue of Liberty was more of a traditional brown color like an American penny. It took about thirty years"
+    }
+  },
+  {
+    "id": "landmark-004",
+    "genre": "landmark",
+    "text": "アメリカのラシュモア山にほられたワシントン大{統領|とうりょう}の顔は、鼻だけで6.4mもある。",
+    "source": {
+      "url": "https://www.nps.gov/moru/learn/kidsyouth/how-big-are-the-heads.htm",
+      "title": "How Big Are The Heads?",
+      "publisher": "National Park Service",
+      "checked": "2026-12-03",
+      "quote": "The head of George Washington is 60 feet (18.3 m) tall with a nose that is 21 feet (6.4 m) tall"
+    }
+  },
+  {
+    "id": "landmark-005",
+    "genre": "landmark",
+    "text": "ラシュモア山の顔の{彫刻|ちょうこく}は、山の90%をダイナマイトでけずって作った。",
+    "source": {
+      "url": "https://www.nps.gov/moru/learn/historyculture/carving-history.htm",
+      "title": "Carving History",
+      "publisher": "National Park Service",
+      "checked": "2026-12-03",
+      "quote": "90% of the mountain was carved using dynamite"
+    }
+  },
+  {
+    "id": "landmark-006",
+    "genre": "landmark",
+    "text": "アメリカのゴールデンゲートブリッジは、{一度|いちど}にぜんぶぬるのではなく、いつもどこかをぬりなおしている。",
+    "source": {
+      "url": "https://www.goldengate.org/bridge/bridge-maintenance/painting-the-bridge/",
+      "title": "Painting the Bridge",
+      "publisher": "Golden Gate Bridge, Highway and Transportation District",
+      "checked": "2026-12-03",
+      "quote": "The truth is that the Bridge is painted continuously."
+    }
+  },
+  {
+    "id": "landmark-007",
+    "genre": "landmark",
+    "text": "ゴールデンゲートブリッジの名前の「ゴールデンゲート」は、{橋|はし}がかかる{海峡|かいきょう}の名前。だから金色にはぬっていない。",
+    "source": {
+      "url": "https://www.goldengate.org/bridge/bridge-maintenance/painting-the-bridge/",
+      "title": "Painting the Bridge",
+      "publisher": "Golden Gate Bridge, Highway and Transportation District",
+      "checked": "2026-12-03",
+      "quote": "Why isn't the Golden Gate Bridge painted gold? A: Actually, the term Golden Gate refers to the Golden Gate Strait"
+    }
+  },
+  {
+    "id": "landmark-008",
+    "genre": "landmark",
+    "text": "ゴールデンゲートブリッジのオレンジ色は、工事中の{鉄|てつ}にぬられた赤いさび止めの色を見て思いついた。",
+    "source": {
+      "url": "https://www.goldengate.org/bridge/history-research/bridge-features/color-art-deco-styling/",
+      "title": "Color - International Orange",
+      "publisher": "Golden Gate Bridge, Highway and Transportation District",
+      "checked": "2026-12-03",
+      "quote": "the steel was coated with a red lead primer. As the bridge towers began to rise for the Golden Gate Bridge, consulting architect Irving F. Morrow was commuting to the construction site from his home in the East Bay via ferry. He became inspired by the red lead color."
+    }
+  },
+  {
+    "id": "landmark-009",
+    "genre": "landmark",
+    "text": "アメリカのエンパイア・ステート・ビルには、ビルだけの{郵便|ゆうびん}番号「10118」がある。",
+    "source": {
+      "url": "https://www.esbnyc.com/about/facts-figures",
+      "title": "Empire State Building Facts",
+      "publisher": "Empire State Building",
+      "checked": "2026-12-03",
+      "quote": "the Empire State Building has its own ZIP code, 10118"
+    }
+  },
+  {
+    "id": "landmark-010",
+    "genre": "landmark",
+    "text": "エンパイア・ステート・ビルには、1年に{約|やく}25回もかみなりが落ちる。",
+    "source": {
+      "url": "https://www.esbnyc.com/about/facts-figures",
+      "title": "Empire State Building Facts",
+      "publisher": "Empire State Building",
+      "checked": "2026-12-03",
+      "quote": "25 lightning strikes per year"
+    }
+  },
+  {
+    "id": "landmark-011",
+    "genre": "landmark",
+    "text": "アメリカのスペースニードルのペンキの色名は「{宇宙飛行士|うちゅうひこうし}の白」「ギャラクシー・ゴールド」など、{宇宙|うちゅう}っぽい。",
+    "source": {
+      "url": "https://www.spaceneedle.com/history",
+      "title": "Space Needle History",
+      "publisher": "Space Needle",
+      "checked": "2026-12-03",
+      "quote": "the final coats of paint were dubbed ‘Astronaut White’ for the legs, ‘Orbital Olive’ for the core of the structure, ‘Re-entry Red’ for the Halo and ‘Galaxy Gold’"
+    }
+  },
+  {
+    "id": "landmark-012",
+    "genre": "landmark",
+    "text": "アメリカのワシントン{記念塔|きねんとう}は{途中|とちゅう}で色がかわる。工事が止まり、25年後に{別|べつ}の石切り場の石でつづきを作ったから。",
+    "source": {
+      "url": "https://home.nps.gov/wamo/faqs.htm",
+      "title": "Frequently Asked Questions - Washington Monument",
+      "publisher": "National Park Service",
+      "checked": "2026-12-03",
+      "quote": "Why does the color change on the outside of the monument? When the monument was under construction in 1854, the Washington National Monument Society ran out of money and the project ground to a halt. Twenty-five years later, the U.S. Government took over and completed the upper two-thirds of the structure by 1884 using marble from a different quarry."
+    }
+  },
+  {
+    "id": "landmark-013",
+    "genre": "landmark",
+    "text": "アメリカのフーバーダムのコンクリートで道をつくると、サンフランシスコからニューヨークまでとどく。",
+    "source": {
+      "url": "https://www.usbr.gov/lc/hooverdam/faqs/damfaqs.html",
+      "title": "Hoover Dam - Frequently Asked Questions",
+      "publisher": "U.S. Bureau of Reclamation",
+      "checked": "2026-12-03",
+      "quote": "would pave a standard highway 16 feet wide, from San Francisco to New York City"
+    }
+  },
+  {
+    "id": "landmark-014",
+    "genre": "landmark",
+    "text": "カナダのCNタワーの{展望台|てんぼうだい}には、2076年の100さいのたん生日に開けるタイムカプセルがうめてある。",
+    "source": {
+      "url": "https://www.cntower.ca/explore-the-tower",
+      "title": "Explore the Tower",
+      "publisher": "CN Tower",
+      "checked": "2026-12-03",
+      "quote": "time capsule embedded in our Main Observation Level that is to be opened on the Tower’s 100th birthday in 2076"
+    }
+  },
+  {
+    "id": "landmark-015",
+    "genre": "landmark",
+    "text": "オーストラリアのシドニー・オペラハウスの屋根のタイルは、日本の{焼|や}きもののおわんがヒントになった。",
+    "source": {
+      "url": "https://sydneyoperahouse.com/our-story/the-spherical-solution",
+      "title": "The spherical solution",
+      "publisher": "Sydney Opera House",
+      "checked": "2026-12-03",
+      "quote": "Utzon found exactly what he wanted in Japan; ceramic bowls with a subtle coarseness"
+    }
+  },
+  {
+    "id": "landmark-016",
+    "genre": "landmark",
+    "text": "シドニー・オペラハウスでオーケストラがひくとき、ホールは22.5度にする。{楽器|がっき}の音がくるわないように。",
+    "source": {
+      "url": "https://sydneyoperahouse.com/our-story/sydney-opera-house-facts.html",
+      "title": "Interesting facts about the Sydney Opera House",
+      "publisher": "Sydney Opera House",
+      "checked": "2026-12-03",
+      "quote": "When the Sydney Symphony Orchestra is on stage in the Concert Hall, the temperature must be 22.5 degrees to ensure the instruments stay in tune"
+    }
+  },
+  {
+    "id": "landmark-017",
+    "genre": "landmark",
+    "text": "シドニー・オペラハウスでは、オペラに出たニワトリがチェロの{演奏者|えんそうしゃ}の上におりた。それでネットがつけられた。",
+    "source": {
+      "url": "https://sydneyoperahouse.com/our-story/sydney-opera-house-facts.html",
+      "title": "Interesting facts about the Sydney Opera House",
+      "publisher": "Sydney Opera House",
+      "checked": "2026-12-03",
+      "quote": "A net was installed above the orchestra pit in the Joan Sutherland Theatre during the 1980s following an incident during the opera Boris Godunov. The opera featured live chickens and one bird walked off the stage and landed on top of a cellist."
+    }
+  },
+  {
+    "id": "landmark-018",
+    "genre": "landmark",
+    "text": "シドニー・オペラハウスは4年でできる{予定|よてい}だったのに、14年かかった。",
+    "source": {
+      "url": "https://sydneyoperahouse.com/our-story/sydney-opera-house-facts.html",
+      "title": "Interesting facts about the Sydney Opera House",
+      "publisher": "Sydney Opera House",
+      "checked": "2026-12-03",
+      "quote": "Construction was expected to take four years. It took 14 years."
+    }
+  },
+  {
+    "id": "landmark-019",
+    "genre": "landmark",
+    "text": "イギリスのタワーブリッジでは、工事中は{干|ほ}し草のたばをつるす。船に「下が通りにくいよ」と知らせる決まり。",
+    "source": {
+      "url": "https://www.towerbridge.org.uk/stories/top-facts-of-tower-bridge",
+      "title": "Top facts of Tower Bridge",
+      "publisher": "Tower Bridge (City of London)",
+      "checked": "2026-12-03",
+      "quote": "By law, a bundle of hay must be suspended from Tower Bridge when work is happening. This is to alert ships that there is less room to pass under its bascules than normal."
+    }
+  },
+  {
+    "id": "landmark-020",
+    "genre": "landmark",
+    "text": "タワーブリッジのもとの色は、赤・白・青ではなく「明るいチョコレート色」の茶色だった。",
+    "source": {
+      "url": "https://www.towerbridge.org.uk/stories/top-facts-of-tower-bridge",
+      "title": "Top facts of Tower Bridge",
+      "publisher": "Tower Bridge (City of London)",
+      "checked": "2026-12-03",
+      "quote": "Its original colour was 'bright chocolate' brown"
+    }
+  },
+  {
+    "id": "landmark-021",
+    "genre": "landmark",
+    "text": "タワーブリッジは、道が2つの大きなシーソーのように上がって開く{橋|はし}。",
+    "source": {
+      "url": "https://www.towerbridge.org.uk/stories/top-facts-of-tower-bridge",
+      "title": "Top facts of Tower Bridge",
+      "publisher": "Tower Bridge (City of London)",
+      "checked": "2026-12-03",
+      "quote": "the roads (bascules) move like two giant seesaws and pivot to open and close the Bridge"
+    }
+  },
+  {
+    "id": "landmark-022",
+    "genre": "landmark",
+    "text": "イギリスのストーンヘンジは、1915年にオークションで売られたことがある。",
+    "source": {
+      "url": "https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/30-things-you-might-not-know-about-stonehenge/",
+      "title": "30 things you might not know about Stonehenge",
+      "publisher": "English Heritage",
+      "checked": "2026-12-03",
+      "quote": "Stonehenge was bought at an auction in 1915"
+    }
+  },
+  {
+    "id": "landmark-023",
+    "genre": "landmark",
+    "text": "ストーンヘンジにすむミヤマガラスは、スタッフを{見分|みわ}けている。",
+    "source": {
+      "url": "https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/30-things-you-might-not-know-about-stonehenge/",
+      "title": "30 things you might not know about Stonehenge",
+      "publisher": "English Heritage",
+      "checked": "2026-12-03",
+      "quote": "Rooks recognise the Stonehenge staff"
+    }
+  },
+  {
+    "id": "landmark-024",
+    "genre": "landmark",
+    "text": "フランスのモン・サン・ミシェルのてっぺんの{天使|てんし}の{像|ぞう}は、2016年にヘリコプターでもどってきた。",
+    "source": {
+      "url": "https://www.france.fr/en/article/6-mysteries-surrounding-mont-saint-michel/",
+      "title": "6 mysteries surrounding Mont-Saint-Michel",
+      "publisher": "Atout France (Explore France)",
+      "checked": "2026-12-03",
+      "quote": "Dethroned, restored and redeemed in 2016, the Archangel Saint-Michel returned to the summit of Mont-Saint-Michel, like a star... in a helicopter."
+    }
+  },
+  {
+    "id": "landmark-025",
+    "genre": "landmark",
+    "text": "モン・サン・ミシェルは、しおがとても高くなる日だけ、数時間まわりが海になって島になる。",
+    "source": {
+      "url": "https://www.france.fr/en/article/6-mysteries-surrounding-mont-saint-michel/",
+      "title": "6 mysteries surrounding Mont-Saint-Michel",
+      "publisher": "Atout France (Explore France)",
+      "checked": "2026-12-03",
+      "quote": "As soon as the tidal coefficient exceeds 110, Mont-Saint-Michel becomes an island for a few hours"
+    }
+  },
+  {
+    "id": "landmark-026",
+    "genre": "landmark",
+    "text": "イタリアのピサの{斜塔|しゃとう}は、じつは{教会|きょうかい}のかねの{塔|とう}。7つのかねは、それぞれちがう音を出す。",
+    "source": {
+      "url": "https://www.opapisa.it/en/square-of-miracles/tower/",
+      "title": "Tower",
+      "publisher": "Opera della Primaziale Pisana",
+      "checked": "2026-12-03",
+      "quote": "acts as its bell tower. It played an active role in both human and divine timekeeping with its seven bells – one for each musical note"
+    }
+  },
+  {
+    "id": "landmark-027",
+    "genre": "landmark",
+    "text": "ピサの{斜塔|しゃとう}の{階段|かいだん}は273{段|だん}。今のかたむきは{約|やく}5.1度。",
+    "source": {
+      "url": "https://www.opapisa.it/en/square-of-miracles/tower/",
+      "title": "Tower",
+      "publisher": "Opera della Primaziale Pisana",
+      "checked": "2026-12-03",
+      "quote": "Inclination: (current) about 5.115° Hewn stones: 29.424 Stone surfaces: 7.735 square metres Capitals: 207 Staircase: 273 steps"
+    }
+  },
+  {
+    "id": "landmark-028",
+    "genre": "landmark",
+    "text": "ベルギーのアトミウムは、組み立ておもちゃのように、同じ形の{部品|ぶひん}をできるだけ多く使って作った。",
+    "source": {
+      "url": "https://www.atomium.be/construction_of_the_atomium",
+      "title": "The construction of the Atomium",
+      "publisher": "Atomium",
+      "checked": "2026-12-03",
+      "quote": "the Atomium was designed like a meccano set with as many standardised parts as possible"
+    }
+  },
+  {
+    "id": "landmark-029",
+    "genre": "landmark",
+    "text": "ベルギーのブリュッセルの{小便小僧|しょうべんこぞう}の{像|ぞう}は、{衣装|いしょう}を900{着|ちゃく}{以上|いじょう}も持っている。",
+    "source": {
+      "url": "https://www.brussels.be/manneken-pis",
+      "title": "Manneken-Pis",
+      "publisher": "City of Brussels",
+      "checked": "2026-12-03",
+      "quote": "His wardrobe counts more than 900 suits."
+    }
+  },
+  {
+    "id": "landmark-030",
+    "genre": "landmark",
+    "text": "スペインのサグラダ・ファミリアの{塔|とう}は、上りはエレベーター、下りは歩いておりる決まり。",
+    "source": {
+      "url": "https://sagradafamilia.org/en/faqs",
+      "title": "FAQs",
+      "publisher": "Basílica de la Sagrada Família",
+      "checked": "2026-12-03",
+      "quote": "visitors must take the lifts up to the top of the towers and walk down"
+    }
+  },
+  {
+    "id": "landmark-031",
+    "genre": "landmark",
+    "text": "ドイツのノイシュバンシュタイン{城|じょう}には、自動で水が流れるトイレがあった。",
+    "source": {
+      "url": "https://www.neuschwanstein.de/englisch/palace/interior.htm",
+      "title": "Interior",
+      "publisher": "Bayerische Schlösserverwaltung",
+      "checked": "2026-12-03",
+      "quote": "The toilets had an automatic flushing system."
+    }
+  },
+  {
+    "id": "landmark-032",
+    "genre": "landmark",
+    "text": "シンガポールのマーライオンは頭がライオンで体が魚。魚は、むかし{漁村|ぎょそん}だったことをあらわしている。",
+    "source": {
+      "url": "https://www.visitsingapore.com/see-do-singapore/recreation-leisure/viewpoints/merlion-park/",
+      "title": "Merlion Park",
+      "publisher": "Singapore Tourism Board",
+      "checked": "2026-12-03",
+      "quote": "With a head of a lion and a body of a fish, this beloved symbol has inspired myriad works of art and poetry. The Merlion’s fish-like body symbolises Singapore’s origins as a fishing village"
+    }
+  },
+  {
+    "id": "landmark-033",
+    "genre": "landmark",
+    "text": "{鎌倉|かまくら}の{大仏|だいぶつ}の{頭|あたま}のつぶつぶ「{螺髪|らほつ}」は656こ。{奈良|なら}の{大仏|だいぶつ}の492こより多い。",
+    "source": {
+      "url": "https://www.kotoku-in.jp/characteristic.html",
+      "title": "鎌倉大仏の特徴",
+      "publisher": "鎌倉大仏殿高徳院",
+      "checked": "2026-12-03",
+      "quote": "（奈良・東大寺大仏像） 総高（台座を含む） 13.35ｍ （18.03m） 仏身高 11.312ｍ （14.98m） 面長 2.35ｍ （5.33m） 眼長 1.00ｍ （1.02m） 口幅 0.82ｍ （1.33m） 耳長 1.90ｍ （2.54m） 眉間白毫直径 0.18ｍ （0.30m） 螺髪（頭髪）高 0.18ｍ （0.21m） 螺髪直径 0.24ｍ （0.22m） 螺髪数 656個 （492個）"
+    }
+  },
+  {
+    "id": "landmark-034",
+    "genre": "landmark",
+    "text": "{鎌倉|かまくら}の{大仏|だいぶつ}は{奈良|なら}の{大仏|だいぶつ}より小さいのに、目の長さは1.00mと1.02mで、ほぼ同じ。",
+    "source": {
+      "url": "https://www.kotoku-in.jp/characteristic.html",
+      "title": "鎌倉大仏の特徴",
+      "publisher": "鎌倉大仏殿高徳院",
+      "checked": "2026-12-03",
+      "quote": "（奈良・東大寺大仏像） 総高（台座を含む） 13.35ｍ （18.03m） 仏身高 11.312ｍ （14.98m） 面長 2.35ｍ （5.33m） 眼長 1.00ｍ （1.02m）"
+    }
+  },
+  {
+    "id": "landmark-035",
+    "genre": "landmark",
+    "text": "{鎌倉|かまくら}の{大仏|だいぶつ}がある{高徳院|こうとくいん}では、ポケモンGOであそぶのは{禁止|きんし}。",
+    "source": {
+      "url": "https://www.kotoku-in.jp/site/faq/",
+      "title": "よくあるご質問",
+      "publisher": "鎌倉大仏殿高徳院",
+      "checked": "2026-12-03",
+      "quote": "境内で「ポケモンGO!」をプレイできますか 他のご参拝者のご迷惑になりますので、禁止とさせていただきます"
+    }
+  },
+  {
+    "id": "landmark-036",
+    "genre": "landmark",
+    "text": "京都の{伏見稲荷大社|ふしみいなりたいしゃ}の{鳥居|とりい}は{約|やく}1万{基|き}。{願|ねが}いが「通った」お礼に{奉納|ほうのう}されたもの。",
+    "source": {
+      "url": "https://inari.jp/about/faq/",
+      "title": "よくあるご質問",
+      "publisher": "伏見稲荷大社",
+      "checked": "2026-12-03",
+      "quote": "願い事が「通る」或いは「通った」御礼の意味から、鳥居を感謝のしるしとして奉納することが江戸時代以降に広がった結果です。現在は約1万基の鳥居がお山の参道全体に並んで立っています。"
+    }
+  },
+  {
+    "id": "landmark-037",
+    "genre": "landmark",
+    "text": "{島根県|しまねけん}の{出雲大社|いずもおおやしろ}の{神楽殿|かぐらでん}のしめなわは、長さ13.6m、重さ4.7t。",
+    "source": {
+      "url": "https://izumooyashiro.or.jp/faq/",
+      "title": "よくあるご質問",
+      "publisher": "出雲大社",
+      "checked": "2026-12-03",
+      "quote": "神楽殿の注連縄は長さ１３．６ｍ・重さ４．７ｔ"
+    }
+  },
+  {
+    "id": "landmark-038",
+    "genre": "landmark",
+    "text": "{出雲大社|いずもおおやしろ}のおまいりは「2礼4{拍手|はくしゅ}1礼」。手を4回たたく。",
+    "source": {
+      "url": "https://izumooyashiro.or.jp/faq/",
+      "title": "よくあるご質問",
+      "publisher": "出雲大社",
+      "checked": "2026-12-03",
+      "quote": "拝礼作法は、すべて「２礼４拍手１礼」です"
+    }
+  },
+  {
+    "id": "landmark-039",
+    "genre": "landmark",
+    "text": "{静岡県|しずおかけん}の{久能山東照宮|くのうざんとうしょうぐう}は、ふもとから石{段|だん}を1,159{段|だん}上る。",
+    "source": {
+      "url": "https://www.toshogu.or.jp/access/",
+      "title": "交通案内",
+      "publisher": "久能山東照宮",
+      "checked": "2026-12-03",
+      "quote": "山下からは石段が1,159段続きます"
+    }
+  },
+  {
+    "id": "landmark-040",
+    "genre": "landmark",
+    "text": "京都の{三十三間堂|さんじゅうさんげんどう}は、外から柱の間を数えると、33ではなく35ある。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R1-01698.html",
+      "title": "三十三間堂 建築",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "外からじっくり観察すると、寺の側面に並ぶ太い木の柱と柱の間の「空間」の数は、実際には33ではなく35である"
+    }
+  },
+  {
+    "id": "landmark-041",
+    "genre": "landmark",
+    "text": "{三十三間堂|さんじゅうさんげんどう}の{観音|かんのん}さまの手は40本。1本が25の世界ではたらくので、40×25で1000本分。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R1-01699.html",
+      "title": "三十三間堂 仏像 千手観音坐像と千手観音立像",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "40本の腕はそれぞれが25ある並行世界に存在するものと考えられており、その合計が1000に"
+    }
+  },
+  {
+    "id": "landmark-042",
+    "genre": "landmark",
+    "text": "{奈良|なら}の{法隆寺|ほうりゅうじ}の五重{塔|とう}のてっぺんには、大きな{鎌|かま}がかけてある。お寺の「七{不思議|ふしぎ}」のひとつ。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R1-00170.html",
+      "title": "五重塔",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "法隆寺の「七不思議」のひとつに数えられるこの塔の特徴は、一番上の屋根の上に立つ相輪と呼ばれる装飾部に掛けられた大鎌である"
+    }
+  },
+  {
+    "id": "landmark-043",
+    "genre": "landmark",
+    "text": "{栃木県|とちぎけん}の{日光東照宮|にっこうとうしょうぐう}の{唐門|からもん}の柱の白は、貝がらをくだいて作った「{胡粉|ごふん}」。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R2-00013.html",
+      "title": "唐門＆護摩堂＆眠り猫",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "柱の白い顔料（胡粉）は貝殻を砕いて作られたもので"
+    }
+  },
+  {
+    "id": "landmark-044",
+    "genre": "landmark",
+    "text": "{岐阜県|ぎふけん}の{白川郷|しらかわごう}の{合掌造|がっしょうづく}りの屋根は、くぎを1本も使わずに作られている。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R2-00131.html",
+      "title": "合掌造りの工法",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "合掌造りの屋根の構造は、庄川の流れる谷に独特のもので、全く釘を使わずに作られています"
+    }
+  },
+  {
+    "id": "landmark-045",
+    "genre": "landmark",
+    "text": "お{城|しろ}の{屋根|やね}の「しゃちほこ」は、オスとメスの{一組|ひとくみ}が多い。オスは口を開け、メスは口をとじている。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R4-00123.html",
+      "title": "鯱瓦",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "鯱は、神社の狛犬と同じように、雌雄一対で登場することが多い。雄の開いた口と雌の閉じた口"
+    }
+  },
+  {
+    "id": "landmark-046",
+    "genre": "landmark",
+    "text": "{兵庫県|ひょうごけん}の{姫路城|ひめじじょう}の真っ白なかべは、50年ごとにぬりかえが{必要|ひつよう}。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R1-00679.html",
+      "title": "平成の大天守保存修理",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "真っ白な漆喰の外観は50年ごとに塗り替えられるべきである"
+    }
+  },
+  {
+    "id": "landmark-047",
+    "genre": "landmark",
+    "text": "{広島県|ひろしまけん}の{厳島神社|いつくしまじんじゃ}の大{鳥居|とりい}の柱は、{樹齢|じゅれい}500年{以上|いじょう}のクスノキ。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R1-00553.html",
+      "title": "厳島神社 大鳥居の木の丸太の展示",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "主柱は樹齢500年以上のクスノキでできています"
+    }
+  },
+  {
+    "id": "landmark-048",
+    "genre": "landmark",
+    "text": "京都の{平等院鳳凰堂|びょうどういんほうおうどう}の2羽の{鳳凰|ほうおう}の{像|ぞう}。北は4センチ高く、南は10センチはばが広い。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R1-00389.html",
+      "title": "鳳凰",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "建物の北側の鳳凰は南側の鳳凰よりも高さが4センチ高く、南側の鳳凰は北側の鳳凰よりも幅が10センチ広くなっています"
+    }
+  },
+  {
+    "id": "landmark-049",
+    "genre": "landmark",
+    "text": "{大阪|おおさか}の{通天閣|つうてんかく}を{設計|せっけい}した{内藤多仲|ないとうたちゅう}は、2年後に東京タワーも作った。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R4-00629.html",
+      "title": "通天閣",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "設計者は、この2年後に東京タワーを建設することとなる内藤多仲でした"
+    }
+  },
+  {
+    "id": "landmark-050",
+    "genre": "landmark",
+    "text": "{通天閣|つうてんかく}には長さ60mのすべり台があり、わずか10秒で地下までおりる。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R4-00629.html",
+      "title": "通天閣",
+      "publisher": "観光庁 地域観光資源の多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "全長60mのリュージュに似たアトラクション「タワースライダー」の入り口もあります；この滑り台に乗れば、2階からエレベーターの周りを螺旋状に下り、わずか10秒で地下に帰って来ることができます"
+    }
+  }
+]
