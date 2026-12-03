@@ -455,11 +455,23 @@ async function share() {
   } catch { /* キャンセルされたときは何もしない */ }
 }
 
+// 研究マシンが止まる位置：画面のまんなか（マシンが画面より高いときは上が少し見えるところ）。
+// 大きい画面で、さいしょからまんなかより上にあるときは、その位置で止める（下にずれないように）
+function placeMachine() {
+  const m = document.querySelector(".machine");
+  const hold = m.parentElement.getBoundingClientRect().top + window.scrollY;
+  const center = Math.round((window.innerHeight - m.offsetHeight) / 2);
+  const top = Math.max(8, Math.min(center, Math.round(hold)));
+  document.documentElement.style.setProperty("--machine-top", `${top}px`);
+}
+
 async function init() {
   $("motion-toggle").addEventListener("click", toggleMotion);
   applyMotionUI();
   document.body.append($("smoke")); // ゆれる .page の外に出す（画面いっぱいに出すため）
   $("lever").addEventListener("click", pull);
+  placeMachine();
+  window.addEventListener("resize", placeMachine);
   $("again").addEventListener("click", () => { window.scrollTo({ top: 0, behavior: reduceMotion() ? "auto" : "smooth" }); pull(); });
   $("share").addEventListener("click", share);
   for (let i = 0; i < 3; i++) fillReel($(`reel${i}`), randomIcons(1));
