@@ -230,3 +230,18 @@ test("雑学wiki：さがすページで見つかり、出典元いちらんが�
   assert.deepEqual(errors, []);
   await ctx.close();
 });
+
+test("スクロールが研究マシンの近くで止まると、マシンが画面のまんなかにピタっと止まる。いちばん上にはもどれる", async () => {
+  const { ctx, page } = await phone({ viewport: { width: 390, height: 844 } });
+  const offCenter = () => page.evaluate(() => {
+    const r = document.querySelector(".machine").getBoundingClientRect();
+    return Math.abs(r.top + r.height / 2 - innerHeight / 2);
+  });
+  await page.evaluate(() => scrollTo(0, 120));
+  await page.waitForTimeout(600);
+  assert.ok((await offCenter()) <= 2, `まんなかから ${await offCenter()}px ずれています`);
+  await page.evaluate(() => scrollTo(0, 5));
+  await page.waitForTimeout(600);
+  assert.equal(await page.evaluate(() => scrollY), 0);
+  await ctx.close();
+});
