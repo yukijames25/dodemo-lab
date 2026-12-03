@@ -471,19 +471,23 @@ function placeMachine() {
 // 下にスクロールしてマシンが止まる位置をこえたら、その位置にもどして、しばらく（指やホイールが落ち着くまで）
 // スクロールを受けつけない。もう一回スクロールすれば、その先へ進める。上へもどると、また止まるようになる。
 let stopY = 0, lastY = 0, armed = true, lockedUntil = 0, lastInput = 0;
-const LOCK_MIN = 1000, LOCK_QUIET = 350, LOCK_MAX = 2200;
-const blockInput = (e) => { if (document.documentElement.classList.contains("scroll-stop")) { lastInput = performance.now(); e.preventDefault(); } };
+// 止まる時間：最低 0.8 秒。指やホイールの勢いが落ち着くまで待つが、1.3 秒でかならず放す
+const LOCK_MIN = 800, LOCK_QUIET = 200, LOCK_MAX = 1300;
+const blockInput = (e) => { lastInput = performance.now(); e.preventDefault(); };
 function stopScroll() {
   const html = document.documentElement;
   const start = performance.now();
   armed = false;
   lastInput = start;
   html.classList.add("scroll-stop"); // overflow:hidden で、スマホの慣性スクロールも止める
+  // 入力を止める見はりは、止まっているあいだだけつける（ふだんからつけると、スマホのスクロールが重くなる）
+  for (const ev of ["wheel", "touchmove"]) window.addEventListener(ev, blockInput, { passive: false });
   window.scrollTo(0, stopY);
   const release = () => {
     const now = performance.now();
-    if (now - start < LOCK_MIN || (now - lastInput < LOCK_QUIET && now - start < LOCK_MAX)) { setTimeout(release, 60); return; }
+    if (now - lastInput < LOCK_QUIET && now - start < LOCK_MAX) { setTimeout(release, 50); return; }
     html.classList.remove("scroll-stop");
+    for (const ev of ["wheel", "touchmove"]) window.removeEventListener(ev, blockInput);
   };
   setTimeout(release, LOCK_MIN);
 }
@@ -506,8 +510,12 @@ async function init() {
   lastY = window.scrollY;
   if (lastY > stopY) armed = false; // とちゅうから開いたときは止めない
   window.addEventListener("scroll", onScroll, { passive: true });
-  for (const ev of ["wheel", "touchmove"]) window.addEventListener(ev, blockInput, { passive: false });
-  $("again").addEventListener("click", () => { window.scrollTo({ top: 0, behavior: reduceMotion() ? "auto" : "smooth" }); pull(); });
+  // もういっかい：研究マシンが画面のまんなかに来る位置へもどってから、レバーをひく
+  $("again").addEventListener("click", () => {
+    skipStop();
+    window.scrollTo({ top: stopY, behavior: reduceMotion() ? "auto" : "smooth" });
+    pull();
+  });
   $("share").addEventListener("click", share);
   for (let i = 0; i < 3; i++) fillReel($(`reel${i}`), randomIcons(1));
   try {

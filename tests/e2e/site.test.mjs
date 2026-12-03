@@ -250,3 +250,16 @@ test("下にスクロールすると、研究マシンが画面のまんなか�
     await ctx.close();
   }
 });
+
+test("「もういっかい！」をおすと、研究マシンが画面のまんなかに来る位置へもどる", async () => {
+  const { ctx, page } = await phone({ viewport: { width: 390, height: 844 }, reducedMotion: "reduce" });
+  await pull(page);
+  await page.click("#again");
+  await page.waitForTimeout(300);
+  const off = await page.evaluate(() => {
+    const r = document.querySelector(".machine").getBoundingClientRect();
+    return Math.round(r.top + r.height / 2 - innerHeight / 2);
+  });
+  assert.ok(Math.abs(off) <= 2, `まんなかから ${off}px ずれています`);
+  await ctx.close();
+});
