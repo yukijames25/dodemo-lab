@@ -1,0 +1,602 @@
+[
+  {
+    "id": "sea-001",
+    "genre": "sea",
+    "text": "アカウミガメが140mより深くもぐると、{心臓|しんぞう}は1分間に2回しか動かない。",
+    "source": {
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2024/files/20240306-1_summary.pdf",
+      "title": "潜水中のウミガメの心拍数は2回/分まで低下する（研究成果要約）",
+      "publisher": "東京大学大気海洋研究所",
+      "checked": "2026-12-03",
+      "quote": "特に 140 m より深く潜ったときは 1 分間に 2 回まで低下すること"
+    }
+  },
+  {
+    "id": "sea-002",
+    "genre": "sea",
+    "text": "アオウミガメが、海の中で同じペースのまま{最大|さいだい}76回もクルクル回りつづけた{記録|きろく}がある。",
+    "source": {
+      "url": "https://www.aori.u-tokyo.ac.jp/research/topics/2021/files/topics_20210318.pdf",
+      "title": "クルクルまわる海洋動物（研究トピックス）",
+      "publisher": "東京大学大気海洋研究所",
+      "checked": "2026-12-03",
+      "quote": "機械のように一定の周期で最大76回転"
+    }
+  },
+  {
+    "id": "sea-003",
+    "genre": "sea",
+    "text": "{深海|しんかい}には、ヤドカリの「家」になる貝がらを自分で作るイソギンチャクがいる。",
+    "source": {
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2025/20251022.html",
+      "title": "[新種発見] ヤドカリの「宿」を作る“淡い桃色”のイソギンチャク",
+      "publisher": "東京大学大気海洋研究所",
+      "checked": "2026-12-03",
+      "quote": "自身の分泌物でヤドカリの「宿」を作るイソギンチャクを採集しました"
+    }
+  },
+  {
+    "id": "sea-004",
+    "genre": "sea",
+    "text": "キングペンギンにカメラをつけてみたら、魚にほとんど気づかれずに近づいて、つぎつぎつかまえていた。",
+    "source": {
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2025/20250528.html",
+      "title": "ペンギンが暗い海で魚を捕まえる世界初の映像",
+      "publisher": "東京大学大気海洋研究所",
+      "checked": "2026-12-03",
+      "quote": "キングペンギンは餌の魚にほとんど気づかれることなく近づき、とても高い成功率で次々と魚を捕まえていることが判明しました"
+    }
+  },
+  {
+    "id": "sea-005",
+    "genre": "sea",
+    "text": "エゾハリイカのオスは、{求愛|きゅうあい}のときにイカすみで{背景|はいけい}を暗くして、明るい体の色を目立たせる。",
+    "source": {
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2024/20240202.html",
+      "title": "イカ墨の暗幕で求愛の舞台を作る",
+      "publisher": "東京大学大気海洋研究所",
+      "checked": "2026-12-03",
+      "quote": "イカ墨で背景を暗く単調にすることにより、明るい体色の求愛ディスプレイを際立たせる効果があると考えられます"
+    }
+  },
+  {
+    "id": "sea-006",
+    "genre": "sea",
+    "text": "ザトウクジラが、{漁船|ぎょせん}のまわりで「ひろい食い」をしていたことがわかった。",
+    "source": {
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2023/20231201-1.html",
+      "title": "ザトウクジラが漁船周りで拾い食い⁉",
+      "publisher": "東京大学大気海洋研究所",
+      "checked": "2026-12-03",
+      "quote": "ザトウクジラが漁船周りで拾い食いをしていたことを発見しました"
+    }
+  },
+  {
+    "id": "sea-007",
+    "genre": "sea",
+    "text": "{世界|せかい}でいちばん大きな{海鳥|うみどり}「ワタリアホウドリ」は、{飛|と}び{立|た}つとき、{行|い}き{先|さき}に{関係|かんけい}なく、いったん{風上|かざかみ}を{向|む}く。",
+    "source": {
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2023/20231011.html",
+      "title": "荒波と暴風の中で飛び立つアホウドリ",
+      "publisher": "東京大学大気海洋研究所",
+      "checked": "2026-12-03",
+      "quote": "ワタリアホウドリ（ Diomedea exulans ： 注1 ）という世界最大の飛翔性海鳥が海面から飛び立つ際には目的地の方向に関わらず一度風上を向くこと"
+    }
+  },
+  {
+    "id": "sea-008",
+    "genre": "sea",
+    "text": "トラザメの{卵|たまご}のからは、「{人魚|にんぎょ}のさいふ」とよばれている。",
+    "source": {
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2023/20230605.html",
+      "title": "「人魚の財布」の作り方：その最初の1ページ",
+      "publisher": "東京大学大気海洋研究所",
+      "checked": "2026-12-03",
+      "quote": "トラザメ（ Scyliorhinus torazame ）とその卵殻（人魚の財布）"
+    }
+  },
+  {
+    "id": "sea-009",
+    "genre": "sea",
+    "text": "クロホシイシモチのお父さんは口の中で{卵|たまご}を育てる。そのあいだ下あごが白くなって、卵を見えにくくする。",
+    "source": {
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2024/20241216.html",
+      "title": "父親は顎の色を変えて口内の卵を隠して育てる",
+      "publisher": "東京大学大気海洋研究所",
+      "checked": "2026-12-03",
+      "quote": "父親が口の中で卵を育てるクロホシイシモチの下顎が、保育をする時期のオスのみで、卵が隠れるように白くなることを発見しました"
+    }
+  },
+  {
+    "id": "sea-010",
+    "genre": "sea",
+    "text": "ヤリイカのオスには大きいタイプと小さいタイプがいて、どちらになるかは{誕生日|たんじょうび}で決まる。",
+    "source": {
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2024/20240424.html",
+      "title": "イカの生き方は誕生日で決まる",
+      "publisher": "東京大学大気海洋研究所",
+      "checked": "2026-12-03",
+      "quote": "大型のペア雄と、ペアに割り込み繁殖する小型のスニーカー雄、という異なる繁殖戦術をとる2種類の雄がいます。各雄がどちらの戦術をとるかは、誕生日（孵化日）によって決まる"
+    }
+  },
+  {
+    "id": "sea-011",
+    "genre": "sea",
+    "text": "マリアナ{海溝|かいこう}の水深8178mで、泳ぐ魚がカメラにうつったことがある。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/press_release/archive/2017/20170824.pdf",
+      "title": "マリアナ海溝の水深8,178mにおいて魚類の撮影に成功（プレスリリース 2017年8月24日）",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-03",
+      "quote": "マリアナ海溝の水深8,178mで遊泳する魚類"
+    }
+  },
+  {
+    "id": "sea-012",
+    "genre": "sea",
+    "text": "{深海|しんかい}には「ダイダラボッチ」という名前の、大きなヨコエビがいる。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/about/press_release/archive/2017/20170824.pdf",
+      "title": "マリアナ海溝の水深8,178mにおいて魚類の撮影に成功（プレスリリース 2017年8月24日）",
+      "publisher": "JAMSTEC（海洋研究開発機構）",
+      "checked": "2026-12-03",
+      "quote": "大型のヨコエビであるダイダラボッチも現れました"
+    }
+  },
+  {
+    "id": "sea-013",
+    "genre": "sea",
+    "text": "ホッキョククジラは、200年{以上|いじょう}生きると考えられている。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/bowhead.html",
+      "title": "What is the longest-lived marine mammal?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "this colossal year-round Arctic dweller may live 200-plus years"
+    }
+  },
+  {
+    "id": "sea-014",
+    "genre": "sea",
+    "text": "アカマンボウは、体じゅうに温かい血をめぐらせる、ただ1つの魚として知られている。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/cold-blooded.html",
+      "title": "Are all fish cold-blooded?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "The opah is the only known fully warm-blooded fish that circulates heated blood throughout its body"
+    }
+  },
+  {
+    "id": "sea-015",
+    "genre": "sea",
+    "text": "グレートバリアリーフは{宇宙|うちゅう}からも見えるほど大きい。{約|やく}3000のサンゴ{礁|しょう}が集まってできている。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/gbrlargeststructure.html",
+      "title": "What is the Great Barrier Reef?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "The reef, which is large enough to be visible from space, is made up of nearly 3,000 individual reefs"
+    }
+  },
+  {
+    "id": "sea-016",
+    "genre": "sea",
+    "text": "カイロウドウケツというカイメンの中で、一生をすごす{甲殻類|こうかくるい}（エビやカニのなかま）がいる。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/glass-sponge.html",
+      "title": "What is a glass sponge?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "this sponge builds its skeleton in a way that entraps a certain species of crustacean inside for life"
+    }
+  },
+  {
+    "id": "sea-017",
+    "genre": "sea",
+    "text": "アオウミガメの{英語|えいご}名「グリーンタートル」は、緑っぽい{脂肪|しぼう}の色からついた名前。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/green-turtle.html",
+      "title": "What makes the green turtle...green?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "The name of the green sea turtle is derived from the reptile's greenish-colored fat"
+    }
+  },
+  {
+    "id": "sea-018",
+    "genre": "sea",
+    "text": "ニシオンデンザメは、少なくとも250年は生きると考えられている。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/greenland-shark.html",
+      "title": "How long do Greenland sharks live?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "Scientists estimate the Greenland shark lives at least 250 years"
+    }
+  },
+  {
+    "id": "sea-019",
+    "genre": "sea",
+    "text": "カブトガニは、カニよりもクモやサソリに近いなかま。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/horseshoe-crab.html",
+      "title": "Are horseshoe crabs really crabs?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "Horseshoe crabs are \"living fossils\" more closely related to spiders and scorpions than they are to crabs"
+    }
+  },
+  {
+    "id": "sea-020",
+    "genre": "sea",
+    "text": "クラゲの体は{約|やく}95%が水。{脳|のう}も血も{心臓|しんぞう}もない。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+      "title": "What are jellyfish made of?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "This is because jellyfish are about 95 percent water. Lacking brains, blood, or even hearts"
+    }
+  },
+  {
+    "id": "sea-021",
+    "genre": "sea",
+    "text": "オサガメのこうらはかたくない。ゴムのような皮ふでおおわれている。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/leatherback.html",
+      "title": "What is the largest sea turtle?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "by its lack of a hard shell or scales. Instead, leatherbacks are covered with a firm, rubbery skin"
+    }
+  },
+  {
+    "id": "sea-022",
+    "genre": "sea",
+    "text": "{深海|しんかい}にふる「マリンスノー」には、海の{底|そこ}に着くまで何週間もかかるものがある。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/marinesnow.html",
+      "title": "What is marine snow?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "Some flakes fall for weeks before finally reaching the ocean floor"
+    }
+  },
+  {
+    "id": "sea-023",
+    "genre": "sea",
+    "text": "オウムガイににた生き物は、{約|やく}5{億|おく}年前から海にいる。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/nautilus.html",
+      "title": "What is a nautilus?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "animals similar to the chambered nautilus have existed for about 500 million years"
+    }
+  },
+  {
+    "id": "sea-024",
+    "genre": "sea",
+    "text": "一生のうち75%もの時間を、水の中ですごすペンギンもいる。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/penguinsfly.html",
+      "title": "Can penguins fly?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "Some penguins spend up to 75 percent of their lives in the water"
+    }
+  },
+  {
+    "id": "sea-025",
+    "genre": "sea",
+    "text": "プランクトンとは、海の流れにさからって泳げず、ただよってくらす生き物のこと。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/plankton.html",
+      "title": "What are plankton?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "An organism is considered plankton if it is carried by tides and currents, and cannot swim well enough to move against these forces"
+    }
+  },
+  {
+    "id": "sea-026",
+    "genre": "sea",
+    "text": "ヒマワリヒトデは、1万5000本の小さな足を使って、1分間に1mも進む。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/starfish.html",
+      "title": "Are starfish really fish?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "Adult sunflower sea stars can move at the astonishing speed of one meter per minute using 15,000 tube feet"
+    }
+  },
+  {
+    "id": "sea-027",
+    "genre": "sea",
+    "text": "コウモリダコの目は、体の大きさとくらべると、動物の中でいちばん大きい。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/vampire-squid-fish.html",
+      "title": "What are the vampire squid and the vampire fish?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "proportionally the largest in the animal kingdom"
+    }
+  },
+  {
+    "id": "sea-028",
+    "genre": "sea",
+    "text": "ノウサンゴは{脳|のう}みたいな形だけど、脳はない。900年も生きることがある。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/brain-coral.html",
+      "title": "What are brain corals?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "do not have brains, but they can grow six feet tall and live for up to 900 years"
+    }
+  },
+  {
+    "id": "sea-029",
+    "genre": "sea",
+    "text": "岩にくっつくフジツボは、カニやエビのなかま。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/facts/barnacles.html",
+      "title": "What are barnacles?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "sticky little crustaceans related to crabs, lobsters, and shrimps"
+    }
+  },
+  {
+    "id": "sea-030",
+    "genre": "sea",
+    "text": "ヒトデには{心臓|しんぞう}がない。そのかわりに、海水を体の中にめぐらせている。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html",
+      "title": "Heartless or hopelessly romantic?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "Sea stars have no hearts, and instead circulate nutrient-filled seawater through their bodies"
+    }
+  },
+  {
+    "id": "sea-031",
+    "genre": "sea",
+    "text": "ヒトデの中には、うでが40本もあるものがいる。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html",
+      "title": "Heartless or hopelessly romantic?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "some species can have up to 10, 20, and even 40 arms"
+    }
+  },
+  {
+    "id": "sea-032",
+    "genre": "sea",
+    "text": "タコは8本のうでの1本1本に{脳|のう}があって、ぜんぶで9つ。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html",
+      "title": "Heartless or hopelessly romantic?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "each of their eight arms has its own brain , meaning they have nine in total"
+    }
+  },
+  {
+    "id": "sea-033",
+    "genre": "sea",
+    "text": "ヌタウナギには、{心臓|しんぞう}が4つある。",
+    "source": {
+      "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html",
+      "title": "Heartless or hopelessly romantic?",
+      "publisher": "NOAA National Ocean Service",
+      "checked": "2026-12-03",
+      "quote": "The humble hagfish tops the list with four hearts"
+    }
+  },
+  {
+    "id": "sea-034",
+    "genre": "sea",
+    "text": "シャチは、イルカのなかまでいちばん大きい。",
+    "source": {
+      "url": "https://www.fisheries.noaa.gov/feature-story/11-cool-facts-about-whales-dolphins-and-porpoises",
+      "title": "11 Cool Facts About Whales, Dolphins, and Porpoises",
+      "publisher": "NOAA Fisheries",
+      "checked": "2026-12-03",
+      "quote": "they are the largest member of the Delphinidae, or dolphin family"
+    }
+  },
+  {
+    "id": "sea-035",
+    "genre": "sea",
+    "text": "シロナガスクジラの{心臓|しんぞう}は、{乳牛|にゅうぎゅう}1頭分くらいの重さがある。",
+    "source": {
+      "url": "https://www.fisheries.noaa.gov/feature-story/11-cool-facts-about-whales-dolphins-and-porpoises",
+      "title": "11 Cool Facts About Whales, Dolphins, and Porpoises",
+      "publisher": "NOAA Fisheries",
+      "checked": "2026-12-03",
+      "quote": "The heart of a blue whale weighs more than 1,000 pounds, the weight of an average dairy cow"
+    }
+  },
+  {
+    "id": "sea-036",
+    "genre": "sea",
+    "text": "イシイルカの歯は、お米つぶくらいの大きさ。",
+    "source": {
+      "url": "https://www.fisheries.noaa.gov/feature-story/11-cool-facts-about-whales-dolphins-and-porpoises",
+      "title": "11 Cool Facts About Whales, Dolphins, and Porpoises",
+      "publisher": "NOAA Fisheries",
+      "checked": "2026-12-03",
+      "quote": "very small, spade-shaped teeth (about the size of a piece of grain or rice)"
+    }
+  },
+  {
+    "id": "sea-037",
+    "genre": "sea",
+    "text": "イルカは魚をかまずに、頭から丸のみする。",
+    "source": {
+      "url": "https://www.fisheries.noaa.gov/feature-story/11-cool-facts-about-whales-dolphins-and-porpoises",
+      "title": "11 Cool Facts About Whales, Dolphins, and Porpoises",
+      "publisher": "NOAA Fisheries",
+      "checked": "2026-12-03",
+      "quote": "then swallow the fish whole—head first"
+    }
+  },
+  {
+    "id": "sea-038",
+    "genre": "sea",
+    "text": "イルカやクジラは、{脳|のう}の半分ずつを休ませて{眠|ねむ}る。",
+    "source": {
+      "url": "https://www.fisheries.noaa.gov/feature-story/11-cool-facts-about-whales-dolphins-and-porpoises",
+      "title": "11 Cool Facts About Whales, Dolphins, and Porpoises",
+      "publisher": "NOAA Fisheries",
+      "checked": "2026-12-03",
+      "quote": "they only rest half of their brain while the other half stays awake to breathe"
+    }
+  },
+  {
+    "id": "sea-039",
+    "genre": "sea",
+    "text": "イルカの中には、{海綿|かいめん}をくちばしにかぶせて、海の{底|そこ}でえさをさがすものがいる。",
+    "source": {
+      "url": "https://www.fisheries.noaa.gov/feature-story/11-cool-facts-about-whales-dolphins-and-porpoises",
+      "title": "11 Cool Facts About Whales, Dolphins, and Porpoises",
+      "publisher": "NOAA Fisheries",
+      "checked": "2026-12-03",
+      "quote": "These dolphins tear basket sponges from the seabed and wear them over their beaks for protection while foraging along the seafloor"
+    }
+  },
+  {
+    "id": "sea-040",
+    "genre": "sea",
+    "text": "オキゴンドウは{英語|えいご}で「ニセのシャチ」。見た目ではなく、頭の{骨|ほね}の形がシャチににているから。",
+    "source": {
+      "url": "https://www.fisheries.noaa.gov/feature-story/11-cool-facts-about-whales-dolphins-and-porpoises",
+      "title": "11 Cool Facts About Whales, Dolphins, and Porpoises",
+      "publisher": "NOAA Fisheries",
+      "checked": "2026-12-03",
+      "quote": "False killer whales are so named because the shape of their skulls, not their external appearance, is similar to that of killer whales"
+    }
+  },
+  {
+    "id": "sea-041",
+    "genre": "sea",
+    "text": "ジンベエザメの名前は、体のもようが「じんべえ{羽織|ばおり}」という服ににていることから。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/48.html",
+      "title": "ジンベエザメ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-03",
+      "quote": "その模様が甚兵衛羽織（じんべえばおり）に似ていることから、この名前がつきました"
+    }
+  },
+  {
+    "id": "sea-042",
+    "genre": "sea",
+    "text": "ジンベエザメの口には、とても小さな歯が{約|やく}8000本ならんでいる。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/48.html",
+      "title": "ジンベエザメ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-03",
+      "quote": "とても小さな歯が口の上下あわせて約8,000本並んでいます"
+    }
+  },
+  {
+    "id": "sea-043",
+    "genre": "sea",
+    "text": "テングハギの頭のツノは、何のためにあるのか、まだわかっていない。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/37.html",
+      "title": "テングハギ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-03",
+      "quote": "ツノの役割はわかっていません"
+    }
+  },
+  {
+    "id": "sea-044",
+    "genre": "sea",
+    "text": "タカアシガニのオスは、はさみのある足を広げると3m{以上|いじょう}。世界でいちばん大きなカニ。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/94.html",
+      "title": "タカアシガニ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-03",
+      "quote": "オスはハサミ脚を広げると3m以上にもなる世界最大のカニです"
+    }
+  },
+  {
+    "id": "sea-045",
+    "genre": "sea",
+    "text": "ベニクラゲは、弱ると「ポリプ」という{姿|すがた}に{若返|わかがえ}って、そこからまたクラゲが生まれる。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/107.html",
+      "title": "ベニクラゲ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-03",
+      "quote": "衰弱した後、“ポリプ”と呼ばれる状態に“若返り”し、“ポリプ”から再びベニクラゲが生まれます"
+    }
+  },
+  {
+    "id": "sea-046",
+    "genre": "sea",
+    "text": "「クリオネ」は、貝がらを持たない貝のなかま。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/165.html",
+      "title": "ハダカカメガイ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-03",
+      "quote": "貝殻を持たない貝の仲間で、一般に「クリオネ」と呼ばれることが多い"
+    }
+  },
+  {
+    "id": "sea-047",
+    "genre": "sea",
+    "text": "ホウボウは、むなびれの一部を足のように使って海の{底|そこ}を歩く。その「足」で味もわかる。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/78.html",
+      "title": "ホウボウ | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-03",
+      "quote": "胸ビレの一部が変化した3対の胸鰭遊離条（むなびれゆうりじょう）で、歩くように移動します。胸鰭遊離条は味を見分けることができ"
+    }
+  },
+  {
+    "id": "sea-048",
+    "genre": "sea",
+    "text": "ジェンツーペンギンは、ペアが出会うと「おじぎ」のようなあいさつをする。",
+    "source": {
+      "url": "https://www.kaiyukan.com/connect/encyclopedia/31.html",
+      "title": "ジェンツーペンギン | 生きもの図鑑 | 海遊館",
+      "publisher": "海遊館",
+      "checked": "2026-12-03",
+      "quote": "ペアが出会うと\"おじき\"のような挨拶を交わします"
+    }
+  },
+  {
+    "id": "sea-049",
+    "genre": "sea",
+    "text": "ミナミイワトビペンギンは、両足をそろえてピョンピョン{跳|と}ぶ。ひととびで2mになることもある。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/kasai/encyclopedia/southern-rockhopper-penguin/index.html",
+      "title": "ミナミイワトビペンギン | 葛西臨海水族園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "イワトビペンギンは両足をそろえてピョンピョンと飛び跳ねます。岩から岩へとび移りながら移動し、ひととびが２ｍになることもあります"
+    }
+  },
+  {
+    "id": "sea-050",
+    "genre": "sea",
+    "text": "クロマグロの{背|せ}びれの1つは、{背中|せなか}の「ポケット」にきれいにしまえる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/kasai/encyclopedia/pacific-bluefin-tuna/index.html",
+      "title": "クロマグロ | 葛西臨海水族園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "第一背びれは、背中側のポケットにきれいにしまうことができる"
+    }
+  }
+]

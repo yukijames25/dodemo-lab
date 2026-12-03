@@ -1,0 +1,542 @@
+[
+  {
+    "id": "money-001",
+    "genre": "money",
+    "text": "お{札|さつ}1{枚|まい}の重さは{約|やく}1グラム。あつさは{約|やく}0.1ミリ。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c15.htm",
+      "title": "教えて！にちぎん お札はどのくらいの大きさですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "重さは、1,000枚で約1キログラム（1枚で約1グラム）"
+    }
+  },
+  {
+    "id": "money-002",
+    "genre": "money",
+    "text": "お{札|さつ}のたての長さは、1万円も千円もみんな76ミリ。横の長さだけがちがう。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c15.htm",
+      "title": "教えて！にちぎん お札はどのくらいの大きさですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "一万円券 76ミリ 160ミリ 五千円券 76ミリ 156ミリ 二千円券 76ミリ 154ミリ 千円券 76ミリ 150ミリ"
+    }
+  },
+  {
+    "id": "money-003",
+    "genre": "money",
+    "text": "1万円{札|さつ}の{寿命|じゅみょう}は4〜5年くらい。千円{札|さつ}はおつりでよく使われるので1〜2年くらい。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c10.htm",
+      "title": "教えて！にちぎん お札の寿命はどれくらいですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "つり銭などでやり取りされることが多く、傷みやすいこともあって、1〜2年程度となっています"
+    }
+  },
+  {
+    "id": "money-004",
+    "genre": "money",
+    "text": "古くなったお{札|さつ}は細かく切られ、トイレットペーパーなどに生まれかわる。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c10.htm",
+      "title": "教えて！にちぎん お札の寿命はどれくらいですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "裁断屑については、現在、トイレットペーパーなどにリサイクルされています"
+    }
+  },
+  {
+    "id": "money-005",
+    "genre": "money",
+    "text": "お{札|さつ}の「めだま」のようなマークは、「日」という字の古い書き方。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c13.htm",
+      "title": "教えて！にちぎん お札に押されている印鑑は誰のものですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "「日」という漢字の古代書体の一種で、日本銀行の行章（マーク）です"
+    }
+  },
+  {
+    "id": "money-006",
+    "genre": "money",
+    "text": "お{札|さつ}の番号には、アルファベットのIとOは使わない。数字の1と0にまちがえやすいから。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c14.htm",
+      "title": "教えて！にちぎん お札に印刷されているアルファベットと数字は何ですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "I（アイ）とO（オー）は数字の1、0に間違いやすいため、これらを除く24文字が使われています"
+    }
+  },
+  {
+    "id": "money-007",
+    "genre": "money",
+    "text": "新しいお{札|さつ}の番号は、2985{億|おく}9840万{枚|まい}分を使うと一回りする。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c14.htm",
+      "title": "教えて！にちぎん お札に印刷されているアルファベットと数字は何ですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "記番号は2,985億 9,840万枚で一巡します"
+    }
+  },
+  {
+    "id": "money-008",
+    "genre": "money",
+    "text": "{明治|めいじ}時代から、日本の{硬貨|こうか}はみんな丸い。角がないので、すりへりにくいから。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c20.htm",
+      "title": "教えて！にちぎん 貨幣はなぜ丸いのですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "明治時代以降、貨幣(硬貨)は全て円形となっています。これは、明治政府が、(1)四角形に比べ使用するときに便利、(2)角がないので摩損が少ない"
+    }
+  },
+  {
+    "id": "money-009",
+    "genre": "money",
+    "text": "{硬貨|こうか}は、{年号|ねんごう}が書いてある方が「うら」。その反対が「表」。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c20.htm",
+      "title": "教えて！にちぎん 貨幣はなぜ丸いのですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "「年銘(年号)のある方が裏」で、「その反対が表」"
+    }
+  },
+  {
+    "id": "money-010",
+    "genre": "money",
+    "text": "{硬貨|こうか}は1{種類|しゅるい}につき20{枚|まい}までなら、お店は受け取りをことわれない。",
+    "source": {
+      "url": "https://www.mint.go.jp/faq-list/faq_coin",
+      "title": "貨幣Q&A",
+      "publisher": "造幣局",
+      "checked": "2026-12-03",
+      "quote": "１貨種につき２０枚までは貨幣により支払いがなされても、この受取りを拒否することはできない"
+    }
+  },
+  {
+    "id": "money-011",
+    "genre": "money",
+    "text": "お{札|さつ}に書かれた円のローマ字は、1885年の{最初|さいしょ}から「YEN」。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c25.htm",
+      "title": "教えて！にちぎん 円のローマ字表記が「YEN」となっているのはなぜですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "1885年（明治18年）の発行開始以来、円のローマ字表記はすべて「YEN」となっています"
+    }
+  },
+  {
+    "id": "money-012",
+    "genre": "money",
+    "text": "1円玉の重さはちょうど1グラム。{直径|ちょっけい}はちょうど2センチ。",
+    "source": {
+      "url": "https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm",
+      "title": "通常貨幣一覧",
+      "publisher": "財務省",
+      "checked": "2026-12-03",
+      "quote": "一円アルミニウム貨幣 昭和30年～ <表>若木 <裏>1 20.0mm 1.00g"
+    }
+  },
+  {
+    "id": "money-013",
+    "genre": "money",
+    "text": "今の500円玉の重さは7.1グラム。",
+    "source": {
+      "url": "https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm",
+      "title": "通常貨幣一覧",
+      "publisher": "財務省",
+      "checked": "2026-12-03",
+      "quote": "五百円バイカラー・クラッド貨幣 令和3年～ <表>桐 <裏>竹、橘、500 26.5mm 7.10g"
+    }
+  },
+  {
+    "id": "money-014",
+    "genre": "money",
+    "text": "10円玉（23.5ミリ）は、100円玉（22.6ミリ）より大きい。",
+    "source": {
+      "url": "https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm",
+      "title": "通常貨幣一覧",
+      "publisher": "財務省",
+      "checked": "2026-12-03",
+      "quote": "百円白銅貨幣 昭和42年～ <表>桜花 <裏>100 22.6mm 4.80g 五十円白銅貨幣 昭和42年～ <表>菊花 <裏>50 21.0mm 4.00g 十円青銅貨幣 昭和34年～ <表>平等院鳳凰堂、唐草 <裏>常盤木、10 23.5mm"
+    }
+  },
+  {
+    "id": "money-015",
+    "genre": "money",
+    "text": "100円玉には{桜|さくら}の花、50円玉には{菊|きく}の花がえがかれている。",
+    "source": {
+      "url": "https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm",
+      "title": "通常貨幣一覧",
+      "publisher": "財務省",
+      "checked": "2026-12-03",
+      "quote": "百円白銅貨幣 昭和42年～ <表>桜花 <裏>100 22.6mm 4.80g 五十円白銅貨幣 昭和42年～ <表>菊花"
+    }
+  },
+  {
+    "id": "money-016",
+    "genre": "money",
+    "text": "1円玉の木には、名前がない。{造幣局|ぞうへいきょく}は「{若木|わかぎ}」とよんでいる。",
+    "source": {
+      "url": "https://www.mint.go.jp/faq-list/faq_coin",
+      "title": "貨幣Q&A",
+      "publisher": "造幣局",
+      "checked": "2026-12-03",
+      "quote": "具体的な木の名前はありません。造幣局では若木と表現しています。"
+    }
+  },
+  {
+    "id": "money-017",
+    "genre": "money",
+    "text": "1951〜1958年に作られた10円玉には、ふちにギザギザがある。",
+    "source": {
+      "url": "https://www.mint.go.jp/faq-list/faq_coin",
+      "title": "貨幣Q&A",
+      "publisher": "造幣局",
+      "checked": "2026-12-03",
+      "quote": "ごくまれにギザのある１０円貨を目にすることがありますが、これは、昭和２６（1951）年から昭和３３（1958）年の間に発行された１０円貨です"
+    }
+  },
+  {
+    "id": "money-018",
+    "genre": "money",
+    "text": "5円玉や50円玉の{穴|あな}には、{材料|ざいりょう}を{節約|せつやく}するという大きな{理由|りゆう}もある。",
+    "source": {
+      "url": "https://www.mint.go.jp/faq-list/faq_coin",
+      "title": "貨幣Q&A",
+      "publisher": "造幣局",
+      "checked": "2026-12-03",
+      "quote": "他に「原材料を節約するため」というのも大きな理由の一つです"
+    }
+  },
+  {
+    "id": "money-019",
+    "genre": "money",
+    "text": "{硬貨|こうか}のギザギザの数は、にせものを{防|ふせ}ぐためにひみつにされている。",
+    "source": {
+      "url": "https://www.mint.go.jp/faq-list/faq_coin",
+      "title": "貨幣Q&A",
+      "publisher": "造幣局",
+      "checked": "2026-12-03",
+      "quote": "貨幣にギザがつけられる理由のひとつとして「偽造防止対策のため」があることから、造幣局ではギザの数について公表していません"
+    }
+  },
+  {
+    "id": "money-020",
+    "genre": "money",
+    "text": "500円玉のななめのギザギザは、たくさん作るコインでは世界{初|はつ}だった。",
+    "source": {
+      "url": "https://www.mint.go.jp/faq-list/faq_coin",
+      "title": "貨幣Q&A",
+      "publisher": "造幣局",
+      "checked": "2026-12-03",
+      "quote": "５００円貨は、大量生産型の貨幣では世界初の斜めギザを施した貨幣となっています"
+    }
+  },
+  {
+    "id": "money-021",
+    "genre": "money",
+    "text": "{造幣局|ぞうへいきょく}で作ったばかりの{硬貨|こうか}は、日本銀行におさめられて、はじめて「お金」になる。",
+    "source": {
+      "url": "https://www.mint.go.jp/faq-list/faq_coin",
+      "title": "貨幣Q&A",
+      "publisher": "造幣局",
+      "checked": "2026-12-03",
+      "quote": "日本銀行に納められた時点で初めて貨幣が発行され、通貨となります"
+    }
+  },
+  {
+    "id": "money-022",
+    "genre": "money",
+    "text": "日本の{硬貨|こうか}に{初|はじ}めて{実在|じつざい}の人がえがかれたのは2010年。{坂本龍馬|さかもとりょうま}だった。",
+    "source": {
+      "url": "https://www.mint.go.jp/faq-list/faq_coin",
+      "title": "貨幣Q&A",
+      "publisher": "造幣局",
+      "checked": "2026-12-03",
+      "quote": "平成２２（2010）年に、地方自治法施行６０周年記念貨幣（高知県分）の千円銀貨幣、５００円バイカラー・クラッド貨幣のデザインとして採用された「坂本龍馬」が、日本で初めて実在の人物がデザインされた貨幣となります"
+    }
+  },
+  {
+    "id": "money-023",
+    "genre": "money",
+    "text": "500円玉の「日本国」「五百円」のまわりには、{髪|かみ}の毛より細い線のもようがある。",
+    "source": {
+      "url": "https://www.mint.go.jp/operations/production/technology/technology_index.html",
+      "title": "貨幣の偽造防止技術",
+      "publisher": "造幣局",
+      "checked": "2026-12-03",
+      "quote": "上下文字部「日本国」「五百円」の周りに扇状に微細な線模様を施しています。 微細線は髪の毛より細く"
+    }
+  },
+  {
+    "id": "money-024",
+    "genre": "money",
+    "text": "お{札|さつ}の{肖像|しょうぞう}にいちばん多く{登場|とうじょう}したのは{聖徳太子|しょうとくたいし}。7{種類|しゅるい}のお{札|さつ}にえがかれた。",
+    "source": {
+      "url": "https://www.npb.go.jp/product_service/intro/faq.html",
+      "title": "お札に関するよくあるご質問",
+      "publisher": "国立印刷局",
+      "checked": "2026-12-03",
+      "quote": "聖徳太子です。以下の7種類のお札に登場しています。"
+    }
+  },
+  {
+    "id": "money-025",
+    "genre": "money",
+    "text": "日本でいちばん大きなお{札|さつ}は1891年の百円{札|さつ}。たて13センチ、横21センチもあった。",
+    "source": {
+      "url": "https://www.npb.go.jp/product_service/intro/faq.html",
+      "title": "お札に関するよくあるご質問",
+      "publisher": "国立印刷局",
+      "checked": "2026-12-03",
+      "quote": "明治24(1891)年11月15日に発行された改造百円券です。大きさは縦130ミリ、横210ミリです"
+    }
+  },
+  {
+    "id": "money-026",
+    "genre": "money",
+    "text": "今の千円{札|さつ}のうらには、{葛飾北斎|かつしかほくさい}の「{富嶽三十六景|ふがくさんじゅうろっけい}」がえがかれている。",
+    "source": {
+      "url": "https://www.npb.go.jp/product_service/intro/faq.html",
+      "title": "お札に関するよくあるご質問",
+      "publisher": "国立印刷局",
+      "checked": "2026-12-03",
+      "quote": "F千円券は神奈川県の東京湾から見た葛飾北斎の「富嶽三十六景」（神奈川沖浪裏）がデザインされています"
+    }
+  },
+  {
+    "id": "money-027",
+    "genre": "money",
+    "text": "お{札|さつ}には、ねずみやにわとりなど8{種類|しゅるい}の動物が{登場|とうじょう}してきた。",
+    "source": {
+      "url": "https://www.npb.go.jp/product_service/intro/faq.html",
+      "title": "お札に関するよくあるご質問",
+      "publisher": "国立印刷局",
+      "checked": "2026-12-03",
+      "quote": "札には、次の8種類の動物が登場しています。 ねずみ ハト いのしし ライオン 馬 鶴（タンチョウ） にわとり キジ"
+    }
+  },
+  {
+    "id": "money-028",
+    "genre": "money",
+    "text": "{破|やぶ}れたお{札|さつ}も、3分の2{以上|いじょう}{残|のこ}っていれば{全額|ぜんがく}と取りかえてもらえる。",
+    "source": {
+      "url": "https://www.npb.go.jp/product_service/intro/faq.html",
+      "title": "お札に関するよくあるご質問",
+      "publisher": "国立印刷局",
+      "checked": "2026-12-03",
+      "quote": "お札全体の3分の2以上残っている場合 - 全額交換"
+    }
+  },
+  {
+    "id": "money-029",
+    "genre": "money",
+    "text": "お{札|さつ}の紙には、昔から和紙に使われてきた「みつまた」という{植物|しょくぶつ}が使われている。",
+    "source": {
+      "url": "https://www.npb.go.jp/product_service/intro/tokutyou.html",
+      "title": "お札の特長",
+      "publisher": "国立印刷局",
+      "checked": "2026-12-03",
+      "quote": "みつまたは、古くから和紙の原料として使われており、明治12(1879)年に初めてお札用紙の原料として採用されてから"
+    }
+  },
+  {
+    "id": "money-030",
+    "genre": "money",
+    "text": "1年に作られるお{札|さつ}{約|やく}30{億|おく}{枚|まい}を{積|つ}み重ねると、{富士山|ふじさん}の{約|やく}80{倍|ばい}の高さになる。",
+    "source": {
+      "url": "https://www.npb.go.jp/product_service/intro/tokutyou.html",
+      "title": "お札の特長",
+      "publisher": "国立印刷局",
+      "checked": "2026-12-03",
+      "quote": "国立印刷局が日本銀行に納入するお札は、現在は年間およそ30億枚です。お札の厚さは約0.1mmなので、30億枚を積み重ねると約300キロメートルとなり、富士山の高さの約80倍もの量になります"
+    }
+  },
+  {
+    "id": "money-031",
+    "genre": "money",
+    "text": "お{札|さつ}をさわるとざらざらするのは、インキを高くもり上げて{印刷|いんさつ}しているから。",
+    "source": {
+      "url": "https://www.npb.go.jp/product_service/intro/tokutyou.html",
+      "title": "お札の特長",
+      "publisher": "国立印刷局",
+      "checked": "2026-12-03",
+      "quote": "インキを高く盛り上げる特殊な印刷方法のため、触るとざらざらした触感があります"
+    }
+  },
+  {
+    "id": "money-032",
+    "genre": "money",
+    "text": "新しいお{札|さつ}のホログラムは、{角度|かくど}を{変|か}えると{肖像|しょうぞう}がくるっと回って見える。",
+    "source": {
+      "url": "https://www.npb.go.jp/product_service/intro/gizoboshi.html",
+      "title": "お札の偽造防止技術",
+      "publisher": "国立印刷局",
+      "checked": "2026-12-03",
+      "quote": "三次元の肖像が回転して見え"
+    }
+  },
+  {
+    "id": "money-033",
+    "genre": "money",
+    "text": "お{札|さつ}には、「NIPPONGINKO」というとても小さな文字が{印刷|いんさつ}されている。",
+    "source": {
+      "url": "https://www.npb.go.jp/product_service/intro/gizoboshi.html",
+      "title": "お札の偽造防止技術",
+      "publisher": "国立印刷局",
+      "checked": "2026-12-03",
+      "quote": "「NIPPONGINKO」というマイクロ文字が印刷されています"
+    }
+  },
+  {
+    "id": "money-034",
+    "genre": "money",
+    "text": "日本で{最初|さいしょ}のお金は{和同開珎|わどうかいちん}だと思われていたが、もっと前に「{富本銭|ふほんせん}」があった。",
+    "source": {
+      "url": "https://www.imes.boj.or.jp/cm/history/historyfaq/index.html",
+      "title": "お金の歴史に関するFAQ",
+      "publisher": "日本銀行金融研究所 貨幣博物館",
+      "checked": "2026-12-03",
+      "quote": "708（和銅元）年発行の「和同開珎」とされていましたが、それより前に「富本銭」がつくられていたことがわかりました"
+    }
+  },
+  {
+    "id": "money-035",
+    "genre": "money",
+    "text": "「円」という{単位|たんい}が生まれたのは1871年。金1.5グラムが1円だった。",
+    "source": {
+      "url": "https://www.imes.boj.or.jp/cm/history/historyfaq/index.html",
+      "title": "お金の歴史に関するFAQ",
+      "publisher": "日本銀行金融研究所 貨幣博物館",
+      "checked": "2026-12-03",
+      "quote": "1871（明治4）年に「新貨条例」を制定し、全国統一の新しい貨幣単位「円」（圓）を導入しました。金1.5g＝１円"
+    }
+  },
+  {
+    "id": "money-036",
+    "genre": "money",
+    "text": "{大判|おおばん}に書かれた「{拾両|じゅうりょう}」は{小判|こばん}10{枚|まい}分ではなく、重さ（165グラム）のこと。",
+    "source": {
+      "url": "https://www.imes.boj.or.jp/cm/history/historyfaq/index.html",
+      "title": "お金の歴史に関するFAQ",
+      "publisher": "日本銀行金融研究所 貨幣博物館",
+      "checked": "2026-12-03",
+      "quote": "大判の表面には「拾両」と墨書されていましたが、これは重さ（165g）を示すもので、小判10枚分という意味ではありません"
+    }
+  },
+  {
+    "id": "money-037",
+    "genre": "money",
+    "text": "日本で一番古い紙のお金は、1600年ごろ{三重県|みえけん}{伊勢|いせ}で使われた「{山田羽書|やまだはがき}」。",
+    "source": {
+      "url": "https://www.imes.boj.or.jp/cm/history/historyfaq/index.html",
+      "title": "お金の歴史に関するFAQ",
+      "publisher": "日本銀行金融研究所 貨幣博物館",
+      "checked": "2026-12-03",
+      "quote": "江戸時代初頭の1600年頃に伊勢山田地方（現在の三重県伊勢市）で流通し始めた「山田羽書」です"
+    }
+  },
+  {
+    "id": "money-038",
+    "genre": "money",
+    "text": "アメリカのお{札|さつ}の紙は、{綿|めん}75%と{麻|あさ}25%でできている。",
+    "source": {
+      "url": "https://www.bep.gov/currency/faqs",
+      "title": "FAQs",
+      "publisher": "Bureau of Engraving and Printing",
+      "checked": "2026-12-03",
+      "quote": "Currency paper is composed of 75 percent cotton and 25 percent linen"
+    }
+  },
+  {
+    "id": "money-039",
+    "genre": "money",
+    "text": "アメリカのお{札|さつ}は、4000回ほど{折|お}り返さないと{破|やぶ}れない。",
+    "source": {
+      "url": "https://www.bep.gov/currency/faqs",
+      "title": "FAQs",
+      "publisher": "Bureau of Engraving and Printing",
+      "checked": "2026-12-03",
+      "quote": "It would take about 4,000 double folds (first forward and then backwards) before a note will tear"
+    }
+  },
+  {
+    "id": "money-040",
+    "genre": "money",
+    "text": "アメリカのお{札|さつ}のうらは、どの{金額|きんがく}でも緑のインクで{印刷|いんさつ}されている。",
+    "source": {
+      "url": "https://www.bep.gov/currency/how-money-is-made",
+      "title": "The Buck Starts Here: How Money is Made",
+      "publisher": "Bureau of Engraving and Printing",
+      "checked": "2026-12-03",
+      "quote": "All notes, regardless of denomination, use green ink on the backs"
+    }
+  },
+  {
+    "id": "money-041",
+    "genre": "money",
+    "text": "アメリカでいちばん高いお{札|さつ}は10万ドル{札|さつ}。ふつうの人が使うためのものではなかった。",
+    "source": {
+      "url": "https://www.uscurrency.gov/currency-facts",
+      "title": "Currency Facts",
+      "publisher": "U.S. Currency Education Program",
+      "checked": "2026-12-03",
+      "quote": "In 1934, the $100,000 Gold Certificate became the highest denomination ever issued. It was never intended for public use."
+    }
+  },
+  {
+    "id": "money-042",
+    "genre": "money",
+    "text": "アメリカの100ドル{札|さつ}の{寿命|じゅみょう}は{約|やく}24年。1ドル{札|さつ}は{約|やく}7年。",
+    "source": {
+      "url": "https://www.federalreserve.gov/faqs/how-long-is-the-life-span-of-us-paper-money.htm",
+      "title": "How long is the lifespan of U.S. paper money?",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "checked": "2026-12-03",
+      "quote": "$1 7.2 years $5 5.8 years $10 5.7 years $20 11.1 years $50 14.9 years $100 24.0 years"
+    }
+  },
+  {
+    "id": "money-043",
+    "genre": "money",
+    "text": "ユーロのお{札|さつ}にえがかれた{橋|はし}は、本当にある{橋|はし}ではない。",
+    "source": {
+      "url": "https://www.ecb.europa.eu/euro/banknotes/current/design/html/index.en.html",
+      "title": "Design elements",
+      "publisher": "European Central Bank",
+      "checked": "2026-12-03",
+      "quote": "do not show any actual existing monuments or bridges"
+    }
+  },
+  {
+    "id": "money-044",
+    "genre": "money",
+    "text": "ユーロの{硬貨|こうか}は、{片面|かためん}が{共通|きょうつう}、もう{片面|かためん}は国ごとにちがうデザイン。",
+    "source": {
+      "url": "https://www.ecb.europa.eu/euro/coins/html/index.en.html",
+      "title": "Coins",
+      "publisher": "European Central Bank",
+      "checked": "2026-12-03",
+      "quote": "The euro coins have a common side and a national side. The national side indicates the issuing country."
+    }
+  },
+  {
+    "id": "money-045",
+    "genre": "money",
+    "text": "イギリスの新しいポリマー{製|せい}のお{札|さつ}は、紙のお{札|さつ}の2.5{倍|ばい}{以上|いじょう}長もちする。",
+    "source": {
+      "url": "https://www.bankofengland.co.uk/explainers/why-are-new-banknotes-made-of-polymer",
+      "title": "Why are new banknotes made of polymer?",
+      "publisher": "Bank of England",
+      "checked": "2026-12-03",
+      "quote": "The new polymer notes last at least two-and-a-half times as long as their paper equivalents"
+    }
+  }
+]

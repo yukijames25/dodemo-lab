@@ -82,6 +82,9 @@ function walk(dir) {
 const files = walk(SITE)
   .map((p) => relative(SITE, p).split("\\").join("/"))
   .filter((f) => !["sw.js", "CNAME", "sitemap.xml", "robots.txt"].includes(f) && !f.startsWith(".") && !f.endsWith(".txt"))
+  // 雑学1こずつのページ（r/）とジャンル一覧（g/）は数百あるので、最初にまとめては保存しない。
+  // ひらいたときに Service Worker が保存する（オフラインでも、一度見たページは見られる）
+  .filter((f) => !f.startsWith("r/") && !f.startsWith("g/"))
   .sort();
 const hash = createHash("sha256");
 for (const f of files) hash.update(f).update(readFileSync(join(SITE, f)));

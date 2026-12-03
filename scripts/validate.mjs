@@ -6,7 +6,7 @@
 import { loadMaterials, loadTrivia } from "./lib/load-data.mjs";
 import { allPairs, describe, RATIO_MAX, RATIO_MIN } from "../docs/js/compare.js";
 
-export const GENRES = ["animal", "food", "body", "space", "ride", "word", "japan", "gourmet", "world"];
+export const GENRES = ["animal", "food", "body", "space", "ride", "word", "japan", "gourmet", "world", "landmark", "sea", "nature", "money", "history", "sports"];
 export const KINDS = ["length", "mass", "speed", "area", "energy"];
 const UNITS = { length: "m", mass: "kg", speed: "km/h", area: "m2", energy: "kcal/100g" };
 
@@ -16,7 +16,7 @@ export const HEARSAY = ["らしい", "といわれ", "と言われ", "言われ�
 export const NG_WORDS = [
   "うんこ", "うんち", "おしっこ", "おなら", "ゲロ", "吐", "糞", "尿",
   "死", "殺", "血まみれ", "遺体", "死体", "自殺", "戦争", "爆弾", "事故", "災害",
-  "バカ", "アホ", "ブス", "デブ", "キモ",
+  "ブス", "デブ", "キモ",
 ];
 
 /** ふりがなの記法 {漢字|よみ} を外して、読める文字だけにする */
@@ -58,7 +58,8 @@ export function validateTrivia(items) {
     if (p.length > 90) e(`text が長すぎます（${p.length}字）`);
     for (const w of HEARSAY) if (p.includes(w)) e(`伝聞・あいまいな表現「${w}」があります`);
     for (const w of NG_WORDS) if (p.includes(w)) e(`子ども向けにしない言葉「${w}」があります`);
-    if (/ばか(?!り)/.test(p)) e("子ども向けにしない言葉「ばか」があります");
+    // 「ばか」「バカ」「アホ」は、ふつうの言葉の一部（〜したばかり・アバカ・アホウドリ）のときは止めない
+    if (/ばか(?!り)|(?<![アァ])バカ|アホ(?!ウドリ)/.test(p)) e("子ども向けにしない言葉（ばか・アホなど）があります");
     for (const m of checkSource(t.source, 8)) e(m);
   }
   return errors;
