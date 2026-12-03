@@ -1,0 +1,650 @@
+[
+  {
+    "id": "earth-001",
+    "genre": "earth",
+    "text": "ダイヤモンドが青くなるのは、ホウ{素|そ}という{成分|せいぶん}がほんの少し入りこむから。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-do-coloured-diamonds-form.html",
+      "title": "How do coloured diamonds form?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "The chemical element boron makes diamonds go blue when it finds its way inside them"
+    }
+  },
+  {
+    "id": "earth-002",
+    "genre": "earth",
+    "text": "色つきの「ファンシー」ダイヤモンドは、ふつうのダイヤモンド1万{個|こ}に1{個|こ}しかない。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-do-coloured-diamonds-form.html",
+      "title": "How do coloured diamonds form?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "For every 10,000 colourless and near-colourless diamonds, only one is classed as fancy"
+    }
+  },
+  {
+    "id": "earth-003",
+    "genre": "earth",
+    "text": "「カメレオン」というダイヤモンドは、暗い所から明るい所に出すと、オリーブ色から黄色に色がかわる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-do-coloured-diamonds-form.html",
+      "title": "How do coloured diamonds form?",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "It will go from olive green to yellow when it’s exposed to light after a period of time in the dark"
+    }
+  },
+  {
+    "id": "earth-004",
+    "genre": "earth",
+    "text": "{硫黄|いおう}の{結晶|けっしょう}は、手でさわると、手の{熱|ねつ}だけでひびが入ってしまう。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/minerals-sparkling-sensitive-and-toxic.html",
+      "title": "Minerals: sparkling, sensitive and toxic",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "You can't handle sulphur because the heat from your hands will make it crack"
+    }
+  },
+  {
+    "id": "earth-005",
+    "genre": "earth",
+    "text": "切った{瑪瑙|めのう}の中のもようが、エリザベス{女王|じょおう}の横顔にそっくりだったことがある。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/news/2022/june/jubilee-agate--a-royal-piece-of-quartz.html",
+      "title": "Jubilee agate: a royal piece of quartz",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "this polished slice of agate reveals an internal pattern with a likeness of HM Queen Elizabeth II"
+    }
+  },
+  {
+    "id": "earth-006",
+    "genre": "earth",
+    "text": "{瑪瑙|めのう}は、{溶岩|ようがん}の中にできたあわのすきまに、何千万年もかけて{成分|せいぶん}が少しずつつもってできる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/news/2022/june/jubilee-agate--a-royal-piece-of-quartz.html",
+      "title": "Jubilee agate: a royal piece of quartz",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "bubbles of gas trapped within the lava created spherical voids in the solid rock. Over the following tens of millions of years, water rich in silica passed through these cavities, and as it did tiny amounts of silica were deposited on the cavity walls"
+    }
+  },
+  {
+    "id": "earth-007",
+    "genre": "earth",
+    "text": "ロンドンの{自然史博物館|しぜんしはくぶつかん}には、さばくの{砂|すな}にかみなりが落ちてできた「こおったかみなり」がある。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/restless-surface.html",
+      "title": "Restless Surface gallery",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "frozen lightning captured in desert sand"
+    }
+  },
+  {
+    "id": "earth-008",
+    "genre": "earth",
+    "text": "日本の「{国石|こくせき}」はヒスイ。日本{鉱物|こうぶつ}{科学会|かがくかい}が{選|えら}んだ。",
+    "source": {
+      "url": "https://www.kyoto-u.ac.jp/ja/research-news/2025-08-07",
+      "title": "新鉱物・アマテラス石の発見―日本の国石「ヒスイ」から見つかった新種の鉱物―",
+      "publisher": "京都大学",
+      "checked": "2026-12-03",
+      "quote": "日本鉱物科学会により日本の「国石」に選定されている「ヒスイ」"
+    }
+  },
+  {
+    "id": "earth-009",
+    "genre": "earth",
+    "text": "2025年に{発表|はっぴょう}された新しい{鉱物|こうぶつ}「アマテラス石」は、ヒスイの中から見つかった。",
+    "source": {
+      "url": "https://www.kyoto-u.ac.jp/ja/research-news/2025-08-07",
+      "title": "新鉱物・アマテラス石の発見―日本の国石「ヒスイ」から見つかった新種の鉱物―",
+      "publisher": "京都大学",
+      "checked": "2026-12-03",
+      "quote": "日本の石文化を象徴する国石・ヒスイから発見されたこの新鉱物に対して、日本神話に登場する天照大神の名を冠し、「アマテラス石（学名：Amaterasuite）」と命名しました。アマテラス石は国際鉱物学連合の新鉱物・命名・分類委員会によって正式に承認されました。 本研究成果は、2025年8月7日に"
+    }
+  },
+  {
+    "id": "earth-010",
+    "genre": "earth",
+    "text": "{鉱物|こうぶつ}は6,000{種類|しゅるい}ほど（2025年）。それでも{毎年|まいとし}100{種類|しゅるい}くらい新しいものが見つかる。",
+    "source": {
+      "url": "https://www.kyoto-u.ac.jp/ja/research-news/2025-08-07",
+      "title": "新鉱物・アマテラス石の発見―日本の国石「ヒスイ」から見つかった新種の鉱物―",
+      "publisher": "京都大学",
+      "checked": "2026-12-03",
+      "quote": "現在、鉱物は6,000種余りが知られており、動物や植物などに比べると桁違いに少ない種数ですが、それでも毎年100種前後の新種（新鉱物）が見つかっています"
+    }
+  },
+  {
+    "id": "earth-011",
+    "genre": "earth",
+    "text": "日本でいちばん大きい{石膏|せっこう}の{結晶|けっしょう}は、長さ73cm。{島根県|しまねけん}の{鉱山|こうざん}でとれた。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/hyohon/mineral/m10503.html",
+      "title": "鉱物標本 / 石膏（透石膏）｜地質標本鑑賞会",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "島根県簸川郡大社町 鵜峠鉱山 産地_英 Udo Mine, Shimane 備考 日本最大の石膏の結晶(長さ73 cm)"
+    }
+  },
+  {
+    "id": "earth-012",
+    "genre": "earth",
+    "text": "ルビーとサファイアは、どちらも「コランダム」という同じ{鉱物|こうぶつ}。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/hyohon/set-class.html",
+      "title": "解説を見る｜地質標本鑑賞会",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "ルビーやサファイア（鉱物としてはともにコランダムAl 2 O 3 ）"
+    }
+  },
+  {
+    "id": "earth-013",
+    "genre": "earth",
+    "text": "{蛇紋岩|じゃもんがん}という名前は、{表面|ひょうめん}のもようがヘビの{皮|かわ}のように見えることから。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "表面の模様が蛇の皮のように見えることから「蛇紋岩」と名づけられました"
+    }
+  },
+  {
+    "id": "earth-014",
+    "genre": "earth",
+    "text": "{珪藻土|けいそうど}は、{植物|しょくぶつ}プランクトンのからが海の{底|そこ}につもってできた岩。すきまだらけで軽い。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "植物プランクトンの珪藻の殻が海底に降り積もることで地層になった岩石です。軟らかい珪藻質泥岩は珪藻土と呼ばれ、非常に孔隙（すきま）が多いため、軽くて"
+    }
+  },
+  {
+    "id": "earth-015",
+    "genre": "earth",
+    "text": "「{凝灰岩|ぎょうかいがん}」の「{凝|ぎょう}」は{固|かた}まる、「{灰|かい}」は{火山灰|かざんばい}のこと。{火山灰|かざんばい}が{固|かた}まった岩。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "凝は固まる(参考：凝固)、灰は火山灰を意味していて、火山灰が固まった岩石を凝灰岩と呼びます"
+    }
+  },
+  {
+    "id": "earth-016",
+    "genre": "earth",
+    "text": "{磁鉄鉱|じてっこう}は、{磁石|じしゃく}の{性質|せいしつ}をもつ{鉱物|こうぶつ}。鉄よりかたくて軽く、色は黒い。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "その名の通り磁性を持つ鉄の酸化鉱物の一種で、火成岩やスカルン鉱床等に含まれています。鉄よりも硬くて軽くて黒いのが特徴です"
+    }
+  },
+  {
+    "id": "earth-017",
+    "genre": "earth",
+    "text": "{銅|どう}がさびてできる緑色の「{緑青|ろくしょう}」は、{孔雀石|くじゃくいし}という{鉱物|こうぶつ}と同じ{成分|せいぶん}。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "サビた銅が示す緑青も孔雀石と同じ成分です"
+    }
+  },
+  {
+    "id": "earth-018",
+    "genre": "earth",
+    "text": "{鉱物|こうぶつ}「{石黄|せきおう}」の{英語|えいご}名は、むかしの言葉で「黄金の{顔料|がんりょう}」という{意味|いみ}から。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "英名はOrpimentといい、プリニウスの博物誌で“ auripigmentum （黄金の顔料）”として紹介されていたことに由来します"
+    }
+  },
+  {
+    "id": "earth-019",
+    "genre": "earth",
+    "text": "{黄鉄鉱|おうてっこう}は、金色のかがやきから「おろか{者|もの}の金」とよばれている。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "黄鉄鉱はその金色の光沢から「おろか者の金」などと呼ばれています"
+    }
+  },
+  {
+    "id": "earth-020",
+    "genre": "earth",
+    "text": "マンガンの{鉱石|こうせき}は外がわが真っ黒。でもわると、中からあざやかなピンク色が出てくる。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "マンガンを多く含む鉱石は外側が酸化されて真っ黒ですが、割ると鮮やかなピンク色が現れます"
+    }
+  },
+  {
+    "id": "earth-021",
+    "genre": "earth",
+    "text": "「{桜石|さくらいし}」は、6まいの花びらのような形が見える石。{桜|さくら}の花のようなのでこの名前。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "きれいに花びらが6枚分かれたような石があります。これは桜の花びらのようにも見えるので「桜石」と呼ばれます"
+    }
+  },
+  {
+    "id": "earth-022",
+    "genre": "earth",
+    "text": "{秋田県|あきたけん}の{玉川|たまがわ}{温泉|おんせん}では、強い{酸性|さんせい}のお湯から{重晶石|じゅうしょうせき}という{鉱物|こうぶつ}ができている。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "玉川温泉は、秋田焼山西麓の爆裂孔に源を発する高温泉です。塩酸-硫酸酸性熱水（pH1.0程度）から 重晶石が沈殿しつつあることで知られています"
+    }
+  },
+  {
+    "id": "earth-023",
+    "genre": "earth",
+    "text": "「{翡翠|ひすい}」の「{翡|ひ}」はカワセミのオス、「{翠|すい}」はメスという{意味|いみ}。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "漢字の「翡」 はカワセミのオス、「翠」はメスの意味で"
+    }
+  },
+  {
+    "id": "earth-024",
+    "genre": "earth",
+    "text": "日本でとれた{自然金|しぜんきん}でいちばん大きい{標本|ひょうほん}は362g。「モンスターゴールド」とよばれる。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "日本で産出した自然金の標本として最大のもので、標本の総重量は362g。発見当初の姿はこの6倍もあったと伝えられ、鉱脈中からこれほど大きな自然金の塊が産出することは世界的にも希なので、“モンスターゴールド” と呼ばれています"
+    }
+  },
+  {
+    "id": "earth-025",
+    "genre": "earth",
+    "text": "コハクは、木からしみ出た{樹液|じゅえき}のかたまりが、{地層|ちそう}の中で長い時間をかけてかたくなった{化石|かせき}。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/story/index.html",
+      "title": "おすすめ標本ストーリー｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "コハクは、樹木の幹から染み出した樹脂が地層中に埋没し、長い時間をかけて硬化した化石です"
+    }
+  },
+  {
+    "id": "earth-026",
+    "genre": "earth",
+    "text": "47{都道府県|とどうふけん}には「県の石」がある。岩石・{鉱物|こうぶつ}・{化石|かせき}を1つずつ、ぜんぶで141{種類|しゅるい}。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/prefrock/index.html",
+      "title": "県の石｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "47都道府県で産出する特徴的な岩石、鉱物、化石を１つずつ選び、計141種類を「県の石」（都道府県の石）として認定しました"
+    }
+  },
+  {
+    "id": "earth-027",
+    "genre": "earth",
+    "text": "{千葉県|ちばけん}の「県の石」の{鉱物|こうぶつ}は、その名も「{千葉石|ちばせき}」。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/prefrock/index.html",
+      "title": "県の石｜地質標本館",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "千葉石 主要産地： 南房総市"
+    }
+  },
+  {
+    "id": "earth-028",
+    "genre": "earth",
+    "text": "地球の{外核|がいかく}はとけた{液体|えきたい}の鉄とニッケル。いちばん{内側|うちがわ}の{内核|ないかく}は{固体|こたい}だと考えられている。",
+    "source": {
+      "url": "https://www.gsj.jp/geology/geology-japan/geology-earth/index.html",
+      "title": "地球の構造｜地質を学ぶ、地球を知る",
+      "publisher": "産業技術総合研究所 地質調査総合センター",
+      "checked": "2026-12-03",
+      "quote": "外核は主に液体の鉄とニッケルから、内核は主に固体の鉄とニッケルからできていると考えられています"
+    }
+  },
+  {
+    "id": "earth-029",
+    "genre": "earth",
+    "text": "日本列島の{土台|どだい}の岩は、ふつう{大陸|たいりく}に近い{側|がわ}ほど古く、{太平洋|たいへいよう}{側|がわ}ほど新しい。",
+    "source": {
+      "url": "https://www.gsj.jp/geology/geology-japan/geology-japan/index.html",
+      "title": "日本列島の地質と構造｜地質を学ぶ、地球を知る",
+      "publisher": "産業技術総合研究所 地質調査総合センター",
+      "checked": "2026-12-03",
+      "quote": "日本列島の基盤は一般に大陸側ほど古く、太平洋側ほど新しい構造となっています"
+    }
+  },
+  {
+    "id": "earth-030",
+    "genre": "earth",
+    "text": "けずられてなくなった火山の地下のマグマだまりが、{花崗岩|かこうがん}などの岩になって地上に出ていることがある。",
+    "source": {
+      "url": "https://www.gsj.jp/geology/geology-japan/geology-volcano/index.html",
+      "title": "日本の火山とマグマ｜地質を学ぶ、地球を知る",
+      "publisher": "産業技術総合研究所 地質調査総合センター",
+      "checked": "2026-12-03",
+      "quote": "既に侵食されて山体がなくなってしまったものも含まれます。その場合、山体の地下にあったマグマだまりが地表に現れています。花こう岩、閃緑岩などの深成岩がそれで"
+    }
+  },
+  {
+    "id": "earth-031",
+    "genre": "earth",
+    "text": "地下のマントルは、ふつうはとけていない{固体|こたい}。マグマがある場所の方が{例外|れいがい}。",
+    "source": {
+      "url": "https://www.gsj.jp/geology/geology-japan/geology-volcano/index.html",
+      "title": "日本の火山とマグマ｜地質を学ぶ、地球を知る",
+      "publisher": "産業技術総合研究所 地質調査総合センター",
+      "checked": "2026-12-03",
+      "quote": "むしろマグマの存在することの方が例外です。それは、通常のマントルは固体として安定であり"
+    }
+  },
+  {
+    "id": "earth-032",
+    "genre": "earth",
+    "text": "ハワイと日本の{距離|きょり}は、1年に{約|やく}6cmずつ近づいている。",
+    "source": {
+      "url": "https://www.gsi.go.jp/uchusokuchi/vlbi-goal.html",
+      "title": "VLBIの目的",
+      "publisher": "国土地理院",
+      "checked": "2026-12-03",
+      "quote": "ハワイと日本の距離が一年間に約6cmずつ近づいていることなどが分かっています"
+    }
+  },
+  {
+    "id": "earth-033",
+    "genre": "earth",
+    "text": "地球は{完全|かんぜん}な丸ではない。{赤道|せきどう}の{方向|ほうこう}に少しふくらんだ形をしている。",
+    "source": {
+      "url": "https://www.gsi.go.jp/uchusokuchi/vlbi-goal.html",
+      "title": "VLBIの目的",
+      "publisher": "国土地理院",
+      "checked": "2026-12-03",
+      "quote": "正確には赤道方向に少し膨れた回転楕円体に近い形をしています"
+    }
+  },
+  {
+    "id": "earth-034",
+    "genre": "earth",
+    "text": "{小笠原|おがさわら}の{西之島|にしのしま}は、{噴火|ふんか}で広がり、2016年12月にはもとの{約|やく}9{倍|ばい}の大きさになった。",
+    "source": {
+      "url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei61003.html",
+      "title": "西之島の面積が約9倍になりました",
+      "publisher": "国土地理院",
+      "checked": "2026-12-03",
+      "quote": "国土地理院では、平成28年12月20日時点における西之島の2万5千分1地形図、火山基本図データ等の提供を6月30日（金）に開始します。新しい地図では、噴火によって約9倍に大きくなった西之島の地形がわかります"
+    }
+  },
+  {
+    "id": "earth-035",
+    "genre": "earth",
+    "text": "地球の{年齢|ねんれい}は{約|やく}45{億|おく}4000万{歳|さい}。{隕石|いんせき}などを調べてわかった。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+      "title": "Geologic Time: Age of the Earth",
+      "publisher": "U.S. Geological Survey",
+      "checked": "2026-12-03",
+      "quote": "The best age for the Earth (4.54 Ga) is based on old, presumed single-stage leads coupled with the Pb ratios in troilite from iron meteorites"
+    }
+  },
+  {
+    "id": "earth-036",
+    "genre": "earth",
+    "text": "オーストラリアでは{約|やく}43{億|おく}年前の小さな{結晶|けっしょう}が見つかっている。地球のものでとびきり古い。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+      "title": "Geologic Time: Age of the Earth",
+      "publisher": "U.S. Geological Survey",
+      "checked": "2026-12-03",
+      "quote": "In Western Australia, single zircon crystals found in younger sedimentary rocks have radiometric ages of as much as 4.3 billion years, making these tiny crystals the oldest materials to be found on Earth so far"
+    }
+  },
+  {
+    "id": "earth-037",
+    "genre": "earth",
+    "text": "カナダには、{約|やく}40{億|おく}3000万年前の岩「アカスタ{片麻岩|へんまがん}」がある。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+      "title": "Geologic Time: Age of the Earth",
+      "publisher": "U.S. Geological Survey",
+      "checked": "2026-12-03",
+      "quote": "The oldest rocks on Earth found so far are the Acasta Gneisses in northwestern Canada near Great Slave Lake (4.03 Ga)"
+    }
+  },
+  {
+    "id": "earth-038",
+    "genre": "earth",
+    "text": "むかし{大陸|たいりく}は1つにまとまっていた。その名は「パンゲア」。「すべての{陸|りく}」という{意味|いみ}。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/dynamic/historical.html",
+      "title": "Historical perspective [This Dynamic Earth]",
+      "publisher": "U.S. Geological Survey",
+      "checked": "2026-12-03",
+      "quote": "the supercontinent Pangaea (meaning \"all lands\" in Greek)"
+    }
+  },
+  {
+    "id": "earth-039",
+    "genre": "earth",
+    "text": "かたさをくらべる「モース{硬度|こうど}」は1822年生まれ。いちばんやわらかい{滑石|かっせき}が1、ダイヤモンドが10。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html",
+      "title": "Natural Gemstones - Mineral Gemstones",
+      "publisher": "U.S. Geological Survey",
+      "checked": "2026-12-03",
+      "quote": "F. Mohs, an Austrian mineralogist, developed this scale in 1822. According to Mohs' scale, the hardness of-- Talc is 1 Gypsum is 2 Calcite is 3 Fluorite is 4 Apatite is 5 Feldspar is 6 Quartz is 7 Topaz is 8 Sapphire is 9 Diamond is 10"
+    }
+  },
+  {
+    "id": "earth-040",
+    "genre": "earth",
+    "text": "{宝石|ほうせき}のアレキサンドライトは、{電球|でんきゅう}の光では赤、昼の光では緑に見える。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html",
+      "title": "Natural Gemstones - Mineral Gemstones",
+      "publisher": "U.S. Geological Survey",
+      "checked": "2026-12-03",
+      "quote": "Alexandrite: red in incandescent light and green in daylight"
+    }
+  },
+  {
+    "id": "earth-041",
+    "genre": "earth",
+    "text": "エメラルドとアクアマリンは、どちらも「ベリル」という同じ{鉱物|こうぶつ}のなかま。",
+    "source": {
+      "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html",
+      "title": "Natural Gemstones - Mineral Gemstones",
+      "publisher": "U.S. Geological Survey",
+      "checked": "2026-12-03",
+      "quote": "Beryl (hardness: 7.5-8 Mohs) Beryllium aluminum silicate Specific gravity: 2.63-2.91 Emerald: Intense green or bluish green Aquamarine: Greenish blue or light blue"
+    }
+  },
+  {
+    "id": "earth-042",
+    "genre": "earth",
+    "text": "アメリカのマンモス{洞|どう}は、知られている中で世界一長いどうくつ。通路は640km{以上|いじょう}ある。",
+    "source": {
+      "url": "https://www.nps.gov/maca/index.htm",
+      "title": "Mammoth Cave National Park",
+      "publisher": "U.S. National Park Service",
+      "checked": "2026-12-03",
+      "quote": "The network of cave passages in the Mammoth Cave system stretches over 400 miles"
+    }
+  },
+  {
+    "id": "earth-043",
+    "genre": "earth",
+    "text": "地球は、{全体|ぜんたい}が1つの大きな{磁石|じしゃく}。だから{方位磁石|ほういじしゃく}のN{極|きょく}は北を指す。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/j/kids/press_release/20100211/",
+      "title": "知ろう！記者に発表した最新研究（2010年2月11日発表）",
+      "publisher": "海洋研究開発機構（JAMSTEC）",
+      "checked": "2026-12-03",
+      "quote": "N極が北を指すのは、北にあるS極に引っぱられるから。じゃあ、そのS極の正体は？それは地球。実は、地球全体が1つの大きな磁石なのです"
+    }
+  },
+  {
+    "id": "earth-044",
+    "genre": "earth",
+    "text": "{地殻|ちかく}の{厚|あつ}さは、{大陸|たいりく}の下で{約|やく}40km、海の{底|そこ}の下ではたったの{約|やく}6km。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/mare3/j/mdp/",
+      "title": "マントル掘削への挑戦",
+      "publisher": "海洋研究開発機構（JAMSTEC）",
+      "checked": "2026-12-03",
+      "quote": "大陸の下で約40キロメートル、海底の下では僅か約６キロメートルです"
+    }
+  },
+  {
+    "id": "earth-046",
+    "genre": "earth",
+    "text": "地球の{体積|たいせき}の83%はマントル。{厚|あつ}さは{約|やく}2900kmもある。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/mare3/j/mdp/",
+      "title": "マントル掘削への挑戦",
+      "publisher": "海洋研究開発機構（JAMSTEC）",
+      "checked": "2026-12-03",
+      "quote": "地球の体積の83％、質量の67％を占めているマントルは、約2900キロメートルの厚さがあり"
+    }
+  },
+  {
+    "id": "earth-047",
+    "genre": "earth",
+    "text": "地球{深部|しんぶ}{探査船|たんさせん}「ちきゅう」は、マントルまでほるために2005年に作られた船。",
+    "source": {
+      "url": "https://www.jamstec.go.jp/mare3/j/mdp/",
+      "title": "マントル掘削への挑戦",
+      "publisher": "海洋研究開発機構（JAMSTEC）",
+      "checked": "2026-12-03",
+      "quote": "地球深部探査船「ちきゅう」はマントル掘削のために2005年に建造されました"
+    }
+  },
+  {
+    "id": "earth-048",
+    "genre": "earth",
+    "text": "{法律|ほうりつ}では、25度{以上|いじょう}か、決まった{成分|せいぶん}が入っていれば{温泉|おんせん}。つめたくても{温泉|おんせん}になれる。",
+    "source": {
+      "url": "https://www.env.go.jp/nature/onsen/point/",
+      "title": "温泉の定義",
+      "publisher": "環境省",
+      "checked": "2026-12-03",
+      "quote": "で、表１の温度又は物質を有するものと定義されています。 表1 1. 温度（温泉源から採取されるときの温度） 摂氏25度以上"
+    }
+  },
+  {
+    "id": "earth-049",
+    "genre": "earth",
+    "text": "日本のジオパークは48か所（2026年4月）。そのうち29か所は{国立公園|こくりつこうえん}とかさなっている。",
+    "source": {
+      "url": "https://www.env.go.jp/nature/nationalparks/pick-up/geopark/",
+      "title": "国立公園とジオパークの連携",
+      "publisher": "環境省",
+      "checked": "2026-12-03",
+      "quote": "日本国内の ジオパークは 48 地域 。 そのうち 29 地域が国立公園 と重複しています。 （2026年4月現在）"
+    }
+  },
+  {
+    "id": "earth-050",
+    "genre": "earth",
+    "text": "新しい{鉱物|こうぶつ}「{北海道石|ほっかいどうせき}」は、{紫外線|しがいせん}を当てると光る。",
+    "source": {
+      "url": "https://www.kahaku.go.jp/plan/2023/07hokkaidoseki/",
+      "title": "蛍光を発する有機化合物の新種鉱物「北海道石」",
+      "publisher": "国立科学博物館",
+      "checked": "2026-12-03",
+      "quote": "北海道石の特徴である紫外線照射による蛍光の様子"
+    }
+  },
+  {
+    "id": "earth-051",
+    "genre": "earth",
+    "text": "2019年の発表で、日本でいちばん古い岩は{島根県|しまねけん}{津和野町|つわのちょう}の、{約|やく}25{億|おく}年前の岩になった。",
+    "source": {
+      "url": "https://www.hiroshima-u.ac.jp/system/files/116309/%E5%B3%B6%E6%A0%B9%E7%9C%8C%E6%B4%A5%E5%92%8C%E9%87%8E%E7%94%BA%E3%81%8B%E3%82%89%E6%97%A5%E6%9C%AC%E6%9C%80%E5%8F%A4%E3%81%AE%E5%B2%A9%E4%BD%93%E3%82%92%E7%99%BA%E8%A6%8B.pdf",
+      "title": "島根県津和野町から日本最古の岩体を発見（プレスリリース）",
+      "publisher": "広島大学",
+      "checked": "2026-12-03",
+      "quote": "島根県津和野町から、日本最古のおよそ 25 億年前に貫入・固結"
+    }
+  },
+  {
+    "id": "earth-052",
+    "genre": "earth",
+    "text": "{鍾乳洞|しょうにゅうどう}の{鍾乳石|しょうにゅうせき}は、{平均|へいきん}すると100年でたった1cmほどしかのびない。",
+    "source": {
+      "url": "https://scienceportal.jst.go.jp/gateway/sciencewindow/20190109_w10/index.html",
+      "title": "観察法のイロハのイ 自然がつくった神秘の空間鍾乳洞",
+      "publisher": "科学技術振興機構（JST）サイエンスポータル",
+      "checked": "2026-12-03",
+      "quote": "平均すると100年でわずか1cmほどしか成長しません"
+    }
+  },
+  {
+    "id": "earth-053",
+    "genre": "earth",
+    "text": "{北海道|ほっかいどう}の{昭和新山|しょうわしんざん}が育つ様子を、地元の{郵便局長|ゆうびんきょくちょう}が2年近く絵にかいて{記録|きろく}した。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/en/H30-00070.html",
+      "title": "昭和新山とミマツダイヤグラム（観光庁 多言語解説文データベース）",
+      "publisher": "観光庁",
+      "checked": "2026-12-03",
+      "quote": "この間2年近くにわたり、三松正夫（1888年－1977年）という名の地元の郵便局長はこの新しい山の成長を記録する為に、詳細にわたる正確な線画を描き続けました"
+    }
+  },
+  {
+    "id": "earth-054",
+    "genre": "earth",
+    "text": "{京都府|きょうとふ}の{琴引浜|ことひきはま}は「鳴き{砂|すな}」の{浜|はま}。{砂|すな}は、丸くみがかれた{石英|せきえい}のつぶなどでできている。",
+    "source": {
+      "url": "https://www.pref.kyoto.jp/kankyo/rdb/geo/db/sur0026.html",
+      "title": "琴引浜｜京都府レッドデータブック2015",
+      "publisher": "京都府",
+      "checked": "2026-12-03",
+      "quote": "琴引浜を構成する砂は鳴き砂として有名である。これは、十分に洗浄され丸く研磨された石英粒（43％）"
+    }
+  },
+  {
+    "id": "earth-055",
+    "genre": "earth",
+    "text": "{琴引浜|ことひきはま}の鳴き{砂|すな}は、{戦国時代|せんごくじだい}に{細川|ほそかわ}ガラシャが和歌によんでいる。",
+    "source": {
+      "url": "https://online.bunka.go.jp/heritages/detail/207363",
+      "title": "琴引浜｜文化遺産オンライン",
+      "publisher": "文化庁",
+      "checked": "2026-12-03",
+      "quote": "琴引浜は，古来鳴砂の浜として知られ、戦国時代の武将で丹後の田辺城主であった細川幽斎や、細川ガラシャが和歌に詠んでいる"
+    }
+  }
+]
