@@ -1,7 +1,7 @@
 // どうでもいい研究所 — 画面のうごき
 // 演出はブラウザの Web Animations API だけで作る（ライブラリなし）。点滅は使わない。
 import { randomComparison } from "./compare.js";
-import { GENRES as BASE_GENRES, RARITIES, RARITY_KEYS, conclusion, drawRarity, esc, plain, postToXUrl, rarityTag, reportNo, ruby, triviaPath } from "./shared.js";
+import { GENRES as BASE_GENRES, RARITIES, RARITY_KEYS, conclusion, drawRarity, esc, newsAnchor, newsDate, newsLine, plain, postToXUrl, rarityTag, reportNo, ruby, triviaPath } from "./shared.js";
 
 const GENRES = { ...BASE_GENRES, compare: { label: "比べっこ", icon: "img/compare.webp" } };
 const KIND_LABEL = { length: "長さ", mass: "重さ", speed: "速さ", area: "広さ", energy: "エネルギー" };
@@ -441,6 +441,15 @@ async function pull() {
   }
 }
 
+// ---- 新発見のお知らせ：最新3件（お知らせがないときは、欄ごと出さない）
+function renderNews() {
+  const news = data.news ?? [];
+  if (!news.length) return;
+  $("news-list").innerHTML = news.slice(0, 3).map((n) =>
+    `<li><a href="w/news.html#${newsAnchor(n)}"><time datetime="${n.date}">${newsDate(n.date)}</time><span class="phrase">${newsLine(n)}</span></a></li>`).join("");
+  $("news").hidden = false;
+}
+
 function sayingFor(r) {
   return RARE_SAYINGS[r.rarity] ? pick(RARE_SAYINGS[r.rarity]) : pick(SAYINGS);
 }
@@ -550,6 +559,7 @@ async function init() {
     $("count-trivia").textContent = data.trivia.length.toLocaleString("ja-JP");
     $("count-pairs").textContent = data.pairCount.toLocaleString("ja-JP");
     renderZukan();
+    renderNews();
   } catch {
     face("cry");
     say("データが読めなかった…\nもう一度ひらいてみて。");

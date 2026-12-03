@@ -107,3 +107,18 @@ export function postToXUrl(text, url) {
 
 /** X のロゴ（ボタン用の小さな SVG） */
 export const X_LOGO = '<svg class="x-logo" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>';
+
+// ---- 「新発見」のお知らせ（data/news.json）
+/** "2026-12-03" → "2026年12月3日" */
+export function newsDate(d) {
+  const [y, m, day] = d.split("-").map(Number);
+  return `${y}年${m}月${day}日`;
+}
+/** お知らせ1件の見出し（HTML）。例：「どうぶつ」のジャンルで、新しいどうでもいい雑学が 30こ 発見されたぞ！ */
+export function newsLine(n) {
+  const label = esc(GENRES[n.genre]?.label.replace(/​/g, "") ?? n.genre);
+  const topic = n.topic ? `（${esc(n.topic)}）` : "";
+  return `<b>${label}</b>のジャンルで、新しい「どうでもいい雑学」が<b>${n.ids.length}こ</b>発見されたぞ！${topic}`;
+}
+/** 一覧ページの中で、お知らせ1件を指すための id */
+export const newsAnchor = (n) => `news-${n.date}-${n.genre}`;

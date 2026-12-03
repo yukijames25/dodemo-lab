@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { validateMaterials, validateTrivia, plain } from "../../scripts/validate.mjs";
+import { validateMaterials, validateNews, validateTrivia, plain } from "../../scripts/validate.mjs";
 import { loadMaterials, loadTrivia } from "../../scripts/lib/load-data.mjs";
 
 const source = { url: "https://www.example.go.jp/page.html", title: "ページ", publisher: "どこか", checked: "2026-12-01", quote: "原文をそのまま抜き出す" };
@@ -56,4 +56,16 @@ test("リポジトリのデータが全部通る（手書き150こ以上）", ()
   assert.deepEqual(validateTrivia(trivia), []);
   assert.deepEqual(validateMaterials(loadMaterials()), []);
   assert.ok(trivia.length >= 150, `手書き雑学が ${trivia.length} こしかありません`);
+});
+
+test("お知らせ（news.json）：正しいものは通り、まちがいは止まる", () => {
+  const news = (x) => validateNews([{ date: "2026-12-03", genre: "space", topic: "金星", ids: ["space-999"], ...x }], [good]);
+  assert.deepEqual(news({}), []);
+  assert.equal(news({ date: "12/3" }).length, 1, "日付の形");
+  assert.equal(news({ genre: "unko" }).length >= 1, true, "ないジャンル");
+  assert.equal(news({ ids: ["space-000"] }).length, 1, "ない雑学");
+  assert.equal(news({ genre: "animal" }).length, 1, "ジャンルちがいの雑学");
+  assert.equal(news({ ids: [] }).length, 1, "空の ids");
+  assert.equal(news({ ids: ["space-999", "space-999"] }).length, 1, "同じ id が2回");
+  assert.equal(news({ topic: "あ".repeat(21) }).length, 1, "長すぎる topic");
 });

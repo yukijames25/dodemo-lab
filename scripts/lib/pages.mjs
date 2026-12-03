@@ -1,7 +1,7 @@
 // 検索エンジン向けの静的ページを作る。
 // JS で雑学を出すトップページは、検索エンジンからは中身が見えないので、
 // 手書き雑学を1こずつ HTML に書き出し、ジャンルごとの一覧からリンクする。
-import { conclusion, esc, GENRES, genrePath, plain, postToXUrl, rarityTag, reportNo, ruby, triviaPath, X_LOGO } from "../../docs/js/shared.js";
+import { conclusion, esc, GENRES, genrePath, newsAnchor, newsDate, newsLine, plain, postToXUrl, rarityTag, reportNo, ruby, triviaPath, X_LOGO } from "../../docs/js/shared.js";
 
 const SITE_NAME = "どうでもいい研究所";
 
@@ -173,6 +173,31 @@ export function sourcesPage(trivia, { siteUrl }) {
     title: `出典元いちらん（${groups.length}か所）｜${SITE_NAME}`,
     description: `どうでもいい研究所の雑学${trivia.length}こは、ぜんぶ${groups.length}か所の公的機関・研究機関などの資料が出典です。`,
     path: "w/sources.html",
+    siteUrl,
+    body,
+    ogType: "website",
+  });
+}
+
+/** 新発見のお知らせ：いつ、どのジャンルに、どの雑学が入ったか */
+export function newsPage(news, trivia, { siteUrl }) {
+  const byId = new Map(trivia.map((t) => [t.id, t]));
+  const list = news.map((n) => `
+    <li id="${newsAnchor(n)}" class="news-item">
+      <p class="news-head phrase"><time datetime="${n.date}">${newsDate(n.date)}</time>${newsLine(n)}</p>
+      <ol class="genre-list phrase">${n.ids.map((id) => byId.get(id)).map((t) => `<li><a href="../${triviaPath(t.id)}">${rarityTag(t.rarity)} ${ruby(t.text)}</a></li>`).join("")}</ol>
+    </li>`).join("");
+  const body = `
+  <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › 新発見のお知らせ</nav>
+  <h1 class="page-title"><span class="phrase">新発見の<wbr>お知らせ</span></h1>
+  <p class="page-lead phrase">研究所に<wbr>新しく入った<wbr>雑学です。<wbr>新しい順に<wbr>ならんでいます。</p>
+  ${news.length ? `<ol class="news-list">${list}
+  </ol>` : `<p class="phrase">まだ<wbr>お知らせは<wbr>ありません。</p>`}
+  <p class="back phrase"><a href="search.html">雑学をさがす</a></p>`;
+  return layout({
+    title: `新発見のお知らせ｜${SITE_NAME}`,
+    description: `どうでもいい研究所に新しく入った雑学のお知らせです。`,
+    path: "w/news.html",
     siteUrl,
     body,
     ogType: "website",

@@ -231,6 +231,22 @@ test("雑学wiki：さがすページで見つかり、出典元いちらんが�
   await ctx.close();
 });
 
+test("新発見のお知らせ：トップに最新3件まで出て、一覧ページの同じお知らせへ飛べる", async () => {
+  const { ctx, page, errors } = await phone({ viewport: { width: 390, height: 844 } });
+  await page.goto(base);
+  await page.waitForSelector("#news:not([hidden])");
+  const items = await page.$$eval("#news-list a", (as) => as.map((a) => ({ href: a.getAttribute("href"), text: a.textContent })));
+  assert.ok(items.length >= 1 && items.length <= 3);
+  assert.match(items[0].text, /新しい「どうでもいい雑学」が\d+こ発見されたぞ！/);
+  await page.click("#news-list a");
+  await page.waitForURL(/w\/news\.html#news-/);
+  const id = new URL(page.url()).hash.slice(1);
+  const n = await page.$$eval(`[id="${id}"] ol a`, (as) => as.length);
+  assert.ok(n >= 1, "お知らせの雑学へのリンクがある");
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
 test("下にスクロールすると、研究マシンが画面のまんなかで一回止まる。もう一回スクロールすれば先へ進める", async () => {
   for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
     const { ctx, page } = await phone({ viewport, isMobile: false, hasTouch: false });

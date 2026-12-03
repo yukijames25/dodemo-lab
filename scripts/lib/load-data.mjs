@@ -29,4 +29,9 @@ export function loadRarity() {
   }
   return all;
 }
+/** data/news.json（「新発見」のお知らせ）。なければ空 */
+export function loadNews() {
+  const p = join(ROOT, "data", "news.json");
+  return existsSync(p) ? JSON.parse(readFileSync(p, "utf8")) : [];
+}
 export const strip = ({ __file, ...rest }) => rest;

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>新発見のお知らせ｜どうでもいい研究所</title>
+<meta name="description" content="どうでもいい研究所に新しく入った雑学のお知らせです。">
+<meta name="theme-color" content="#18b5a4">
+<link rel="canonical" href="https://yukijames25.github.io/dodemo-lab/w/news.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="どうでもいい研究所">
+<meta property="og:title" content="新発見のお知らせ｜どうでもいい研究所">
+<meta property="og:description" content="どうでもいい研究所に新しく入った雑学のお知らせです。">
+<meta property="og:image" content="https://yukijames25.github.io/dodemo-lab/icons/og.png">
+<meta property="og:url" content="https://yukijames25.github.io/dodemo-lab/w/news.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/mplus-rounded-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<script>
+/* 演出の強さを、ページを描く前に決める：ページのボタンで選んだもの → なければスマホの「動きをへらす」設定 */
+(function () {
+  var m = null;
+  try { m = localStorage.getItem("dodemo-motion"); } catch (e) {}
+  var sys = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (m === "calm" || (m !== "full" && sys)) document.documentElement.classList.add("motion-calm");
+})();
+</script>
+</head>
+<body class="static-page">
+<div class="page">
+<header class="site-head small-head">
+  <p class="logo"><a href="../"><span class="logo-main phrase">どうでもいい<wbr><span class="rb">研究所<span class="rt" aria-hidden="true">けんきゅうじょ</span></span></span></a></p>
+</header>
+<main>
+
+  <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › 新発見のお知らせ</nav>
+  <h1 class="page-title"><span class="phrase">新発見の<wbr>お知らせ</span></h1>
+  <p class="page-lead phrase">研究所に<wbr>新しく入った<wbr>雑学です。<wbr>新しい順に<wbr>ならんでいます。</p>
+  <p class="phrase">まだ<wbr>お知らせは<wbr>ありません。</p>
+  <p class="back phrase"><a href="search.html">雑学をさがす</a></p>
+</main>
+<footer class="site-foot">
+  <p class="phrase">ぜんぶの雑学に<wbr><span class="rb">出典<span class="rt" aria-hidden="true">しゅってん</span></span>があります。</p>
+  <p class="credit phrase">イラスト：<a href="https://www.irasutoya.com/">いらすとや</a>／<wbr>文字：M PLUS Rounded 1c</p>
+  <p class="ai-note phrase">雑学の「事実」は、<wbr>AIが作ったものでは<wbr>ありません。<wbr>ぜんぶ国や研究機関などの<wbr>資料にある事実で、<wbr>出典ページの原文を<wbr>1こずつ機械で<wbr>照らし合わせて<wbr>確かめています。<wbr>サイトの中で<wbr>AIは動いていません。</p>
+</footer>
+</div>
+</body>
+</html>

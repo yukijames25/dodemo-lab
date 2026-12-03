@@ -3,7 +3,7 @@
 // - 出典（URL・出典名・確認日・原文）がない雑学
 // - 「〜らしい」などの伝聞表現、子どもに見せられない言葉
 // - 比べっこの全組み合わせで、丸めた数字が誤解を招かないか
-import { loadMaterials, loadRarity, loadTrivia } from "./lib/load-data.mjs";
+import { loadMaterials, loadNews, loadRarity, loadTrivia } from "./lib/load-data.mjs";
 import { RARITY_KEYS } from "../docs/js/shared.js";
 import { allPairs, describe, RATIO_MAX, RATIO_MIN } from "../docs/js/compare.js";
 
@@ -100,6 +100,27 @@ export function validateRarity(trivia, rarity) {
   return errors;
 }
 
+/** お知らせ（data/news.json）：日付・ジャンル・雑学の id が正しいか */
+export function validateNews(news, trivia) {
+  const errors = [];
+  if (!Array.isArray(news)) return ["news.json が配列ではありません"];
+  const byId = new Map(trivia.map((t) => [t.id, t]));
+  news.forEach((n, i) => {
+    const at = `news[${i}]`;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(n.date ?? "") || Number.isNaN(Date.parse(n.date))) errors.push(`${at}: date「${n.date}」は YYYY-MM-DD で書いてください`);
+    if (!GENRES.includes(n.genre)) errors.push(`${at}: genre「${n.genre}」はありません`);
+    if (n.topic !== undefined && (typeof n.topic !== "string" || !n.topic.trim() || n.topic.length > 20)) errors.push(`${at}: topic は20字までの文字です`);
+    if (!Array.isArray(n.ids) || n.ids.length === 0) { errors.push(`${at}: ids がありません`); return; }
+    for (const id of n.ids) {
+      const t = byId.get(id);
+      if (!t) errors.push(`${at}: 雑学 ${id} がありません`);
+      else if (t.genre !== n.genre) errors.push(`${at}: ${id} は ${n.genre} の雑学ではありません`);
+    }
+    if (new Set(n.ids).size !== n.ids.length) errors.push(`${at}: ids に同じものがあります`);
+  });
+  return errors;
+}
+
 /** 比べっこの全組み合わせを作って、数字が誤解を招かないかを調べる */
 export function validateComparisons(materials) {
   const errors = [];
@@ -126,8 +147,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const rarity = loadRarity();
   const rErr = validateRarity(trivia, rarity);
   const mErr = validateMaterials(materials);
+  const nErr = validateNews(loadNews(), trivia);
   const c = validateComparisons(materials.filter((m) => !mErr.some((e) => e.includes(` ${m.id}:`))));
-  const errors = [...tErr, ...rErr, ...mErr, ...c.errors];
+  const errors = [...tErr, ...rErr, ...nErr, ...mErr, ...c.errors];
 
   const byGenre = Object.fromEntries(GENRES.map((g) => [g, trivia.filter((t) => t.genre === g).length]));
   const byKind = Object.fromEntries(KINDS.map((k) => [k, materials.filter((m) => m.kind === k).length]));
