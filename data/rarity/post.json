@@ -41,12 +41,18 @@
   "post-040": "R",
   "post-041": "SR",
   "post-042": "R",
-  "post-043": "SR",
+  "post-043": "SSR",
   "post-044": "SR",
   "post-045": "SSR",
   "post-046": "N",
   "post-047": "N",
   "post-048": "N",
   "post-049": "SR",
-  "post-050": "SR"
+  "post-050": "SR",
+  "post-051": "SSR",
+  "post-052": "SSR",
+  "post-053": "SSR",
+  "post-054": "SSR",
+  "post-055": "SSR",
+  "post-056": "SSR"
 }

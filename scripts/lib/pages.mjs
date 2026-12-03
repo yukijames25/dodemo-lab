@@ -74,7 +74,7 @@ export function triviaPage(t, { prev, next, siteUrl }) {
       <span class="card-genre"><img src="../${g.icon}" alt="" width="20" height="20">${esc(g.label)}</span>
     </header>
     <div class="card-body"><h1 class="fact phrase">${ruby(t.text)}</h1>
-      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(t.id))}</p></div>
+      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(t.id, t.rarity))}</p></div>
     <div class="stamp" id="stamp" aria-label="出典確認済"><span class="stamp-top">出典</span><span class="stamp-main">確認済</span></div>
     <footer class="card-refs">
       <h2 class="refs-title"><span class="rb">参考文献<span class="rt" aria-hidden="true">さんこうぶんけん</span></span></h2>

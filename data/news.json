@@ -333,5 +333,82 @@
       "sky-062",
       "sky-063"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "post",
+    "topic": "暮らしに役立つSSR",
+    "ids": [
+      "post-051",
+      "post-052",
+      "post-053",
+      "post-054",
+      "post-055",
+      "post-056"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "money",
+    "topic": "暮らしに役立つSSR",
+    "ids": [
+      "money-046",
+      "money-047",
+      "money-048",
+      "money-049",
+      "money-050",
+      "money-051"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "energy",
+    "topic": "暮らしに役立つSSR",
+    "ids": [
+      "energy-051",
+      "energy-052",
+      "energy-053",
+      "energy-054",
+      "energy-055",
+      "energy-056"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "food",
+    "topic": "暮らしに役立つSSR",
+    "ids": [
+      "food-044",
+      "food-045",
+      "food-046",
+      "food-047",
+      "food-048",
+      "food-049"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "weather",
+    "topic": "暮らしに役立つSSR",
+    "ids": [
+      "weather-069",
+      "weather-070",
+      "weather-071",
+      "weather-072",
+      "weather-073",
+      "weather-074"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "genre": "body",
+    "topic": "暮らしに役立つSSR",
+    "ids": [
+      "body-033",
+      "body-034",
+      "body-035",
+      "body-036",
+      "body-037"
+    ]
   }
 ]

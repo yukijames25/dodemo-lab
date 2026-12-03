@@ -598,5 +598,77 @@
       "checked": "2026-12-03",
       "quote": "The electric eel is more closely related to catfish and carp than to other eel families. They are capable of generating up to 800 volts of electricity!"
     }
+  },
+  {
+    "id": "energy-051",
+    "genre": "energy",
+    "text": "電気のコンロでにものをするとき、なべにフタをしないと、電気を{約|やく}3倍も使う。",
+    "source": {
+      "url": "https://www.pref.hokkaido.lg.jp/kz/gxs/kitchen.html",
+      "title": "省エネガイド：キッチンで省エネをしよう",
+      "publisher": "北海道",
+      "checked": "2026-12-03",
+      "quote": "フタをしないで煮炊きをすると約3倍の電力を消費します"
+    }
+  },
+  {
+    "id": "energy-052",
+    "genre": "energy",
+    "text": "{電池|でんち}は、新しいものと古いものをまぜて使わない。かえるときは、ぜんぶ新しいものにしよう。",
+    "source": {
+      "url": "https://www.nite.go.jp/data/000004830.pdf",
+      "title": "電池による事故",
+      "publisher": "製品評価技術基盤機構（NITE）",
+      "checked": "2026-12-03",
+      "quote": "新旧の電池を混ぜて使うと過放電を引き起こし液漏れします。交換時はすべて新しいものにしてください"
+    }
+  },
+  {
+    "id": "energy-053",
+    "genre": "energy",
+    "text": "{電池|でんち}をしまうときは、ほかの電池や{金属|きんぞく}のものとふれないようにしよう。",
+    "source": {
+      "url": "https://www.nite.go.jp/data/000004830.pdf",
+      "title": "電池による事故",
+      "publisher": "製品評価技術基盤機構（NITE）",
+      "checked": "2026-12-03",
+      "quote": "電池を保管するときは、他の電池や金属製のものと接触させないでください"
+    }
+  },
+  {
+    "id": "energy-054",
+    "genre": "energy",
+    "text": "リモコンなどを長いあいだ使わないときは、{電池|でんち}を外しておこう。",
+    "source": {
+      "url": "https://www.kokusen.go.jp/news/data/n-20180720_1.html",
+      "title": "電池の発熱、液漏れ、破裂に注意しましょう！－災害用の懐中電灯やラジオの点検を－",
+      "publisher": "国民生活センター",
+      "checked": "2026-12-03",
+      "quote": "リモコン等の機器を長期間使用しない場合は、電池を外しておきましょう"
+    }
+  },
+  {
+    "id": "energy-055",
+    "genre": "energy",
+    "text": "コンセントにさした{電源|でんげん}プラグや{電源|でんげん}タップは、こまめにほこりをそうじして、水がかからないようにしよう。",
+    "source": {
+      "url": "https://www.nite.go.jp/data/000156431.pdf",
+      "title": "ホコリも積もれば事故となる ～年末は配線器具の掃除・チェックもお忘れなく～",
+      "publisher": "製品評価技術基盤機構（NITE）",
+      "checked": "2026-12-03",
+      "quote": "電源プラグ及び電源タップは小まめに掃除し、水分がかからないようにする"
+    }
+  },
+  {
+    "id": "energy-056",
+    "genre": "energy",
+    "text": "{電源|でんげん}タップには、つないで使える電気の{量|りょう}の上の{限|かぎ}りがある。それをこえて使っていないか{確|たし}かめよう。",
+    "source": {
+      "url": "https://www.nite.go.jp/data/000156431.pdf",
+      "title": "ホコリも積もれば事故となる ～年末は配線器具の掃除・チェックもお忘れなく～",
+      "publisher": "製品評価技術基盤機構（NITE）",
+      "checked": "2026-12-03",
+      "quote": "接続可能な最大消費電力を超えて使っていないか確認する"
+    }
   }
 ]

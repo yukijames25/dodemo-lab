@@ -30,7 +30,7 @@
   "weather-029": "N",
   "weather-030": "N",
   "weather-031": "SR",
-  "weather-032": "SR",
+  "weather-032": "SSR",
   "weather-033": "N",
   "weather-034": "N",
   "weather-035": "N",
@@ -66,5 +66,11 @@
   "weather-065": "N",
   "weather-066": "N",
   "weather-067": "R",
-  "weather-068": "R"
+  "weather-068": "R",
+  "weather-069": "SSR",
+  "weather-070": "SSR",
+  "weather-071": "SSR",
+  "weather-072": "SSR",
+  "weather-073": "SSR",
+  "weather-074": "SSR"
 }

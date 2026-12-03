@@ -173,10 +173,10 @@ function renderCard(r) {
           d.note ? `<span class="note">（${ruby(d.note)}）</span>` : ""}</li>`).join("")}
         <li class="note">※ わり算して、\u200Bまるめた数です${r.approx ? "\u200B（数に幅があるので、\u200Bざっくりまるめ）" : ""}。</li>
       </ul>
-      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(r.key))}</p>`;
+      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(r.key, r.rarity))}</p>`;
   } else {
     $("card-body").innerHTML = `<p class="fact phrase">${ruby(r.text)}</p>
-      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(r.key))}</p>`;
+      <p class="kousatsu phrase"><b>考察</b>${ruby(conclusion(r.key, r.rarity))}</p>`;
   }
   const body = r.type === "compare" ? `${r.lead}${r.punch}` : r.text;
   $("post-x").href = postToXUrl(`【研究報告 No.${reportNo(r.key)}】${body}`, shareUrl(r));
