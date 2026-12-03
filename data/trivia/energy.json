@@ -1,0 +1,602 @@
+[
+  {
+    "id": "energy-001",
+    "genre": "energy",
+    "text": "エジソンが1882年にニューヨークで開いた{発電所|はつでんしょ}は、電球5000{個|こ}分の電気を作った。お客さんは85けんだった。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/famous-people/edison.php",
+      "title": "Thomas Edison (1847) - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "Edison's Pearl Street Power Station opened in 1882 in New York City. It sent electricity to 85 customers and made enough power to light 5,000 lamps."
+    }
+  },
+  {
+    "id": "energy-002",
+    "genre": "energy",
+    "text": "エジソンがいちばん気に入っていた自分の{発明|はつめい}は、電球ではなく{蓄音機|ちくおんき}（音を{記録|きろく}する{機械|きかい}）。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/famous-people/edison.php",
+      "title": "Thomas Edison (1847) - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "Guess what his favorite invention was? It was the phonograph."
+    }
+  },
+  {
+    "id": "energy-003",
+    "genre": "energy",
+    "text": "エジソンは電球の光る線の{材料|ざいりょう}に、ひげの毛まで{試|ため}した。いちばんよかったのは竹だった。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/R2-01481.html",
+      "title": "石清水八幡宮 エジソン記念碑（地域観光資源の多言語解説文データベース）",
+      "publisher": "観光庁（国土交通省）",
+      "checked": "2026-12-03",
+      "quote": "He tried thousands of options, from metals to cotton thread and even beard hair, and concluded that bamboo was the most promising."
+    }
+  },
+  {
+    "id": "energy-004",
+    "genre": "energy",
+    "text": "エジソンの電球は、{木綿|もめん}の糸だと14.5時間光った。竹にかえると{最大|さいだい}1200時間ももった。",
+    "source": {
+      "url": "https://www.energy.gov/articles/history-light-bulb",
+      "title": "The History of the Light Bulb",
+      "publisher": "U.S. Department of Energy",
+      "checked": "2026-12-03",
+      "quote": "uncoated cotton thread that could last for 14.5 hours. They continued to experiment with the filament until settling on one made from bamboo that gave Edison’s lamps a lifetime of up to 1,200 hours"
+    }
+  },
+  {
+    "id": "energy-005",
+    "genre": "energy",
+    "text": "家で使った電気の{量|りょう}をはかるメーター。いちばん{最初|さいしょ}に作ったのもエジソン。",
+    "source": {
+      "url": "https://www.energy.gov/articles/history-light-bulb",
+      "title": "The History of the Light Bulb",
+      "publisher": "U.S. Department of Energy",
+      "checked": "2026-12-03",
+      "quote": "And to track how much electricity each customer was using, Edison developed the first electric meter."
+    }
+  },
+  {
+    "id": "energy-006",
+    "genre": "energy",
+    "text": "「電気の父」とよばれる{藤岡市助|ふじおかいちすけ}は、{明治|めいじ}17年にアメリカで本物のエジソンに会っている。",
+    "source": {
+      "url": "https://www.archives.go.jp/exhibition/digital/hatsumei/contents/45.html",
+      "title": "公文書にみる発明のチカラ 45. 国産電気メーカーの誕生（田中久重・藤岡市助）",
+      "publisher": "国立公文書館",
+      "checked": "2026-12-03",
+      "quote": "「電気の父」として知られています。工部大学校教授だった藤岡は、明治17年フィラデルフィア万博の視察の際エジソンと会見し"
+    }
+  },
+  {
+    "id": "energy-007",
+    "genre": "energy",
+    "text": "{藤岡市助|ふじおかいちすけ}は、エジソンが日本の竹を使ったと聞いて、竹で光る電球を日本で作った。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/ichigoki/filament.htm",
+      "title": "日本初の白熱電球（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "最初は木綿糸でフィラメントを作りましたが、エジソンが日本の竹を用いたと聞き、竹フィラメントの白熱電球を日本で"
+    }
+  },
+  {
+    "id": "energy-008",
+    "genre": "energy",
+    "text": "むかしの電球「マツダランプ」の名前は、光の神さま「アウラ・マツダ」から来ている。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/founders/mazda-lamp.htm",
+      "title": "マツダランプ（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "マツダ（MAZDA） の名称は、世界各国の一流電球メーカーがタングステン電球標準化のために使った商標名で、その由来はゾロアスター教の最高神である光の神アウラ=マツダに因んだものです"
+    }
+  },
+  {
+    "id": "energy-009",
+    "genre": "energy",
+    "text": "日本で{初|はじ}めて{電灯|でんとう}がついたのは1878年3月25日。{電池|でんち}50{個|こ}を使った。だから3月25日は「電気の日」。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/founders/arc.htm",
+      "title": "アーク灯（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "明治11年（1878年）3月25日、中央電信局の開局記念祝宴が開催され、エアトン教授の指導のもと藤岡市助らがデュボスク式アーク灯をグローブ電池50個で点灯しました。 これが日本初の電灯点灯で、この日を記念して電気協会により3月25日は電気の日となりました。"
+    }
+  },
+  {
+    "id": "energy-010",
+    "genre": "energy",
+    "text": "日本で{初|はじ}めて作られた{電灯|でんとう}用の{発電機|はつでんき}は、1885年、夜の大{相撲|ずもう}で40{個|こ}の電灯をともした。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/founders/filament.htm",
+      "title": "白熱電灯用発電機（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "国産第1号の白熱電灯用直流発電機（電圧125V、推定電流40A）は、明治18年（1885年）藤岡市助（当時、工部大学校教授）が設計し、三吉工場で製作したものです。 同年11月、東京銀行集会所新築を祝った夜間大相撲が催され、完成したばかりの本発電機で40個の白熱電灯が点灯されました。"
+    }
+  },
+  {
+    "id": "energy-011",
+    "genre": "energy",
+    "text": "電気を売るための水力発電所、日本の第1号は京都の{蹴上|けあげ}発電所。1891年に動きはじめた。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/founders/hydroelectric.htm",
+      "title": "日本初の事業用水力発電所（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "日本における水力発電事業は、自家用を除くと京都の蹴上発電所が始まりです。明治24年（1891年）に運転を開始しました。"
+    }
+  },
+  {
+    "id": "energy-012",
+    "genre": "energy",
+    "text": "{日本初|にほんはつ}の電気で動くエレベーターは1890年、{浅草|あさくさ}の{凌雲閣|りょううんかく}にできた。20人乗りで、中に{鏡|かがみ}もあった。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/founders/elevator.htm",
+      "title": "日本初のエレベーター（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "明治23年（1890年）に12階建の「浅草 凌雲閣」が建設されました。 藤岡市助は凌雲閣の閣頂に2基のアーク灯をつけるとともに、日本初の電動式エレベーターを設計しました。 1階から8階までの直通エレベーターは20人乗りで、カゴ内部には布団敷きの腰掛と鏡、電灯も備わっていた"
+    }
+  },
+  {
+    "id": "energy-013",
+    "genre": "energy",
+    "text": "日本で{初|はじ}めて電車が走ったのは1890年。東京・上野の{博覧会|はくらんかい}で、いちばんの人気になった。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/founders/train.htm",
+      "title": "日本初の電車（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "明治23年（1890年）に東京上野公園で開かれた第三回内国勧業博覧会で、藤岡市助は米国ブリル社から輸入した車両に自らが改良設計を施した単線架空式電車を運転しました。 これが日本初の電車運転で、博覧会最大の評判となりました。"
+    }
+  },
+  {
+    "id": "energy-014",
+    "genre": "energy",
+    "text": "日本で{初|はじ}めて作られた{扇風機|せんぷうき}（1894年）は、頭に電球がついていた。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/ichigoki/fan.htm",
+      "title": "日本初の扇風機（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "翌明治27年（1894年）に芝浦製作所は、直流エジソン式電動機の頭部に電球をつけた国産第一号の電気扇風機を製造しました。"
+    }
+  },
+  {
+    "id": "energy-015",
+    "genre": "energy",
+    "text": "{日本初|にほんはつ}の家庭用電気{冷蔵庫|れいぞうこ}（1930年）は、重さ157キロ。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/ichigoki/refrige.htm",
+      "title": "日本初の電気冷蔵庫（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "翌昭和5年（1930年）に日本初の密封型家庭用冷蔵庫（SS‐1200）を東京工場（現：JR大井町駅前）で完成しました。 この冷蔵庫は、内容積125リットル、重量157キロと金庫を思わせる堂々たる風格"
+    }
+  },
+  {
+    "id": "energy-016",
+    "genre": "energy",
+    "text": "{日本初|にほんはつ}の電気{洗濯機|せんたくき}（1930年）のねだんは370円。そのころ{銀行員|ぎんこういん}の{初任給|しょにんきゅう}は{約|やく}70円だった。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/ichigoki/laundry.htm",
+      "title": "日本初の電気洗濯機（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "洗濯容量は6ポンド（約2.7Kg）で、価格は370円と高く、銀行員の初任給が約70円であった当時"
+    }
+  },
+  {
+    "id": "energy-017",
+    "genre": "energy",
+    "text": "{日本初|にほんはつ}の電気{掃除機|そうじき}（1931年）は110円。大学を出た人の{給料|きゅうりょう}の2か月分のねだんだった。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/ichigoki/cleaner.htm",
+      "title": "日本初の電気掃除機（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "昭和6年（1931年）に芝浦製作所が開発した日本初のアップライト型真空掃除機VC‐A型です。 価格は110円で当時の大卒初任給の2ヶ月分に相当しました。"
+    }
+  },
+  {
+    "id": "energy-018",
+    "genre": "energy",
+    "text": "ガラスの{内側|うちがわ}をくもらせた「内面つや{消|け}し電球」。世界で{初|はじ}めて作ったのは日本の{技術者|ぎじゅつしゃ}（1925年）。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/ichigoki/frostlamp.htm",
+      "title": "世界初のつや消し電球（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "世界初の内面つや消し電球 ガス入り電球の出現で、電球の効率は高まり、光源の光度が強くなり、その表面輝度は高くなりました。 その為、眩しさが一般照明の大きな問題となりました。 最初はガラス球を外面からつや消しする方法が取られましたが、表面が汚れ易く、光の透過も急速に減少するという欠点を持っていました。 そこで、東京電気の不破橘三技師がガラス球の内面をつや消しすることに着眼し、研究を進め、苦心努力の結果、大正14年（1925年）にガラス球の強度においても遜色の無い内面つや消し電球の製作に成功しました。"
+    }
+  },
+  {
+    "id": "energy-019",
+    "genre": "energy",
+    "text": "日本で家に電気がとどくようになったのは1887年。{電灯|でんとう}が広まりだしたのは1907年ごろから。",
+    "source": {
+      "url": "https://toshiba-mirai-kagakukan.jp/a-guide/history-zone/ichigoki/wattmeter.htm",
+      "title": "日本初の単相積算電力計（展示ガイド）",
+      "publisher": "東芝未来科学館",
+      "checked": "2026-12-03",
+      "quote": "家庭用配電が日本で始まったのは明治20年（1887年）のことで、明治40年（1907年）頃から電灯が普及し始めました。"
+    }
+  },
+  {
+    "id": "energy-020",
+    "genre": "energy",
+    "text": "「GS{蓄電池|ちくでんち}」のGSは、作った{島津源蔵|しまづげんぞう}の名前の頭文字。{明治|めいじ}41年に売り出された。",
+    "source": {
+      "url": "https://www.archives.go.jp/exhibition/digital/hatsumei/contents/44.html",
+      "title": "公文書にみる発明のチカラ 44. 蓄電池の発明（島津源蔵）",
+      "publisher": "国立公文書館",
+      "checked": "2026-12-03",
+      "quote": "これは明治41年には、島津源蔵のイニシャルをとって「GS蓄電池」として販売されました。"
+    }
+  },
+  {
+    "id": "energy-021",
+    "genre": "energy",
+    "text": "ネオジム{磁石|じしゃく}は、1グラムで1キロほどの鉄を持ち上げられる{計算|けいさん}になる。",
+    "source": {
+      "url": "https://scienceportal.jst.go.jp/explore/highlight/20120605_01/index.html",
+      "title": "世界最強「ネオジム磁石はこうして見つけた」（佐川眞人 氏）",
+      "publisher": "科学技術振興機構（JST）サイエンスポータル",
+      "checked": "2026-12-03",
+      "quote": "計算では1グラムのネオジム磁石で1キログラムほどの鉄を持ち上げることが出来ます。"
+    }
+  },
+  {
+    "id": "energy-022",
+    "genre": "energy",
+    "text": "とても強い「ネオジム{磁石|じしゃく}」は、1982年に日本で生まれた。発明したのは{佐川眞人|さがわまさと}さん。",
+    "source": {
+      "url": "https://scienceportal.jst.go.jp/explore/highlight/20120605_01/index.html",
+      "title": "世界最強「ネオジム磁石はこうして見つけた」（佐川眞人 氏）",
+      "publisher": "科学技術振興機構（JST）サイエンスポータル",
+      "checked": "2026-12-03",
+      "quote": "私が新磁石を見つけ、1982年に誕生させたのがネオジム磁石です。"
+    }
+  },
+  {
+    "id": "energy-023",
+    "genre": "energy",
+    "text": "{携帯|けいたい}電話をブルブルふるわせる小さなモーターには、ネオジム{磁石|じしゃく}が使われている。",
+    "source": {
+      "url": "https://scienceportal.jst.go.jp/explore/highlight/20120605_01/index.html",
+      "title": "世界最強「ネオジム磁石はこうして見つけた」（佐川眞人 氏）",
+      "publisher": "科学技術振興機構（JST）サイエンスポータル",
+      "checked": "2026-12-03",
+      "quote": "中に入っている超小型振動モーターには、100%ネオジム磁石が使われております。"
+    }
+  },
+  {
+    "id": "energy-024",
+    "genre": "energy",
+    "text": "いま世界で注目の「ペロブスカイト{太陽電池|たいようでんち}」。2009年に最初に考えたのは、日本の{宮坂力|みやさかつとむ}先生。",
+    "source": {
+      "url": "https://www.jst.go.jp/seika/bt107-108.html",
+      "title": "ペロブスカイト太陽電池（事業成果）",
+      "publisher": "科学技術振興機構（JST）",
+      "checked": "2026-12-03",
+      "quote": "このことから、ペロブスカイト太陽電池は、世界で最も注目されており、太陽電池に関する世界中の論文の大半がペロブスカイト太陽電池に関するものになっている。 2009年にこの画期的な太陽電池を最初に提案したのが宮坂力教授で"
+    }
+  },
+  {
+    "id": "energy-025",
+    "genre": "energy",
+    "text": "宮坂先生たちがフィルムで作った新しい太陽電池は、100回{以上|いじょう}曲げても{性能|せいのう}が{変|か}わらなかった。",
+    "source": {
+      "url": "https://www.jst.go.jp/seika/bt107-108.html",
+      "title": "ペロブスカイト太陽電池（事業成果）",
+      "publisher": "科学技術振興機構（JST）",
+      "checked": "2026-12-03",
+      "quote": "宮坂教授らがこのフレキシブル太陽電池を100回以上曲げる試験を実施したところ、その性能が安定していたことも確かめている。 ペロブスカイト太陽電池、効率21.6%の特性 プラスチックフィルムで作る高効率ペロブスカイト太陽電池。100回以上の曲げ試験でも性能は安定したままだった。"
+    }
+  },
+  {
+    "id": "energy-026",
+    "genre": "energy",
+    "text": "{伊能忠敬|いのうただたか}が日本中を{測|はか}りはじめた1800年ごろ、{方位|ほうい}{磁石|じしゃく}の北と地図の北はほぼ同じだった。",
+    "source": {
+      "url": "https://www.gsi.go.jp/buturisokuchi/press_magnetic_charts2020.html",
+      "title": "方位磁石の指す北は動き続けています",
+      "publisher": "国土地理院",
+      "checked": "2026-12-03",
+      "quote": "かつて、伊能忠敬が全国の測量を開始した1800年頃は方位磁石と地図の北はほぼ一致していました。"
+    }
+  },
+  {
+    "id": "energy-027",
+    "genre": "energy",
+    "text": "地球の{磁気|じき}は、南と北が入れかわったことがある。{千葉|ちば}の「チバニアン」がその代表。",
+    "source": {
+      "url": "https://www.gsi.go.jp/buturisokuchi/press_magnetic_charts2020.html",
+      "title": "方位磁石の指す北は動き続けています",
+      "publisher": "国土地理院",
+      "checked": "2026-12-03",
+      "quote": "チバニアン で代表されるように数百万年の間に地球の磁気が南北逆転"
+    }
+  },
+  {
+    "id": "energy-028",
+    "genre": "energy",
+    "text": "日本の電気は、東が50ヘルツ、西が60ヘルツ。でも50ヘルツの{地域|ちいき}の中に、60ヘルツの場所もある。",
+    "source": {
+      "url": "https://www.jstage.jst.go.jp/article/ieejjournal/145/7/145_358/_article/-char/ja",
+      "title": "概説：東日本と西日本の周波数が決まった経緯（電気学会誌 145巻7号）",
+      "publisher": "電気学会（J-STAGE）",
+      "checked": "2026-12-03",
+      "quote": "東日本（東地域）が50 Hz，西日本（中西地域）が60 Hzと認識されるようになったものの （1） ，実は50 Hz地域のなかに60 Hzの地域があったり"
+    }
+  },
+  {
+    "id": "energy-029",
+    "genre": "energy",
+    "text": "「エレクトリシティ（電気）」という{英語|えいご}は、ギリシャ語で{琥珀|こはく}を意味する言葉から作られた。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/timelines/electricity.php",
+      "title": "Energy timelines: Electricity - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "William Gilbert (England) first coined the term electricity from elektron, the Greek word for amber."
+    }
+  },
+  {
+    "id": "energy-030",
+    "genre": "energy",
+    "text": "{紀元前|きげんぜん}600年ごろ、ギリシャのタレスは、{琥珀|こはく}を{絹|きぬ}でこすると物をすいよせることに気づいた。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/timelines/electricity.php",
+      "title": "Energy timelines: Electricity - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "Around 600 BC Thales, a Greek, found that when amber was rubbed with silk, it became electrically charged and attracted objects."
+    }
+  },
+  {
+    "id": "energy-031",
+    "genre": "energy",
+    "text": "電池を発明したのはイタリアのボルタ（1800年）。電気の{単位|たんい}「ボルト」は、この人の名前から。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/timelines/electricity.php",
+      "title": "Energy timelines: Electricity - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "1800 Alessandro Volta (Italy) invented the first electric battery. The term volt is named in his honor."
+    }
+  },
+  {
+    "id": "energy-032",
+    "genre": "energy",
+    "text": "電気の研究で{有名|ゆうめい}なファラデーは、13{歳|さい}で{製本|せいほん}屋の使い走りになり、作った本を全部読んだ。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/famous-people/faraday.php",
+      "title": "Michael Faraday (1791) - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "At age 13, he became an errand boy for a bookbinding shop in London. He read every book that he bound"
+    }
+  },
+  {
+    "id": "energy-033",
+    "genre": "energy",
+    "text": "ファラデーは、{銅|どう}の円ばんをU字形の{磁石|じしゃく}の間で回して電気を作った。これが{初|はじ}めての{発電機|はつでんき}。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/famous-people/faraday.php",
+      "title": "Michael Faraday (1791) - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "Faraday attached two wires through a sliding contact to a copper disc. By rotating the disc between the poles of a horseshoe magnet he obtained a continuous direct current. This was the first generator."
+    }
+  },
+  {
+    "id": "energy-034",
+    "genre": "energy",
+    "text": "{磁気|じき}の強さを表す{単位|たんい}「テスラ」は、{発明家|はつめいか}ニコラ・テスラの名前から来ている。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/famous-people/tesla.php",
+      "title": "Nikola Tesla (1856) - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "the world honored him by naming the unit of magnetic flux density the"
+    }
+  },
+  {
+    "id": "energy-035",
+    "genre": "energy",
+    "text": "風船を{髪|かみ}の毛にこすると{髪|かみ}が立つのは、同じ{種類|しゅるい}の電気どうしが、はなれようとするから。",
+    "source": {
+      "url": "https://www.eia.gov/kids/energy-sources/electricity/science-of-electricity.php",
+      "title": "Science of electricity - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "Have you ever made your hair stand straight up by rubbing a balloon on it? If so, you moved electrons into your hair from the balloon. The electrons all have the same electrical charge and push away from each other"
+    }
+  },
+  {
+    "id": "energy-036",
+    "genre": "energy",
+    "text": "{白熱|はくねつ}電球は、使った電気の{約|やく}10%しか光にならない。のこりの90%は{熱|ねつ}になってしまう。",
+    "source": {
+      "url": "https://www.eia.gov/kids/using-and-saving-energy/homes.php",
+      "title": "Energy use in homes - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "These bulbs convert only about 10% of the electricity they use into light; the other 90% is converted into heat."
+    }
+  },
+  {
+    "id": "energy-037",
+    "genre": "energy",
+    "text": "LEDの明かりは{最長|さいちょう}10万時間ももつ。{白熱|はくねつ}電球は1000時間くらい。",
+    "source": {
+      "url": "https://www.nobelprize.org/prizes/physics/2014/press-release/",
+      "title": "The Nobel Prize in Physics 2014 - Press release",
+      "publisher": "The Royal Swedish Academy of Sciences（NobelPrize.org）",
+      "checked": "2026-12-03",
+      "quote": "LEDs last up to 100,000 hours, compared to 1,000 for incandescent bulbs"
+    }
+  },
+  {
+    "id": "energy-038",
+    "genre": "energy",
+    "text": "赤と緑のLEDは前からあった。でも青いLEDがないと、白い明かりは作れなかった。",
+    "source": {
+      "url": "https://www.nobelprize.org/prizes/physics/2014/press-release/",
+      "title": "The Nobel Prize in Physics 2014 - Press release",
+      "publisher": "The Royal Swedish Academy of Sciences（NobelPrize.org）",
+      "checked": "2026-12-03",
+      "quote": "Red and green diodes had been around for a long time but without blue light, white lamps could not be created."
+    }
+  },
+  {
+    "id": "energy-039",
+    "genre": "energy",
+    "text": "{最初|さいしょ}のころの太陽電池は、日光のエネルギーの1%も電気にできなかった。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/timelines/photovoltaic.php",
+      "title": "Energy timelines: Photovoltaic - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "The first PV cells were very inefficient, converting less than 1% of radiant energy into electricity."
+    }
+  },
+  {
+    "id": "energy-040",
+    "genre": "energy",
+    "text": "1830年代、イギリスの天文学者ハーシェルは、アフリカで太陽の光を集める箱を使って{料理|りょうり}をした。",
+    "source": {
+      "url": "https://www.eia.gov/kids/energy-sources/solar/",
+      "title": "Solar explained - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "In the 1830s, British astronomer John Herschel used a solar oven to cook during an expedition to Africa."
+    }
+  },
+  {
+    "id": "energy-041",
+    "genre": "energy",
+    "text": "{最初|さいしょ}の風車はペルシャで作られ、水をくみ上げたり、{穀物|こくもつ}を{粉|こな}にしたりするのに使われた。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/timelines/wind.php",
+      "title": "Energy timelines: Wind - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "The first windmills were developed in Persia for pumping water and grinding grain."
+    }
+  },
+  {
+    "id": "energy-042",
+    "genre": "energy",
+    "text": "アメリカの西部へ人が{移|うつ}り住んだころ、600万{基|き}もの風車が立った。",
+    "source": {
+      "url": "https://www.eia.gov/kids/history-of-energy/timelines/wind.php",
+      "title": "Energy timelines: Wind - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "Six million windmills sprang up across America as settlers moved west."
+    }
+  },
+  {
+    "id": "energy-043",
+    "genre": "energy",
+    "text": "{紀元前|きげんぜん}5000年には、人は風の力でナイル川の船を進めていた。",
+    "source": {
+      "url": "https://www.eia.gov/kids/energy-sources/wind/",
+      "title": "Wind explained - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "People used wind energy to propel boats along the Nile River as early as 5,000 BC."
+    }
+  },
+  {
+    "id": "energy-044",
+    "genre": "energy",
+    "text": "いちばん大きな{風力|ふうりょく}発電の風車は、20{階|かい}だてのビルと同じくらいの高さがある。",
+    "source": {
+      "url": "https://www.eia.gov/kids/energy-sources/wind/",
+      "title": "Wind explained - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "The largest horizontal-axis turbines are as tall as 20-story buildings and have blades more than 100 feet long."
+    }
+  },
+  {
+    "id": "energy-045",
+    "genre": "energy",
+    "text": "{縦|たて}の{軸|じく}で回る風車には、大きなあわ立て{器|き}みたいな形のものがある。",
+    "source": {
+      "url": "https://www.eia.gov/kids/energy-sources/wind/",
+      "title": "Wind explained - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "Vertical-axis turbines look like egg beaters"
+    }
+  },
+  {
+    "id": "energy-046",
+    "genre": "energy",
+    "text": "ダムには、魚が通れる「魚のはしご」や「魚のエレベーター」がついていることがある。",
+    "source": {
+      "url": "https://www.energy.gov/articles/top-10-things-you-didnt-know-about-hydropower",
+      "title": "Top 10 Things You Didn't Know about Hydropower",
+      "publisher": "U.S. Department of Energy",
+      "checked": "2026-12-03",
+      "quote": "Fish ladders and fish elevators are just some of the techniques used to help fish migrate"
+    }
+  },
+  {
+    "id": "energy-047",
+    "genre": "energy",
+    "text": "1881年、ナイアガラの{滝|たき}の水で作った電気は、夜に{観光客|かんこうきゃく}のための明かりをともした。",
+    "source": {
+      "url": "https://www.energy.gov/articles/top-10-things-you-didnt-know-about-hydropower",
+      "title": "Top 10 Things You Didn't Know about Hydropower",
+      "publisher": "U.S. Department of Energy",
+      "checked": "2026-12-03",
+      "quote": "built in 1881 when Charles Brush connected a generator to turbines powered by the falls and used the electricity to power nighttime lighting for visiting tourists."
+    }
+  },
+  {
+    "id": "energy-048",
+    "genre": "energy",
+    "text": "水を高い所へくみ上げてためる発電所は、ふつう、作る電気よりくみ上げに使う電気のほうが多い。",
+    "source": {
+      "url": "https://www.eia.gov/kids/energy-sources/hydropower/",
+      "title": "Hydropower explained - Energy Kids",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "checked": "2026-12-03",
+      "quote": "Pumped-storage hydroelectric systems generally use more electricity to pump water to the upper water storage reservoirs than they produce with the stored water."
+    }
+  },
+  {
+    "id": "energy-049",
+    "genre": "energy",
+    "text": "かみなりが通ると、まわりの空気は太陽の表面の5{倍|ばい}も{熱|あつ}くなる。",
+    "source": {
+      "url": "https://www.weather.gov/safety/lightning-temperature",
+      "title": "How Hot Is Lightning?",
+      "publisher": "NOAA National Weather Service",
+      "checked": "2026-12-03",
+      "quote": "lightning can heat the air it passes through to 50,000 degrees Fahrenheit (5 times hotter than the surface of the sun)"
+    }
+  },
+  {
+    "id": "energy-050",
+    "genre": "energy",
+    "text": "デンキウナギは{最大|さいだい}800ボルトの電気を出せる。じつはウナギより、ナマズやコイに近い魚。",
+    "source": {
+      "url": "https://nationalzoo.si.edu/animals/electric-eel",
+      "title": "Electric eel",
+      "publisher": "Smithsonian's National Zoo & Conservation Biology Institute",
+      "checked": "2026-12-03",
+      "quote": "The electric eel is more closely related to catfish and carp than to other eel families. They are capable of generating up to 800 volts of electricity!"
+    }
+  }
+]

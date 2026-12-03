@@ -31,6 +31,8 @@ test("子ども向けでない言葉は失敗する。「〜したばかり」�
   assert.deepEqual(validateTrivia([{ ...good, text: "お札の紙にはアバカも使う。" }]), []);
   assert.ok(validateTrivia([{ ...good, text: "アホなはなし。" }]).length > 0);
   assert.ok(validateTrivia([{ ...good, text: "バカなはなし。" }]).length > 0);
+  assert.deepEqual(validateTrivia([{ ...good, text: "ペロブスカイト太陽電池。" }]), []);
+  assert.ok(validateTrivia([{ ...good, text: "ブスなはなし。" }]).length > 0);
 });
 
 test("ウィキペディアやトップページは出典にできない", () => {
