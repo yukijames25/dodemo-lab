@@ -11,6 +11,12 @@ export const GENRES = {
   japan: { label: "にっぽん", icon: "img/japan.webp" },
   gourmet: { label: "にっぽんの\u200Bグルメ", icon: "img/gourmet.webp" },
   world: { label: "せかいの\u200Bグルメ", icon: "img/world.webp" },
+  landmark: { label: "せかいの\u200Bたてもの", icon: "img/landmark.webp" },
+  sea: { label: "うみの\u200Bいきもの", icon: "img/sea.webp" },
+  nature: { label: "むし・\u200Bしょくぶつ", icon: "img/nature.webp" },
+  money: { label: "おかね", icon: "img/money.webp" },
+  history: { label: "れきし", icon: "img/history.webp" },
+  sports: { label: "スポーツ", icon: "img/sports.webp" },
 };
 
 export const esc = (s) =>

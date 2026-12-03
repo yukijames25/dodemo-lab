@@ -2,7 +2,7 @@
 いらすとやの利用規約（https://www.irasutoya.com/p/terms.html）にしたがって、サイトのデザインの一部として使っています。
 これらの画像はリポジトリの MIT ライセンスの対象外です。画像だけを取り出して素材として再配布することはできません。
 
-使っている素材（17点）：
+使っている素材（23点。このサイトは広告などのない非商用のサイトです）：
 - いろいろな表情の博士のイラスト（https://www.irasutoya.com/2020/09/blog-post_4.html）
 - 実験に失敗した博士のイラスト（https://www.irasutoya.com/2019/05/blog-post_73.html）
 - ゾウの顔のイラスト（https://www.irasutoya.com/2015/01/blog-post_21.html）
@@ -17,3 +17,9 @@
 - 地域別に色分けされた日本地図のイラスト（https://www.irasutoya.com/2014/01/blog-post_2056.html）
 - 駅弁のイラスト（https://www.irasutoya.com/2014/01/blog-post_4019.html）
 - いろいろな向きの地球儀のイラスト（https://www.irasutoya.com/2016/10/blog-post_30.html）
+- エッフェル塔のイラスト（https://www.irasutoya.com/2012/07/blog-post_824.html）
+- マッコウクジラのイラスト（https://www.irasutoya.com/2015/06/blog-post_454.html）
+- カブトムシのイラスト（オス）（https://www.irasutoya.com/2013/01/blog-post_4023.html）
+- 両替のイラスト「小銭とお札のイラスト」（https://www.irasutoya.com/2013/08/blog-post_7311.html）
+- 埴輪のイラスト（https://www.irasutoya.com/2014/07/blog-post_4644.html）
+- サッカーボールのイラスト（https://www.irasutoya.com/2012/12/blog-post_11.html）
