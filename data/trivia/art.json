@@ -1,0 +1,530 @@
+[
+  {
+    "id": "art-001",
+    "genre": "art",
+    "text": "{文楽|ぶんらく}の{人形|にんぎょう}は、1体を3人で動かす。頭と右手の{係|かかり}、左手の{係|かかり}、足の{係|かかり}。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/ningyo/shikumi1.html",
+      "title": "遣うしくみ：1体を3人で遣う｜人形｜人形浄瑠璃 文楽",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "人形のかしらと右手を遣う「主遣い（おもづかい）」、左手を遣う「左遣い（ひだりづかい）」、足を遣う「足遣い（あしづかい）」の3人で1体の人形を遣います"
+    }
+  },
+  {
+    "id": "art-002",
+    "genre": "art",
+    "text": "{文楽|ぶんらく}で{人形|にんぎょう}の頭を動かす人は、20〜50cmもある高い{下駄|げた}をはいている。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/ningyo/shikumi1.html",
+      "title": "遣うしくみ：1体を3人で遣う｜人形｜人形浄瑠璃 文楽",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "「舞台下駄（ぶたいげた）」とよばれる20cm～50cmほどの高い下駄を履いています"
+    }
+  },
+  {
+    "id": "art-003",
+    "genre": "art",
+    "text": "{伝統芸能|でんとうげいのう}の{舞台|ぶたい}では、黒は「見えない」というお{約束|やくそく}。だから黒い{衣装|いしょう}の人も見えないことになっている。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/ningyo/shikumi1.html",
+      "title": "遣うしくみ：1体を3人で遣う｜人形｜人形浄瑠璃 文楽",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "伝統芸能の舞台上では、黒は「見えない」という約束事があり、黒衣も見えないことになっています"
+    }
+  },
+  {
+    "id": "art-004",
+    "genre": "art",
+    "text": "{文楽|ぶんらく}の女の{人形|にんぎょう}には、ふつう足がない。着物のすそを指で動かして、足があるように見せる。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/ningyo/shikumi2.html",
+      "title": "遣うしくみ：人形の構造｜人形｜人形浄瑠璃 文楽",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "女方の人形には基本的に足はなく、足遣いが着物の裾の裏側（フキ先）を指でつまんで動かすことで、足があるように見せています"
+    }
+  },
+  {
+    "id": "art-005",
+    "genre": "art",
+    "text": "{文楽|ぶんらく}の{人形|にんぎょう}の{肩|かた}の丸みは、うすく切ったヘチマを重ねてぬいつけて作っている。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/ningyo/shikumi2.html",
+      "title": "遣うしくみ：人形の構造｜人形｜人形浄瑠璃 文楽",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "肩の部分にはその丸みを表現するために、薄く切ったヘチマを重ねて縫い付けています"
+    }
+  },
+  {
+    "id": "art-006",
+    "genre": "art",
+    "text": "{文楽|ぶんらく}の{人形|にんぎょう}の頭は{約|やく}80{種類|しゅるい}。かつらや顔の色をかえて、1つの頭でいくつもの{役|やく}をする。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/ningyo/kashira1.html",
+      "title": "かしら：かしらの種類｜人形｜人形浄瑠璃 文楽",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "約80種類に分類されます。身分や階級、役柄に応じて鬘（かづら）を付け替え、顔色を塗り替えたりして、1つのかしらをいくつもの役に用います"
+    }
+  },
+  {
+    "id": "art-007",
+    "genre": "art",
+    "text": "{文楽|ぶんらく}の{人形|にんぎょう}の顔にぬる白い{絵|え}の{具|ぐ}「{胡粉|ごふん}」は、貝がらから作られている。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/ningyo/kashira1.html",
+      "title": "かしら：かしらの種類｜人形｜人形浄瑠璃 文楽",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "胡粉（ごふん：貝殻を原料とした白い水性の顔料）"
+    }
+  },
+  {
+    "id": "art-008",
+    "genre": "art",
+    "text": "{三味線|しゃみせん}の糸は{絹|きぬ}でできている。黄色いのは、ウコンの{粉|こな}でそめているから。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/shamisen/shikumi1.html",
+      "title": "弾くしくみ：役割と種類｜三味線｜人形浄瑠璃 文楽",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "三味線の糸は絹糸でできていて、絹糸を必要な太さに撚（よ）って、糊で固めています。色が黄色いのはウコン粉で染めているためです"
+    }
+  },
+  {
+    "id": "art-009",
+    "genre": "art",
+    "text": "{尺八|しゃくはち}という名前は、ふつうの長さが「1{尺|しゃく}8{寸|すん}」（{約|やく}54cm）だから。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/shiru/koegakki/gakki/kangakki/index.html",
+      "title": "管楽器｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "標準となる長さが「1尺8寸（約54cm）」なので尺八とよばれます"
+    }
+  },
+  {
+    "id": "art-010",
+    "genre": "art",
+    "text": "{能|のう}などで使う{大鼓|おおつづみ}は、かわいた大きな音を出すため、{演奏|えんそう}の前に{革|かわ}を火であぶってかわかす。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/shiru/koegakki/gakki/dagakki/index.html",
+      "title": "打楽器｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "乾いた大きな音を出すために、演奏前に革を火にあてて乾燥させます"
+    }
+  },
+  {
+    "id": "art-011",
+    "genre": "art",
+    "text": "「{箏|こと}」と「{琴|こと}」は、見た目はにているけど、ちがう{楽器|がっき}。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/shiru/koegakki/gakki/gengakki/index.html",
+      "title": "弦楽器｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "見た目は似ていますが「箏」と「琴」は異なる楽器です"
+    }
+  },
+  {
+    "id": "art-012",
+    "genre": "art",
+    "text": "17本の糸をはった{箏|こと}がある。{低|ひく}い音を出すために、{大正|たいしょう}時代に考え出された。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/shiru/koegakki/gakki/gengakki/index.html",
+      "title": "弦楽器｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "17本の弦を張った箏です。箏で低音を出すために、大正時代（1912-1926）に考案されました"
+    }
+  },
+  {
+    "id": "art-013",
+    "genre": "art",
+    "text": "「{当|あた}り{鉦|がね}」という{楽器|がっき}は、先にシカの{角|つの}がついたばちでたたいて鳴らす。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/shiru/koegakki/gakki/dagakki/index.html",
+      "title": "打楽器｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "鉦の内側を角撞木（つのしゅもく）とよばれる先端に鹿の角のついた桴で打ちます"
+    }
+  },
+  {
+    "id": "art-014",
+    "genre": "art",
+    "text": "{三味線|しゃみせん}のルーツは中国の{楽器|がっき}。{琉球|りゅうきゅう}で{三線|さんしん}になり、それが{本土|ほんど}に{伝|つた}わって{三味線|しゃみせん}になった。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/shiru/koegakki/gakki/gengakki/index.html",
+      "title": "弦楽器｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "中国のサンシェン（三弦）が琉球王国に伝わり、改良されて三線（さんしん）となりました。それが後に本土へ伝わり、三味線となりました"
+    }
+  },
+  {
+    "id": "art-015",
+    "genre": "art",
+    "text": "{胡弓|こきゅう}は、日本の{伝統|でんとう}{楽器|がっき}の中ではとくべつ。弓で糸をこすって音を出す。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/shiru/koegakki/gakki/gengakki/index.html",
+      "title": "弦楽器｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "日本の伝統楽器の中では珍しい、弓で弦をこすって音を出す楽器です"
+    }
+  },
+  {
+    "id": "art-016",
+    "genre": "art",
+    "text": "{歌舞伎|かぶき}のおどりでは、{扇|おうぎ}をヒラヒラさせて、風や波をあらわすことがある。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/youso/kodougu/index.html",
+      "title": "歌舞伎舞踊｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "扇はヒラヒラとさせて風や波を表現したり"
+    }
+  },
+  {
+    "id": "art-017",
+    "genre": "art",
+    "text": "{歌舞伎|かぶき}の早がわり「引き{抜|ぬ}き」。2{枚|まい}の{衣装|いしょう}をぬい合わせておき、糸を{抜|ぬ}くと上の1{枚|まい}がパッとはがれる。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/yougo/ha.html",
+      "title": "歌舞伎舞踊｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "２枚の衣裳を重ねて縫い合わせ、その糸を抜いて上の衣裳を引っ張るとパッとはがれて、下の衣裳が現れる"
+    }
+  },
+  {
+    "id": "art-018",
+    "genre": "art",
+    "text": "{能舞台|のうぶたい}の柱は、お面で前が見えにくい{役者|やくしゃ}が、立つ{場所|ばしょ}をたしかめる目じるしになる。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc9/kouzou/stage/tokusyoku.html",
+      "title": "能・世阿弥｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "能面で視界をさえぎられた演者が位置を確認するための重要な目印にもなっています"
+    }
+  },
+  {
+    "id": "art-019",
+    "genre": "art",
+    "text": "{能|のう}で、お面をつけない{素顔|すがお}のことを「{直面|ひためん}」という。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc9/kouzou/mask_custome/mask/index.html",
+      "title": "能・世阿弥｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "面を着けない素顔の場合を「直面（ひためん）」と言います"
+    }
+  },
+  {
+    "id": "art-020",
+    "genre": "art",
+    "text": "{能舞台|のうぶたい}の{幕|まく}のむこうには「{鏡|かがみ}の間」がある。全身がうつる大きな{鏡|かがみ}の前で、お面をつける。",
+    "source": {
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc9/kouzou/stage/tokusyoku.html",
+      "title": "能・世阿弥｜文化デジタルライブラリー",
+      "publisher": "独立行政法人日本芸術文化振興会（文化デジタルライブラリー）",
+      "checked": "2026-12-03",
+      "quote": "役者の姿全体を映すことのできる大きな鏡が置いてあるのでこう呼ばれます。楽屋で装束（しょうぞく）を着けたシテは、鏡の間で能面を着け"
+    }
+  },
+  {
+    "id": "art-021",
+    "genre": "art",
+    "text": "ゴッホの「ひまわり」は1まいではない。1888〜1889年に、ぜんぶで7まいかいた。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers",
+      "title": "Vincent van Gogh | Sunflowers | NG3863 | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "Van Gogh painted seven versions in total between 1888 and 1889"
+    }
+  },
+  {
+    "id": "art-022",
+    "genre": "art",
+    "text": "ゴッホは絵に「ヴィンセント」と下の名前だけサインした。名字をうまく{発音|はつおん}できない人が多かったから。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers",
+      "title": "Vincent van Gogh | Sunflowers | NG3863 | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "using his first name only as people found it difficult to pronounce his last name"
+    }
+  },
+  {
+    "id": "art-023",
+    "genre": "art",
+    "text": "ゴッホは「ひまわり」の{最初|さいしょ}の4まいを、たった1週間でかいた。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers",
+      "title": "Vincent van Gogh | Sunflowers | NG3863 | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "Van Gogh painted the first four versions of his sunflowers in just one week"
+    }
+  },
+  {
+    "id": "art-024",
+    "genre": "art",
+    "text": "ゴッホの{自画像|じがぞう}は、{絵|え}と{素描|そびょう}をあわせて39{点|てん}のこっている。",
+    "source": {
+      "url": "https://www.vangoghmuseum.nl/en/art-and-stories/vincent-van-gogh-faq/why-did-vincent-paint-so-many-self-portraits",
+      "title": "Why Did Vincent van Gogh Paint So Many Self-Portraits? - Van Gogh Museum",
+      "publisher": "Van Gogh Museum",
+      "checked": "2026-12-03",
+      "quote": "Thirty-nine of Van Gogh’s self-portraits remain, both drawings and paintings"
+    }
+  },
+  {
+    "id": "art-025",
+    "genre": "art",
+    "text": "モナ・リザは、キャンバス（{布|ぬの}）ではなく、ポプラの木の{板|いた}にかかれている。",
+    "source": {
+      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
+      "title": "From the 'Mona Lisa' to 'The Wedding Feast at Cana' - The Salle des États",
+      "publisher": "Musée du Louvre",
+      "checked": "2026-12-03",
+      "quote": "the work was not painted on canvas, but on a panel of poplar wood"
+    }
+  },
+  {
+    "id": "art-026",
+    "genre": "art",
+    "text": "ルーブル{美術館|びじゅつかん}でいちばん大きい{絵|え}「カナの{婚礼|こんれい}」は、高さ6m{以上|いじょう}、はば{約|やく}10m。",
+    "source": {
+      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
+      "title": "From the 'Mona Lisa' to 'The Wedding Feast at Cana' - The Salle des États",
+      "publisher": "Musée du Louvre",
+      "checked": "2026-12-03",
+      "quote": "At over 6 metres high and almost 10 metres wide, The Wedding Feast at Cana is the biggest painting in the Louvre"
+    }
+  },
+  {
+    "id": "art-027",
+    "genre": "art",
+    "text": "青い{絵|え}の{具|ぐ}「ウルトラマリン」は、石のラピスラズリから作る。いちばん上等なものは金より高かった。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/podcast/colour-stories-blue",
+      "title": "Colour Stories Blue | Podcast | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "Because lapis lazuli was difficult to acquire, ultramarine blue was incredibly expensive. The very best grades could be worth more than gold"
+    }
+  },
+  {
+    "id": "art-028",
+    "genre": "art",
+    "text": "「ウルトラマリン」という色の名前は、ラテン語で「海のむこう」という{意味|いみ}。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/podcast/colour-stories-blue",
+      "title": "Colour Stories Blue | Podcast | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "Its name comes from the medieval Latin ‘ultramarinus' meaning 'beyond the sea’"
+    }
+  },
+  {
+    "id": "art-029",
+    "genre": "art",
+    "text": "むかしヨーロッパの赤い{絵|え}の{具|ぐ}には、かわかした虫からとった色を使うものがあった。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/learning/teachers-and-schools/picture-in-focus/cross-curricular-ideas/art-trade",
+      "title": "Cross-curricular ideas: Art, trade, development | Teachers and schools | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "For red paint, pigment was made from the bright red dye extracted from dried insects"
+    }
+  },
+  {
+    "id": "art-030",
+    "genre": "art",
+    "text": "むかしの{紫|むらさき}の{染料|せんりょう}「ティリアンパープル」は、海の{巻|ま}き貝から作られていた。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/podcast/colour-stories-purple",
+      "title": "Colour Stories Purple | Podcast | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "the purple dye known as Tyrian purple originates from mucus produced by sea snails in the Murex family"
+    }
+  },
+  {
+    "id": "art-031",
+    "genre": "art",
+    "text": "人工の{紫|むらさき}の{染料|せんりょう}は1856年、ある学生がぐうぜん見つけた。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/podcast/colour-stories-purple",
+      "title": "Colour Stories Purple | Podcast | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "It wasn’t until 1856 that a synthetic alternative to Tyrian purple was discovered, accidentally, by William Perkins who was working as a student"
+    }
+  },
+  {
+    "id": "art-032",
+    "genre": "art",
+    "text": "{英語|えいご}では、くだもののオレンジが来る前、オレンジ色は「黄色っぽい赤」とよばれていた。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/podcast/colour-stories-orange",
+      "title": "Colour Stories Orange | Podcast | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "Before the arrival of the fruit, the colour was referred to as ‘yellow-red’"
+    }
+  },
+  {
+    "id": "art-033",
+    "genre": "art",
+    "text": "黒い{絵|え}の{具|ぐ}「ランプブラック」は、ろうそくやランプのすすを集めて作る。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/podcast/colour-stories-black",
+      "title": "Colour Stories Black | Podcast | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "the first step was simply collecting soot from candles or oil lamps"
+    }
+  },
+  {
+    "id": "art-034",
+    "genre": "art",
+    "text": "画家ターナーは、一度売った自分の{絵|え}を、売ったときより高いねだんで買いもどした。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/podcast/colour-stories-yellow",
+      "title": "Colour Stories Yellow | Podcast | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "as he bought it back at a higher price after it had been sold"
+    }
+  },
+  {
+    "id": "art-035",
+    "genre": "art",
+    "text": "ファン・エイクの{絵|え}には、{鏡|かがみ}の上に「ファン・エイクここにいた 1434」というサインがある。",
+    "source": {
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "title": "Jan van Eyck | The Arnolfini Portrait | NG186 | National Gallery, London",
+      "publisher": "The National Gallery, London",
+      "checked": "2026-12-03",
+      "quote": "Immediately above the mirror is a flamboyant signature: Johannes de Eyck fuit hic. 1434"
+    }
+  },
+  {
+    "id": "art-036",
+    "genre": "art",
+    "text": "「{見返|みかえ}り{美人図|びじんず}」をかいた{菱川師宣|ひしかわもろのぶ}は、もともと着物をかざる{職人|しょくにん}「{縫箔師|ぬいはくし}」だった。",
+    "source": {
+      "url": "https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=a60",
+      "title": "見返り美人図｜名品ギャラリー｜東京国立博物館",
+      "publisher": "東京国立博物館",
+      "checked": "2026-12-03",
+      "quote": "縫箔師であった師宣の描く艶やかな衣装の女性像"
+    }
+  },
+  {
+    "id": "art-037",
+    "genre": "art",
+    "text": "{国立西洋美術館|こくりつせいようびじゅつかん}は1959年、フランスから日本にもどった「{松方|まつかた}コレクション」のために作られた。",
+    "source": {
+      "url": "https://www.nmwa.go.jp/jp/about/matsukata.html",
+      "title": "松方コレクション｜国立西洋美術館",
+      "publisher": "国立西洋美術館",
+      "checked": "2026-12-03",
+      "quote": "国立西洋美術館は1959（昭和34）年、フランス政府から日本へ寄贈返還された「松方コレクション」を保存・公開するために設立されました"
+    }
+  },
+  {
+    "id": "art-038",
+    "genre": "art",
+    "text": "{松方幸次郎|まつかたこうじろう}がパリの{宝石商|ほうせきしょう}から買った{浮世絵|うきよえ}{約|やく}8千点は、今は{東京国立博物館|とうきょうこくりつはくぶつかん}にある。",
+    "source": {
+      "url": "https://www.nmwa.go.jp/jp/about/matsukata.html",
+      "title": "松方コレクション｜国立西洋美術館",
+      "publisher": "国立西洋美術館",
+      "checked": "2026-12-03",
+      "quote": "現在は東京国立博物館が所蔵する、パリの宝石商アンリ・ヴェヴェールから買い受けた浮世絵コレクション約8千点"
+    }
+  },
+  {
+    "id": "art-039",
+    "genre": "art",
+    "text": "ロダンの「考える人」は、はじめは大きな{門|もん}の{彫刻|ちょうこく}「{地獄|じごく}の{門|もん}」の一部だった。あとで1つの{作品|さくひん}になった。",
+    "source": {
+      "url": "https://www.nmwa.go.jp/jp/collection/1959-0040.html",
+      "title": "考える人（拡大作）｜国立西洋美術館",
+      "publisher": "国立西洋美術館",
+      "checked": "2026-12-03",
+      "quote": "《地獄の門》から独立した《考える人》は"
+    }
+  },
+  {
+    "id": "art-040",
+    "genre": "art",
+    "text": "2025年、{国立西洋美術館|こくりつせいようびじゅつかん}は、もっているロダンの{彫刻|ちょうこく}60点ぜんぶの3Dモデルを{公開|こうかい}した。",
+    "source": {
+      "url": "https://www.nmwa.go.jp/jp/information/pdf/20250408_press.pdf",
+      "title": "プレスリリース 国立西洋美術館のロダン彫刻全60点の3Dモデルを公開！",
+      "publisher": "国立西洋美術館",
+      "checked": "2026-12-03",
+      "quote": "2025年4月8日 国立西洋美術館のロダン彫刻全60点の3Dモデルを公開"
+    }
+  },
+  {
+    "id": "art-041",
+    "genre": "art",
+    "text": "{葛飾北斎|かつしかほくさい}の「{北斎漫画|ほくさいまんが}」は15{編|へん}もあり、えがかれた{絵|え}は{約|やく}3900。",
+    "source": {
+      "url": "https://hokusai-museum.jp/modules/Collection/collections/view/93?lang=ja",
+      "title": "すみだ北斎美術館 - 北斎漫画 初編",
+      "publisher": "すみだ北斎美術館",
+      "checked": "2026-12-03",
+      "quote": "十五編からなる北斎の代表的な絵手本。総図数は約3900"
+    }
+  },
+  {
+    "id": "art-042",
+    "genre": "art",
+    "text": "フランスの画家リヴィエールは、{北斎|ほくさい}の「{冨嶽|ふがく}三十六景」をまねて「エッフェル{塔|とう}三十六景」を作った。",
+    "source": {
+      "url": "https://hokusai-museum.jp/modules/Page/pages/view/401?lang=ja",
+      "title": "すみだ北斎美術館 - 北斎について",
+      "publisher": "すみだ北斎美術館",
+      "checked": "2026-12-03",
+      "quote": "「冨嶽三十六景」を下敷きに「エッフェル塔三十六景」という版画シリーズを制作し"
+    }
+  },
+  {
+    "id": "art-043",
+    "genre": "art",
+    "text": "フランスのガラス{工芸家|こうげいか}ガレは、「{北斎漫画|ほくさいまんが}」のコイをもようにした花びんを作った。",
+    "source": {
+      "url": "https://hokusai-museum.jp/modules/Page/pages/view/401?lang=ja",
+      "title": "すみだ北斎美術館 - 北斎について",
+      "publisher": "すみだ北斎美術館",
+      "checked": "2026-12-03",
+      "quote": "『北斎漫画』の鯉を図案に取り入れた花瓶を世に送り出しています"
+    }
+  },
+  {
+    "id": "art-044",
+    "genre": "art",
+    "text": "ヴァイオリンの形は、16{世紀|せいき}のはじめにヨーロッパで生まれてから、今まで{変|か}わっていない。",
+    "source": {
+      "url": "https://www.gakkihaku.jp/mgr/wp-content/uploads/2020/09/%E3%81%9F%E3%82%88%E3%82%8ANo.132-1.pdf",
+      "title": "浜松市楽器博物館だより No.132",
+      "publisher": "浜松市楽器博物館",
+      "checked": "2026-12-03",
+      "quote": "ヴァイオリンは 16 世紀初頭にヨーロッパに出現して以来、 今日に至るまで、 その形は変わっていません。"
+    }
+  }
+]

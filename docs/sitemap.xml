@@ -2,7 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://yukijames25.github.io/dodemo-lab/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/animal.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/g/art.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/body.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/g/dino.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/g/earth.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/g/energy.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/food.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/gourmet.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/history.html</loc><lastmod>2026-12-03</lastmod></url>
@@ -10,10 +14,15 @@
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/landmark.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/money.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/nature.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/g/post.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/ride.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/g/school.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/sea.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/g/sky.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/space.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/sports.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/g/tech.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/g/weather.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/word.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/g/world.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/animal-001.html</loc><lastmod>2026-12-03</lastmod></url>
@@ -48,6 +57,50 @@
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/animal-030.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/animal-031.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/animal-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-001.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-002.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-003.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-004.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-005.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-006.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-007.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-008.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-009.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-010.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-011.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-012.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-013.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-014.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-015.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-016.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-017.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-018.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-019.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-020.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-021.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-022.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-023.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-024.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-025.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-026.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-027.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-028.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-029.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-030.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-031.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-033.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-034.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-035.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-036.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-037.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-038.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-039.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-040.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-041.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-042.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-043.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/art-044.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/body-001.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/body-003.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/body-004.html</loc><lastmod>2026-12-03</lastmod></url>
@@ -77,6 +130,165 @@
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/body-030.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/body-031.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/body-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-001.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-002.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-003.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-004.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-005.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-006.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-007.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-008.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-009.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-010.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-011.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-012.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-013.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-014.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-015.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-016.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-017.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-018.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-019.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-020.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-021.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-022.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-023.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-024.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-025.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-026.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-027.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-028.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-029.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-030.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-031.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-033.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-034.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-035.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-036.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-037.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-038.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-039.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-040.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-041.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-042.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-043.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-044.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-045.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-046.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-047.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-048.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-049.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-050.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-051.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-052.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-053.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-054.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/dino-055.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-001.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-002.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-003.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-004.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-005.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-006.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-007.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-008.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-009.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-010.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-011.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-012.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-013.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-014.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-015.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-016.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-017.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-018.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-019.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-020.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-021.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-022.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-023.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-024.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-025.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-026.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-027.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-028.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-029.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-030.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-031.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-033.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-034.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-035.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-036.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-037.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-038.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-039.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-040.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-041.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-042.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-043.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-044.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-046.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-047.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-048.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-049.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-050.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-051.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-052.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-053.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-054.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/earth-055.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-001.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-002.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-003.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-004.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-005.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-006.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-007.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-008.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-009.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-010.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-011.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-012.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-013.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-014.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-015.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-016.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-017.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-018.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-019.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-020.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-021.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-022.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-023.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-024.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-025.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-026.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-027.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-028.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-029.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-030.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-031.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-033.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-034.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-035.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-036.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-037.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-038.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-039.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-040.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-041.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-042.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-043.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-044.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-045.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-046.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-047.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-048.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-049.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/energy-050.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/food-001.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/food-002.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/food-003.html</loc><lastmod>2026-12-03</lastmod></url>
@@ -490,6 +702,56 @@
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/nature-045.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/nature-046.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/nature-047.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-001.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-002.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-003.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-004.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-005.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-006.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-007.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-008.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-009.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-010.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-011.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-012.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-013.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-014.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-015.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-016.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-017.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-018.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-019.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-020.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-021.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-022.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-023.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-024.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-025.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-026.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-027.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-028.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-029.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-030.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-031.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-033.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-034.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-035.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-036.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-037.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-038.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-039.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-040.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-041.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-042.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-043.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-044.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-045.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-046.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-047.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-048.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-049.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/post-050.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/ride-001.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/ride-002.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/ride-003.html</loc><lastmod>2026-12-03</lastmod></url>
@@ -522,6 +784,55 @@
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/ride-030.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/ride-031.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/ride-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-001.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-002.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-003.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-004.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-005.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-006.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-007.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-008.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-009.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-010.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-011.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-012.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-013.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-014.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-015.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-016.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-017.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-018.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-019.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-020.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-021.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-022.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-023.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-024.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-025.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-026.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-027.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-028.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-029.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-030.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-031.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-033.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-034.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-035.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-036.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-037.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-038.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-039.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-040.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-041.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-042.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-043.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-044.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-045.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-046.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-047.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-049.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/school-050.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/sea-001.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/sea-002.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/sea-003.html</loc><lastmod>2026-12-03</lastmod></url>
@@ -572,6 +883,56 @@
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/sea-048.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/sea-049.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/sea-050.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-001.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-002.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-003.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-004.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-005.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-006.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-007.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-008.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-009.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-010.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-011.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-012.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-013.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-014.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-015.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-016.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-017.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-018.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-019.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-020.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-021.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-022.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-023.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-024.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-025.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-026.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-027.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-028.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-029.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-030.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-031.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-033.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-034.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-035.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-036.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-037.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-038.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-039.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-040.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-041.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-042.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-043.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-044.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-045.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-046.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-047.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-048.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-049.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/sky-050.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/space-001.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/space-002.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/space-003.html</loc><lastmod>2026-12-03</lastmod></url>
@@ -649,6 +1010,110 @@
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/sports-043.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/sports-044.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/sports-045.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-001.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-002.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-003.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-004.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-005.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-006.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-007.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-008.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-009.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-010.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-011.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-012.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-013.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-014.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-015.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-016.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-017.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-018.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-019.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-020.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-021.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-022.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-023.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-024.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-025.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-026.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-027.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-028.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-029.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-030.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-031.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-033.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-034.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-035.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-036.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-037.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-038.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-039.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-040.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-041.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-042.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-043.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-044.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-045.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-046.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-047.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-048.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-049.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-050.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/tech-051.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-001.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-002.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-003.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-004.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-005.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-006.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-007.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-008.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-009.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-010.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-011.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-012.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-013.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-014.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-015.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-016.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-017.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-018.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-019.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-020.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-021.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-022.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-023.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-024.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-025.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-026.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-027.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-028.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-029.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-030.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-031.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-032.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-033.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-034.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-035.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-036.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-037.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-038.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-039.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-040.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-041.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-042.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-043.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-044.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-045.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-046.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-047.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-048.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-049.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-050.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-051.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-052.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/r/weather-053.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/word-001.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/word-002.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/word-003.html</loc><lastmod>2026-12-03</lastmod></url>
@@ -725,4 +1190,6 @@
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/world-042.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/world-043.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://yukijames25.github.io/dodemo-lab/r/world-044.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/w/search.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yukijames25.github.io/dodemo-lab/w/sources.html</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>

@@ -1,6 +1,6 @@
 // Service Worker：サイトの全部をキャッシュして、オフラインでも動くようにする。
 // このファイルは scripts/build.mjs が作ります（直接書きかえないでください）。
-const VERSION = "dodemo-35a492b697ce";
+const VERSION = "dodemo-4c16400a92fe";
 const ASSETS = [
   "./",
   "css/style.css",
@@ -47,6 +47,7 @@ const ASSETS = [
   "index.html",
   "js/app.js",
   "js/compare.js",
+  "js/search.js",
   "js/shared.js",
   "manifest.webmanifest"
 ];

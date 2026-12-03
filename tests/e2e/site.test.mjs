@@ -216,3 +216,17 @@ test("一度ひらけば、オフラインでも動く", async () => {
   await page.waitForSelector("#card.reveal", { timeout: 5000 });
   await ctx.close();
 });
+
+test("雑学wiki：さがすページで見つかり、出典元いちらんがある。カードにはレア度の札がつく", async () => {
+  const { ctx, page, errors } = await phone({ viewport: { width: 360, height: 780 } });
+  await pull(page);
+  assert.match(await page.textContent("#card-rarity"), /^(N|R|SR|SSR)/);
+  await page.goto(new URL("w/search.html?q=" + encodeURIComponent("きょうりゅう"), base).href);
+  await page.waitForFunction(() => document.querySelectorAll("#search-results li").length > 0);
+  const href = await page.$eval("#search-results a", (a) => a.getAttribute("href"));
+  assert.match(href, /^\.\.\/r\/[a-z]+(-[a-z]+)?-\d+\.html$/);
+  await page.goto(new URL("w/sources.html", base).href);
+  assert.ok((await page.$$(".sources-list > li")).length > 50);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});

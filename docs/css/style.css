@@ -450,3 +450,30 @@ img { display: block; }
 .z-count { font-weight: 800; font-variant-numeric: tabular-nums; }
 .z-count small { font-weight: 500; opacity: 0.7; }
 .z-rate { text-align: right; opacity: 0.7; font-variant-numeric: tabular-nums; }
+
+/* ---------- 雑学wiki：さがす・出典元いちらん ---------- */
+.wiki-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 14px; }
+.wiki-links a {
+  display: flex; align-items: center; justify-content: center; min-height: 48px;
+  background: var(--white); color: var(--ink); text-decoration: none; font-weight: 800;
+  border: var(--line); border-radius: var(--r-btn); box-shadow: 3px 3px 0 var(--ink); font-size: 0.92rem;
+}
+.search-form { margin: 8px 0 12px; }
+.search-label { display: block; font-size: 0.82rem; margin-bottom: 6px; }
+.search-row { display: flex; gap: 8px; }
+.search-row input {
+  flex: 1; min-width: 0; font: inherit; font-size: 1rem; padding: 10px 12px;
+  border: var(--line); border-radius: var(--r-btn); background: var(--white); color: var(--ink);
+}
+.search-row .btn { flex: none; }
+.search-status { font-size: 0.85rem; }
+.search-results .meta, .genre-list .meta { display: block; font-size: 0.72rem; opacity: 0.7; margin-top: 2px; }
+.search-results .rarity-tag { box-shadow: none; padding-right: 6px; font-size: 0.65rem; vertical-align: 2px; }
+.search-results .rarity-tag span { display: none; }
+.sources-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.sources-list details {
+  background: var(--white); border: 2px solid var(--ink); border-radius: 12px; padding: 8px 12px;
+}
+.sources-list summary { display: flex; justify-content: space-between; gap: 10px; cursor: pointer; font-weight: 800; }
+.src-name { overflow-wrap: anywhere; }
+.src-count { flex: none; font-variant-numeric: tabular-nums; opacity: 0.75; }
