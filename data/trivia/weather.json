@@ -1,0 +1,638 @@
+[
+  {
+    "id": "weather-001",
+    "genre": "weather",
+    "text": "黒い雲は、よごれているわけではない。{厚|あつ}すぎて、雲の下まで太陽の光がとどかないから黒く見える。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a1_03.html",
+      "title": "はれるんライブラリー（黒い雨雲は、よごれているの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "雲の底まで太陽の光が届かないほど、雲が厚くなっているのだと言えます"
+    }
+  },
+  {
+    "id": "weather-002",
+    "genre": "weather",
+    "text": "雲の正体は、おふろの{湯気|ゆげ}と同じ小さな水や氷のつぶ。だから、ほんとうはさわれる。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a2_08.html",
+      "title": "はれるんライブラリー（雲はさわれるの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "この「湯気」も、雲も、その正体は小さな水や氷のつぶなので、さわることができます"
+    }
+  },
+  {
+    "id": "weather-003",
+    "genre": "weather",
+    "text": "「いわし雲」「ひつじ雲」「うろこ雲」は、同じ雲のべつのよび名。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a2_09.html",
+      "title": "はれるんライブラリー（いわし雲ってどんな雲なの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "いわし雲は「高積雲（こうせきうん）」または「巻積雲（けんせきうん）」という雲の別の呼び方です。 ほかの呼び方に「ひつじ雲」「うろこ雲」などがあります"
+    }
+  },
+  {
+    "id": "weather-004",
+    "genre": "weather",
+    "text": "日本の空の上では、ほぼ1年中強い西風がふいている。だから雲は西から東へ{流|なが}れていく。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a2_03.html",
+      "title": "はれるんライブラリー（雲はなぜ西から東へ動くの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "日本の上空では、ほぼ1年中強い西風がふいているので、雲も、西から東へと動いていくのです"
+    }
+  },
+  {
+    "id": "weather-005",
+    "genre": "weather",
+    "text": "冬の空がすんで見えるのは、夏より空気中の水{蒸気|じょうき}やちりが少ないから。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a2_15.html",
+      "title": "はれるんライブラリー（なぜ、冬の空は夏の空より澄んで見えるの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "冬は夏に比べて気温も低く、対流活動も弱いことから空気中の水蒸気やちりなどが少なく、このため冬の空は夏の空より澄んで見えます"
+    }
+  },
+  {
+    "id": "weather-006",
+    "genre": "weather",
+    "text": "{遠|とお}くが1km{未満|みまん}しか見えないと「{霧|きり}」、1km{以上|いじょう}見えると「もや」とよぶ。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a2_12.html",
+      "title": "はれるんライブラリー（もや、霧、霞、雲のちがいは？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "水平視程（すいへいしてい＝見通せる距離）が1キロメートル未満の場合を「きり」、1キロメートル以上の場合を「もや」と呼びます"
+    }
+  },
+  {
+    "id": "weather-007",
+    "genre": "weather",
+    "text": "雲を{種類|しゅるい}に分けて名前をつけたのは、ロンドンの{薬剤師|やくざいし}ルーク・ハワード。1802年のこと。",
+    "source": {
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds",
+      "title": "Clouds",
+      "publisher": "Met Office",
+      "checked": "2026-12-03",
+      "quote": "The classification of clouds into types was first proposed by Luke Howard, a London pharmacist and amateur meteorologist, in 1802"
+    }
+  },
+  {
+    "id": "weather-008",
+    "genre": "weather",
+    "text": "{気象衛星|きしょうえいせい}からは、わた雲やひつじ雲のような小さな雲は写せない。{遠|とお}すぎるから。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a2_07.html",
+      "title": "はれるんライブラリー（気象衛星の写真に映らない雲はあるの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "地上から見ることのできるわた雲（積雲：せきうん）やひつじ雲（高積雲：こうせきうん）などの小さな雲は、写すことができないのです"
+    }
+  },
+  {
+    "id": "weather-009",
+    "genre": "weather",
+    "text": "ふつうの雨つぶは、時速25kmくらいで落ちてくる。夏の大つぶの雨は時速36kmにもなる。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a1_15.html",
+      "title": "はれるんライブラリー（雨の落ちるスピードは？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "ふつうの雨は、つぶの大きさが直径2ミリメートルほどで、落ちるスピードは、時速25キロメートル（秒速7メートル）ほどです。 夏の入道雲（にゅうどうぐも）から降る大つぶの雨（直径5ミリメートルほど）は、スピードは時速36キロメートル（秒速10メートル）になります"
+    }
+  },
+  {
+    "id": "weather-010",
+    "genre": "weather",
+    "text": "太陽が{照|て}っているのに雨がふる「天気雨」は、「きつねのよめいり」ともよばれる。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a1_16.html",
+      "title": "はれるんライブラリー（きつねのよめいり（天気雨）って？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "きつねのよめいり（天気雨）は、太陽が照っているのに降る雨のことです"
+    }
+  },
+  {
+    "id": "weather-011",
+    "genre": "weather",
+    "text": "{霜柱|しもばしら}は、土の中の水がこおってできる。高さが10cm{以上|いじょう}になることもある。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a1_23.html",
+      "title": "はれるんライブラリー（霜柱はどうやってできるの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "ときには10センチメートル以上にもなることがあります"
+    }
+  },
+  {
+    "id": "weather-012",
+    "genre": "weather",
+    "text": "地上の気温が2度{以下|いか}になると、雨ではなく雪になることが多くなる。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a1_30.html",
+      "title": "はれるんライブラリー（雪はどうやって降るの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "地上の気温が2℃以下になると、雪になることが多くなります"
+    }
+  },
+  {
+    "id": "weather-013",
+    "genre": "weather",
+    "text": "しめった雪はとかすと10分の1、かわいた雪は20分の1の水になる。雪玉になるのは、しめった雪。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a1_24.html",
+      "title": "はれるんライブラリー（固まる雪と固まらない雪のちがいは？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "しめった雪（雪をとかすと10分の1くらいの体積になる）は、固めるとすぐに雪玉になって固まりますが、乾いた雪（雪をとかすと20分の1くらいの体積になる）ではいくら固めてもパサパサと崩れてしまいます"
+    }
+  },
+  {
+    "id": "weather-014",
+    "genre": "weather",
+    "text": "雪がふっているときに{雷|かみなり}が鳴ることもある。英語では「サンダースノー」という。",
+    "source": {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/winter/faq/",
+      "title": "Severe Weather 101: Winter Weather FAQ",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "checked": "2026-12-03",
+      "quote": "sometimes lightning can occur within snowstorms and is called thundersnow"
+    }
+  },
+  {
+    "id": "weather-015",
+    "genre": "weather",
+    "text": "雪の{結晶|けっしょう}が、木のえだのような形に大きく育つのは、気温がマイナス15度くらいで風のないとき。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/kansoku/syowabase/weather/weather.html",
+      "title": "南極・昭和基地周辺の自然現象",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "大きな樹枝状の結晶に成長する気象条件は、気温が-15℃ぐらいで湿度が高く、風のない時です"
+    }
+  },
+  {
+    "id": "weather-016",
+    "genre": "weather",
+    "text": "世界ではじめて{人工|じんこう}の雪の{結晶|けっしょう}を作ったとき、ウサギの毛が使われた（1936年、北海道大学）。",
+    "source": {
+      "url": "https://costep.open-ed.hokudai.ac.jp/like_hokudai/article/6708",
+      "title": "#3 天からの手紙、中谷からの手紙",
+      "publisher": "北海道大学 CoSTEP",
+      "checked": "2026-12-03",
+      "quote": "自分の着ていた防寒服の襟のウサギの毛を抜き、そこに人工的に雪の結晶を作ることに成功しました"
+    }
+  },
+  {
+    "id": "weather-017",
+    "genre": "weather",
+    "text": "「雪は天から送られた手紙である」は、雪を{研究|けんきゅう}した{中谷宇吉郎|なかやうきちろう}の言葉。",
+    "source": {
+      "url": "https://costep.open-ed.hokudai.ac.jp/like_hokudai/article/11742",
+      "title": "中谷宇吉郎博士生誕120周年",
+      "publisher": "北海道大学 CoSTEP",
+      "checked": "2026-12-03",
+      "quote": "雪は天から送られた手紙である。 北海道大学で雪の研究に傾倒した中谷宇吉郎博士（1900～1962）の言葉です"
+    }
+  },
+  {
+    "id": "weather-018",
+    "genre": "weather",
+    "text": "光の速さは音の{約|やく}100万{倍|ばい}。だから{雷|かみなり}は、ピカッのあとにゴロゴロが聞こえる。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a3_16.html",
+      "title": "はれるんライブラリー（雷が光ってから音が聞こえるまでに差があるのはどうしてなの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "これは、音のおよそ100万倍ものスピードです"
+    }
+  },
+  {
+    "id": "weather-019",
+    "genre": "weather",
+    "text": "{雷|かみなり}1回分のエネルギーは、家で使う電気の2か月分くらい。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a3_38.html",
+      "title": "はれるんライブラリー（雷のエネルギーはどのくらい？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "これは、家庭用電力量の2ヶ月分になります"
+    }
+  },
+  {
+    "id": "weather-020",
+    "genre": "weather",
+    "text": "{落雷|らくらい}の光って見える部分は、じつは地面から空に{向|む}かって走っている。",
+    "source": {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/",
+      "title": "Severe Weather 101: Lightning FAQ",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "checked": "2026-12-03",
+      "quote": "Cloud-to-ground (CG) lightning comes from the sky down, but the part you see comes from the ground up"
+    }
+  },
+  {
+    "id": "weather-021",
+    "genre": "weather",
+    "text": "{雷|かみなり}の音は、{約|やく}40km（25マイル）はなれていても聞こえることがある。",
+    "source": {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/",
+      "title": "Severe Weather 101: Lightning Basics",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "checked": "2026-12-03",
+      "quote": "Thunder can be heard up to 25 miles away from the lightning discharge"
+    }
+  },
+  {
+    "id": "weather-022",
+    "genre": "weather",
+    "text": "{雷|かみなり}が近いとき、ラジオにバリバリと{雑音|ざつおん}が入るのは、{雷|かみなり}から{電波|でんぱ}が出ているから。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/toppuu/thunder1-2.html",
+      "title": "雷監視システム",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "雷が付近で発生しているときに、ラジオを聴いているとバリバリという雑音が入ることがありますが、これは、雷に伴って電磁波が発生することによるものです"
+    }
+  },
+  {
+    "id": "weather-023",
+    "genre": "weather",
+    "text": "空がむらさきではなく青く見えるのは、人の目が青い光を{感|かん}じやすいから。",
+    "source": {
+      "url": "https://www.weather.gov/fgz/SkyBlue",
+      "title": "Why is the sky blue?",
+      "publisher": "NOAA National Weather Service Flagstaff",
+      "checked": "2026-12-03",
+      "quote": "The sky looks blue, not violet, because our eyes are more sensitive to blue light"
+    }
+  },
+  {
+    "id": "weather-024",
+    "genre": "weather",
+    "text": "夕焼けが赤いのは、光が長い{距離|きょり}の空気を通るうちに、青い光がちらされてなくなるから。",
+    "source": {
+      "url": "https://www.weather.gov/fgz/SkyBlue",
+      "title": "Why is the sky blue?",
+      "publisher": "NOAA National Weather Service Flagstaff",
+      "checked": "2026-12-03",
+      "quote": "If the path is long enough, all the blue and violet light gets redirected out of your line of sight"
+    }
+  },
+  {
+    "id": "weather-025",
+    "genre": "weather",
+    "text": "にじは、ほんとうは丸い輪。地面がじゃまをして、半分しか見えない。",
+    "source": {
+      "url": "https://www.weather.gov/fgz/Rainbow",
+      "title": "How Do Rainbows Form?",
+      "publisher": "NOAA National Weather Service Flagstaff",
+      "checked": "2026-12-03",
+      "quote": "We don't see a full circular rainbow however, because the earth gets in the way"
+    }
+  },
+  {
+    "id": "weather-026",
+    "genre": "weather",
+    "text": "太陽が42度より高い{位置|いち}にあると、にじは見えない。",
+    "source": {
+      "url": "https://www.weather.gov/fgz/Rainbow",
+      "title": "How Do Rainbows Form?",
+      "publisher": "NOAA National Weather Service Flagstaff",
+      "checked": "2026-12-03",
+      "quote": "If the sun is more than 42 o above the horizon, no rainbow will be visible"
+    }
+  },
+  {
+    "id": "weather-027",
+    "genre": "weather",
+    "text": "にじが2本出たとき、外がわのにじは色のならびが{逆|ぎゃく}になる。",
+    "source": {
+      "url": "https://www.weather.gov/fgz/Rainbow",
+      "title": "How Do Rainbows Form?",
+      "publisher": "NOAA National Weather Service Flagstaff",
+      "checked": "2026-12-03",
+      "quote": "This effect produces the secondary rainbow, with the colors reversed from the primary rainbow"
+    }
+  },
+  {
+    "id": "weather-028",
+    "genre": "weather",
+    "text": "オーロラが光るしくみは、ネオンサインが光るしくみと{似|に}ている。",
+    "source": {
+      "url": "https://www.swpc.noaa.gov/phenomena/aurora",
+      "title": "Aurora",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "checked": "2026-12-03",
+      "quote": "This is similar to how a neon light works"
+    }
+  },
+  {
+    "id": "weather-029",
+    "genre": "weather",
+    "text": "オーロラが光るのは、地上から80〜500kmもの高いところ。",
+    "source": {
+      "url": "https://www.swpc.noaa.gov/phenomena/aurora",
+      "title": "Aurora",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "checked": "2026-12-03",
+      "quote": "The aurora typically forms 80 to 500 km above Earth"
+    }
+  },
+  {
+    "id": "weather-030",
+    "genre": "weather",
+    "text": "いちばんよく見られるオーロラの色は緑。{酸素|さんそ}が光っている色。",
+    "source": {
+      "url": "https://science.nasa.gov/sun/auroras",
+      "title": "Auroras",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "The most common color is green, which is produced when oxygen is excited by electrons"
+    }
+  },
+  {
+    "id": "weather-031",
+    "genre": "weather",
+    "text": "気温は日なたでははかれない。太陽の光で、温度計そのものが熱くなってしまうから。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/b1_06.html",
+      "title": "はれるんライブラリー（なぜ日なたでは気温が測れないの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "この光のせいで温度計そのものが空気の温度よりも熱くなってしまうため、正しい値が測定できなくなってしまうのです"
+    }
+  },
+  {
+    "id": "weather-032",
+    "genre": "weather",
+    "text": "1日でいちばん気温が高くなるのは、お昼の12時ではなく、午後2時か3時ごろが多い。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/b1_07.html",
+      "title": "はれるんライブラリー（最高気温はいつ出るの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "気温は、だいたい午後2時か3時ごろに最高になることが多いです"
+    }
+  },
+  {
+    "id": "weather-033",
+    "genre": "weather",
+    "text": "雨の{量|りょう}をはかる道具の中には、小さなシーソーがある。0.5mmたまるたびにパタンとかたむく。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/b1_34.html",
+      "title": "はれるんライブラリー（気象庁では、どのようにして降水量をはかっているの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "たまった水の量が0.5mmになると、ますがかたむいて倒れ"
+    }
+  },
+  {
+    "id": "weather-034",
+    "genre": "weather",
+    "text": "{気象庁|きしょうちょう}の温度計には、プラチナという{金属|きんぞく}が使われている。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/b1_35.html",
+      "title": "はれるんライブラリー（気象庁では、どのようにして気温をはかっているの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "電気式温度計では、白金（プラチナ）という金属を使っています"
+    }
+  },
+  {
+    "id": "weather-035",
+    "genre": "weather",
+    "text": "{気象台|きしょうだい}の{観測|かんそく}場所には、{芝生|しばふ}が{植|う}えてある。地面からの熱をさけるため。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/chijyou/surf.html",
+      "title": "地上気象観測",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "露場には、地面からの熱を避けるための芝生が植えられています"
+    }
+  },
+  {
+    "id": "weather-036",
+    "genre": "weather",
+    "text": "{気象庁|きしょうちょう}は、{観測|かんそく}{器械|きかい}を風船につるして、高さ{約|やく}30kmまでの空を調べている。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/upper/kaisetsu.html",
+      "title": "ラジオゾンデによる高層気象観測",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "ラジオゾンデをゴム気球に吊るして飛揚し、地上から高度約30kmまでの大気の状態を観測しています"
+    }
+  },
+  {
+    "id": "weather-037",
+    "genre": "weather",
+    "text": "{気象庁|きしょうちょう}の雨をとらえるレーダーは全国に20か所。1954年から使われている。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/radar/kaisetsu.html",
+      "title": "気象レーダー",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "気象庁は1954年に気象レーダーの運用を開始し、現在、全国に20か所設置しています"
+    }
+  },
+  {
+    "id": "weather-038",
+    "genre": "weather",
+    "text": "アメリカの天気レーダーは、雨やひょう、雪だけでなく、空をとぶ虫まで見分けられる。",
+    "source": {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/winter/types/",
+      "title": "Severe Weather 101: Winter Weather Types",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "checked": "2026-12-03",
+      "quote": "forecasters can clearly identify rain, hail, snow, ice pellets and even bugs"
+    }
+  },
+  {
+    "id": "weather-039",
+    "genre": "weather",
+    "text": "空気は、1{平方|へいほう}メートルあたり{約|やく}1万kgの重りをのせたのと同じ力で、ものをおしている。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/b1_17.html",
+      "title": "はれるんライブラリー（どうして気圧で人間がつぶれないの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "約1万キログラムもの重りを、1平方メートルの板の上に置いたときと同じ圧力"
+    }
+  },
+  {
+    "id": "weather-040",
+    "genre": "weather",
+    "text": "空気の{約|やく}90%は、地上から高さ15kmまでの間にある。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/whitep/1-1-1.html",
+      "title": "大気の構造と流れ",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "大気のほぼ90％はこの15km以下に存在することになります"
+    }
+  },
+  {
+    "id": "weather-041",
+    "genre": "weather",
+    "text": "日本で最初の天気{予報|よほう}は1884年6月1日。「天気は変わりやすい、ただし雨がち」という{内容|ないよう}だった。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a5_15.html",
+      "title": "はれるんライブラリー（最初の天気予報は何だったの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "全国一般風の向きは定まりなし、天気は変り易し（やすし）、但し（ただし）雨天勝ち"
+    }
+  },
+  {
+    "id": "weather-042",
+    "genre": "weather",
+    "text": "世界で初めての天気図は1820年に発表された。でも、かかれていたのは1783年の天気。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a5_41.html",
+      "title": "はれるんライブラリー（天気図を初めて作った人はだれなの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "1783年の３月の嵐（ストーム）について、ヨーロッパ大陸上の気圧や気温、風の分布を示す天気図を描いて、1820年に発表しました"
+    }
+  },
+  {
+    "id": "weather-043",
+    "genre": "weather",
+    "text": "6万4千人がいっせいに計算すれば、天気の変化に追いつける。昔、そう考えた{科学者|かがくしゃ}がいた。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/whitep/1-3-2.html",
+      "title": "数値予報の歴史",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "6万4千人が大きなホールに集まり一人の指揮者の元で整然と計算を行えば、実際の時間の進行と同程度の速さで予測計算を実行できる"
+    }
+  },
+  {
+    "id": "weather-044",
+    "genre": "weather",
+    "text": "日本の{政府|せいふ}が仕事用にはじめて入れたコンピューターは、1959年に{気象庁|きしょうちょう}が天気{予報|よほう}のために入れたもの。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/whitep/1-3-2.html",
+      "title": "数値予報の歴史",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "1959年に日本の気象庁でもIBM704を導入し、アメリカに次いで数値予報を開始しました。IBM704は日本政府が行政用に導入した初めてのコンピュータで"
+    }
+  },
+  {
+    "id": "weather-045",
+    "genre": "weather",
+    "text": "11月3日の文化の日は、晴れる日が多いことで知られている。こういう日を「{特異日|とくいび}」という。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a5_52.html",
+      "title": "はれるんライブラリー（特異日って、何ですか？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "１１月３日の文化の日は晴れる日が多いことで知られています"
+    }
+  },
+  {
+    "id": "weather-046",
+    "genre": "weather",
+    "text": "{気象衛星|きしょうえいせい}「ひまわり」の名前は、太陽をイメージさせる花だからえらばれた。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/b2_01.html",
+      "title": "はれるんライブラリー（なぜ静止気象衛星の愛称は「ひまわり」になっているの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "太陽をイメージさせる花として「ひまわり」がもっともふさわしい"
+    }
+  },
+  {
+    "id": "weather-047",
+    "genre": "weather",
+    "text": "「ひまわり」は、地球から{約|やく}3万5800kmの高さで、地球の自転と同じ速さで回っている。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/sat_info/himawari/satellite.html",
+      "title": "気象衛星観測について",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "赤道上空約 35,800 kmで、地球の自転と同じ周期で地球の周りを回っている"
+    }
+  },
+  {
+    "id": "weather-048",
+    "genre": "weather",
+    "text": "「ひまわり」が日本のあたりを写す回数は、3時間ごとから2.5分ごとになり、70{倍|ばい}{以上|いじょう}にふえた。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/sat_info/himawari/enkaku.html",
+      "title": "日本の静止気象衛星のあゆみ",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "日本付近の気象衛星の観測は、ひまわりの3時間ごとからひまわり８号の2.5分ごとへと、70倍以上の頻度に大きく向上しています"
+    }
+  },
+  {
+    "id": "weather-049",
+    "genre": "weather",
+    "text": "{南極|なんきょく}の昭和基地では、雨がほとんどふらず、強い風で雪も集めにくいので、ふだん{降水量|こうすいりょう}をはかっていない。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/kansoku/index.html",
+      "title": "南極観測について",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "昭和基地では殆ど雨が降らず、また強風が多く雪の捕捉も難しいため定常的な降水量の観測は実施していません"
+    }
+  },
+  {
+    "id": "weather-050",
+    "genre": "weather",
+    "text": "{南極|なんきょく}の雪はつぶがとても小さいので、温度計のつつにつまらないよう{百葉箱|ひゃくようばこ}に入れている。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/kansoku/index.html",
+      "title": "南極観測について",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "南極の雪は粒が非常に小さく、 そのまま外に設置すると通風筒の内部に雪が入り込んで詰まってしまうため百葉箱の中に通風筒を設置しています"
+    }
+  },
+  {
+    "id": "weather-051",
+    "genre": "weather",
+    "text": "{南極|なんきょく}の冬には、高さ20〜30kmに、色とりどりにかがやく雲が出ることがある。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/kansoku/syowabase/weather/weather.html",
+      "title": "南極・昭和基地周辺の自然現象",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "高緯度地方の冬季に上空が非常に低温（-80℃くらい）になると現れる雲です。日本で見られる雲とは異なり、成層圏の20～30kmという非常に高い場所に存在します。 写真のとおり太陽光を受けて極彩色に輝く雲です"
+    }
+  },
+  {
+    "id": "weather-052",
+    "genre": "weather",
+    "text": "{南極|なんきょく}では、{蜃気楼|しんきろう}で{氷山|ひょうざん}がさかさまになって上にのびて見えることがある。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/kansoku/syowabase/weather/weather.html",
+      "title": "南極・昭和基地周辺の自然現象",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "氷山が反転して上に伸びているように見えます"
+    }
+  },
+  {
+    "id": "weather-053",
+    "genre": "weather",
+    "text": "{南極|なんきょく}が{北極|ほっきょく}より寒いのは、{北極|ほっきょく}は海で、{南極|なんきょく}は{陸|りく}だから。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/b1_33.html",
+      "title": "はれるんライブラリー（どうして南極の方が北極より気温が低いの？）",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "北極は海になっていますが、南極は陸地になっているからです"
+    }
+  }
+]
