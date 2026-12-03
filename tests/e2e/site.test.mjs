@@ -251,8 +251,8 @@ test("下にスクロールすると、研究マシンが画面のまんなか�
   }
 });
 
-test("「もういっかい！」をおすと、研究マシンが画面のまんなかに来る位置へもどる", async () => {
-  const { ctx, page } = await phone({ viewport: { width: 390, height: 844 }, reducedMotion: "reduce" });
+for (const viewport of [{ width: 390, height: 844 }, { width: 1920, height: 1080 }]) test(`「もういっかい！」をおすと、研究マシンが画面のまんなかに来る位置へもどる（${viewport.width}×${viewport.height}）`, async () => {
+  const { ctx, page } = await phone({ viewport, reducedMotion: "reduce" });
   await pull(page);
   await page.click("#again");
   await page.waitForTimeout(300);
