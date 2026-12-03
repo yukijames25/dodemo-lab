@@ -471,7 +471,7 @@ function placeMachine() {
 // 下にスクロールしてマシンが止まる位置をこえたら、その位置にもどして、しばらく（指やホイールが落ち着くまで）
 // スクロールを受けつけない。もう一回スクロールすれば、その先へ進める。上へもどると、また止まるようになる。
 let stopY = 0, lastY = 0, armed = true, lockedUntil = 0, lastInput = 0;
-const LOCK_MIN = 450, LOCK_QUIET = 250, LOCK_MAX = 1500;
+const LOCK_MIN = 1000, LOCK_QUIET = 350, LOCK_MAX = 2200;
 const blockInput = (e) => { if (document.documentElement.classList.contains("scroll-stop")) { lastInput = performance.now(); e.preventDefault(); } };
 function stopScroll() {
   const html = document.documentElement;

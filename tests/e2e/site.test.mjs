@@ -242,7 +242,7 @@ test("下にスクロールすると、研究マシンが画面のまんなか�
     await page.waitForTimeout(100);
     assert.ok(Math.abs(await offCenter()) <= 2, `${viewport.width}px: まんなかで止まっていません（${await offCenter()}px）`);
     assert.ok((await page.evaluate(() => scrollY)) < 400, "止まる位置まで、もどされる");
-    await page.waitForTimeout(700); // 落ち着いたら
+    await page.waitForTimeout(1300); // 落ち着いたら
     await page.mouse.move(viewport.width / 2, viewport.height / 2);
     for (let i = 0; i < 8; i++) { await page.mouse.wheel(0, 150); await page.waitForTimeout(80); }
     await page.waitForTimeout(300);
