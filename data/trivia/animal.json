@@ -382,5 +382,425 @@
       "checked": "2026-12-01",
       "quote": "Octopuses have blue blood, three hearts and a doughnut-shaped brain"
     }
+  },
+  {
+    "id": "animal-033",
+    "genre": "animal",
+    "text": "アメリカから来たウシガエルの{卵|たまご}は、50cm×50cmくらいのシートのようなかたまりになって水にうかぶ。",
+    "source": {
+      "url": "https://www.nies.go.jp/biodiversity/invasive/DB/detail/40020.html",
+      "title": "ウシガエル / 国立環境研究所 侵入生物DB",
+      "publisher": "国立研究開発法人 国立環境研究所（侵入生物データベース）",
+      "checked": "2026-12-03",
+      "quote": "産出された卵塊は50×50cm程度のシート状になって浮かぶ"
+    }
+  },
+  {
+    "id": "animal-034",
+    "genre": "animal",
+    "text": "ウシガエルのオスは、ウシに{似|に}た太い声で「ウオーウオー」と鳴く。",
+    "source": {
+      "url": "https://www.env.go.jp/guide/info/ecojin/quiz/20211020.html",
+      "title": "第07回 外来種はどっち？ | いきものクイズ | ecojin",
+      "publisher": "環境省",
+      "checked": "2026-12-03",
+      "quote": "ウシガエルは「ウオーウオー」とウシに似た太い声を出す"
+    }
+  },
+  {
+    "id": "animal-035",
+    "genre": "animal",
+    "text": "ニホンヒキガエルの体重は44gから600gまで。すむ{地域|ちいき}によって体の大きさがとてもちがう。",
+    "source": {
+      "url": "https://www.nies.go.jp/biodiversity/invasive/DB/detail/40040.html",
+      "title": "ニホンヒキガエル / 国立環境研究所 侵入生物DB",
+      "publisher": "国立研究開発法人 国立環境研究所（侵入生物データベース）",
+      "checked": "2026-12-03",
+      "quote": "体重44-600g．体サイズは地域個体群によって著しく異なる"
+    }
+  },
+  {
+    "id": "animal-036",
+    "genre": "animal",
+    "text": "アズマヒキガエルは、数の少ないメスをめぐってオスどうしがあらそう。これを「カエル{合戦|がっせん}」とよぶ。",
+    "source": {
+      "url": "https://www.pref.kanagawa.jp/docs/f4y/01about/ikimono/amphibians.html",
+      "title": "野外施設でみられる両生類",
+      "publisher": "神奈川県自然環境保全センター",
+      "checked": "2026-12-03",
+      "quote": "個体数の少ないメスをめぐってオスが攻防するカエル合戦"
+    }
+  },
+  {
+    "id": "animal-037",
+    "genre": "animal",
+    "text": "トノサマガエルは、オスとメスで体の色がちがう。これは日本のカエルではめったにないこと。",
+    "source": {
+      "url": "https://www.env.go.jp/nature/kisho/5th-rl-2026/AM0070_RDB5th.pdf",
+      "title": "第５次レッドデータブック トノサマガエル",
+      "publisher": "環境省（第５次レッドデータブック）",
+      "checked": "2026-12-03",
+      "quote": "日本のカエルでは珍しく雌雄で体色が異なる"
+    }
+  },
+  {
+    "id": "animal-038",
+    "genre": "animal",
+    "text": "トノサマガエルは、{関東|かんとう}から{仙|せん}台平野にはすんでいない。そこにはトウキョウダルマガエルがすんでいる。",
+    "source": {
+      "url": "https://www.env.go.jp/nature/kisho/5th-rl-2026/AM0070_RDB5th.pdf",
+      "title": "第５次レッドデータブック トノサマガエル",
+      "publisher": "環境省（第５次レッドデータブック）",
+      "checked": "2026-12-03",
+      "quote": "トウキョウダルマガエルが分布する関東から仙台平野にかけては分布しない"
+    }
+  },
+  {
+    "id": "animal-039",
+    "genre": "animal",
+    "text": "ナゴヤダルマガエルのオスの多くは、オタマジャクシからカエルになったその年の秋に、もう大人になる。",
+    "source": {
+      "url": "https://www.env.go.jp/nature/kisho/5th-rl-2026/AM0036_RDB5th.pdf",
+      "title": "第５次レッドデータブック ナゴヤダルマガエル",
+      "publisher": "環境省（第５次レッドデータブック）",
+      "checked": "2026-12-03",
+      "quote": "オスの多くとメスの一部は変態した年の秋に成熟し"
+    }
+  },
+  {
+    "id": "animal-040",
+    "genre": "animal",
+    "text": "アマガエルは、皮ふの中にある3{種類|しゅるい}の色の{細胞|さいぼう}のはたらきで、体の色を{変|か}えている。",
+    "source": {
+      "url": "https://www.nagoya-u.ac.jp/about-nu/public-relations/researchinfo/upload_images/20180628_engg_1.pdf",
+      "title": "光と背景色によって可逆に色を変える顔料を開発！（プレスリリース）",
+      "publisher": "名古屋大学",
+      "checked": "2026-12-03",
+      "quote": "これらの 3 種類の色素胞の働きによって体色を操っています"
+    }
+  },
+  {
+    "id": "animal-041",
+    "genre": "animal",
+    "text": "ヒガシニホンアマガエルのオタマジャクシは、ヤゴがいると、しっぽがあざやかなオレンジ色になる。",
+    "source": {
+      "url": "https://www.kyoto-u.ac.jp/ja/research-news/2026-01-23-2",
+      "title": "オタマジャクシの尾はヤゴがいると赤くなる―相手に応じて変わるアマガエル幼生の対捕食者戦略―",
+      "publisher": "京都大学",
+      "checked": "2026-12-03",
+      "quote": "ヤゴ、とりわけギンヤンマ類の存在によって尾が鮮やかな橙色になり"
+    }
+  },
+  {
+    "id": "animal-042",
+    "genre": "animal",
+    "text": "モリアオガエルは、あわでできた{巣|す}の中に{卵|たまご}を{産|う}む。あわの{巣|す}は10cmくらいの丸い形。",
+    "source": {
+      "url": "https://www.nagoya-u.ac.jp/researchinfo/result/upload_images/20240312_agr1.pdf",
+      "title": "地上のカエルの卵は樹上よりも保温され、孵化に有利（プレスリリース）",
+      "publisher": "名古屋大学",
+      "checked": "2026-12-03",
+      "quote": "大きさは 10cm 前後で、形は球状"
+    }
+  },
+  {
+    "id": "animal-043",
+    "genre": "animal",
+    "text": "モリアオガエルは地面にもあわの{巣|す}をつくる。寒いときは、木の上の{巣|す}より地面の{巣|す}のほうが中があたたかい。",
+    "source": {
+      "url": "https://www.nagoya-u.ac.jp/researchinfo/result/upload_images/20240312_agr1.pdf",
+      "title": "地上のカエルの卵は樹上よりも保温され、孵化に有利（プレスリリース）",
+      "publisher": "名古屋大学",
+      "checked": "2026-12-03",
+      "quote": "気温が低い時、泡巣内温度は樹上よりも地上で高かった"
+    }
+  },
+  {
+    "id": "animal-044",
+    "genre": "animal",
+    "text": "カジカガエルのオスは、シカのような美しい声で「フィーフィー」と鳴く。",
+    "source": {
+      "url": "https://www.pref.kagoshima.jp/bc05/hakubutsukan/iimono/documents/120224_20260225153925-1.pdf",
+      "title": "鹿児島の自然だより 第239号 鹿児島の「あおい」カエルたち",
+      "publisher": "鹿児島県立博物館",
+      "checked": "2026-12-03",
+      "quote": "と鹿のような美しい声で鳴き"
+    }
+  },
+  {
+    "id": "animal-045",
+    "genre": "animal",
+    "text": "シュレーゲルアオガエルのオスは、土の中で鳴くことが多い。",
+    "source": {
+      "url": "https://www.pref.kagoshima.jp/bc05/hakubutsukan/iimono/documents/120224_20260225153925-1.pdf",
+      "title": "鹿児島の自然だより 第239号 鹿児島の「あおい」カエルたち",
+      "publisher": "鹿児島県立博物館",
+      "checked": "2026-12-03",
+      "quote": "ますが，地中で鳴くことが"
+    }
+  },
+  {
+    "id": "animal-046",
+    "genre": "animal",
+    "text": "{沖縄|おきなわ}のホルストガエルは、前足の親指の中に{骨|ほね}のトゲをかくしていて、きけんを感じるとつき出す。",
+    "source": {
+      "url": "https://www.env.go.jp/nature/kisho/5th-rl-2026/AM0032_RDB5th.pdf",
+      "title": "第５次レッドデータブック ホルストガエル",
+      "publisher": "環境省（第５次レッドデータブック）",
+      "checked": "2026-12-03",
+      "quote": "この拇指の中には骨質の棘が納まっており、危険を感じた時などに突出する"
+    }
+  },
+  {
+    "id": "animal-047",
+    "genre": "animal",
+    "text": "{沖縄|おきなわ}のナミエガエルは、日本のほかの多くのカエルとちがって、水の中でもえさを食べる。",
+    "source": {
+      "url": "https://www.env.go.jp/nature/kisho/5th-rl-2026/AM0038_RDB5th.pdf",
+      "title": "第５次レッドデータブック ナミエガエル",
+      "publisher": "環境省（第５次レッドデータブック）",
+      "checked": "2026-12-03",
+      "quote": "他の多くの日本産カエル類と異なり、水中でも摂食する"
+    }
+  },
+  {
+    "id": "animal-048",
+    "genre": "animal",
+    "text": "オキナワイシカワガエルのオスが、10年{以上|いじょう}も同じ{産卵|さんらん}場所にあらわれた{記録|きろく}がある。",
+    "source": {
+      "url": "https://www.env.go.jp/nature/kisho/5th-rl-2026/AM0033_RDB5th.pdf",
+      "title": "第５次レッドデータブック オキナワイシカワガエル",
+      "publisher": "環境省（第５次レッドデータブック）",
+      "checked": "2026-12-03",
+      "quote": "オスの成体が 10 年以上にわたって繁殖地に現れたケースが報告されている"
+    }
+  },
+  {
+    "id": "animal-049",
+    "genre": "animal",
+    "text": "{鹿児島県|かごしまけん}には、外来{種|しゅ}もふくめて21{種|しゅ}のカエルがすんでいる。",
+    "source": {
+      "url": "https://www.pref.kagoshima.jp/bc05/hakubutsukan/iimono/documents/120224_20260225153925-1.pdf",
+      "title": "鹿児島の自然だより 第239号 鹿児島の「あおい」カエルたち",
+      "publisher": "鹿児島県立博物館",
+      "checked": "2026-12-03",
+      "quote": "外来種も含めると，６科 13 属 21 種のカエルが生息しています"
+    }
+  },
+  {
+    "id": "animal-050",
+    "genre": "animal",
+    "text": "ガラスガエルは{眠|ねむ}っているとき、血の中の赤い{細胞|さいぼう}の90%近くを{肝臓|かんぞう}にしまって、体をすきとおらせる。",
+    "source": {
+      "url": "https://pratt.duke.edu/news/glassfrogs-hide-red-blood-cells-their-liver-become-transparent/",
+      "title": "Glassfrogs Hide Red Blood Cells in Their Liver to Become Transparent",
+      "publisher": "Duke University Pratt School of Engineering",
+      "checked": "2026-12-03",
+      "quote": "When the frogs were asleep, they removed nearly 90 percent of their circulating red blood cells and stored them in their liver"
+    }
+  },
+  {
+    "id": "animal-051",
+    "genre": "animal",
+    "text": "ガラスガエルが休んでいるときは、{筋肉|きんにく}と皮ふがすきとおる。外から見えるのは、{骨|ほね}と目と{内臓|ないぞう}だけになる。",
+    "source": {
+      "url": "https://pratt.duke.edu/news/glassfrogs-hide-red-blood-cells-their-liver-become-transparent/",
+      "title": "Glassfrogs Hide Red Blood Cells in Their Liver to Become Transparent",
+      "publisher": "Duke University Pratt School of Engineering",
+      "checked": "2026-12-03",
+      "quote": "their muscles and skin become transparent, and their bones, eyes and internal organs"
+    }
+  },
+  {
+    "id": "animal-052",
+    "genre": "animal",
+    "text": "カエルの{舌|した}は、人の{舌|した}より10倍もやわらかい。{脳|のう}と同じくらいのやわらかさだ。",
+    "source": {
+      "url": "https://news.gatech.edu/news/2017/01/31/reversible-saliva-allows-frogs-hang-next-meal",
+      "title": "Reversible Saliva Allows Frogs to Hang on to Next Meal",
+      "publisher": "Georgia Institute of Technology",
+      "checked": "2026-12-03",
+      "quote": "as soft as brain tissue and 10 times softer than a human"
+    }
+  },
+  {
+    "id": "animal-053",
+    "genre": "animal",
+    "text": "カエルのつばは、つかまえた虫を口へ引きもどすとき、ハチミツよりもねばねばに{変|か}わる。",
+    "source": {
+      "url": "https://news.gatech.edu/news/2017/01/31/reversible-saliva-allows-frogs-hang-next-meal",
+      "title": "Reversible Saliva Allows Frogs to Hang on to Next Meal",
+      "publisher": "Georgia Institute of Technology",
+      "checked": "2026-12-03",
+      "quote": "thicker than honey, actually"
+    }
+  },
+  {
+    "id": "animal-054",
+    "genre": "animal",
+    "text": "カエルは、人がまばたきするより速く{舌|した}をのばして、虫をつかまえる。",
+    "source": {
+      "url": "https://news.gatech.edu/news/2017/01/31/reversible-saliva-allows-frogs-hang-next-meal",
+      "title": "Reversible Saliva Allows Frogs to Hang on to Next Meal",
+      "publisher": "Georgia Institute of Technology",
+      "checked": "2026-12-03",
+      "quote": "snag its prey faster than a human can blink"
+    }
+  },
+  {
+    "id": "animal-055",
+    "genre": "animal",
+    "text": "パエドフリン・アマウエンシスというカエルは、体長が{平均|へいきん}7.7mm。2012年の発表で、{背骨|せぼね}のある動物でいちばん小さいと{報告|ほうこく}された。",
+    "source": {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029797",
+      "title": "Ecological Guild Evolution and the Discovery of the World's Smallest Vertebrate (PLOS ONE, 2012)",
+      "publisher": "PLOS ONE（Rittmeyer et al.）",
+      "checked": "2026-12-03",
+      "quote": "smallest known vertebrate species, attaining an average body size of only 7.7 mm"
+    }
+  },
+  {
+    "id": "animal-056",
+    "genre": "animal",
+    "text": "世界一大きいカエルはゴライアスガエル。体長32cm、体重3.3kgにもなる。",
+    "source": {
+      "url": "https://animals.sandiegozoo.org/animals/goliath-frog",
+      "title": "Goliath frog | San Diego Zoo Animals & Plants",
+      "publisher": "San Diego Zoo Wildlife Alliance",
+      "checked": "2026-12-03",
+      "quote": "the goliath frog is the largest frog in the world. It grows up to 12.5 inches (32 centimeters) long and can weigh up to 7.2 pounds (3.3 kilograms)"
+    }
+  },
+  {
+    "id": "animal-057",
+    "genre": "animal",
+    "text": "{凍|こお}って冬をこすアメリカアカガエルは、そのあいだ{心臓|しんぞう}が動かず、{息|いき}もしていない。",
+    "source": {
+      "url": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm",
+      "title": "Biological Miracle - Gates Of The Arctic National Park & Preserve",
+      "publisher": "U.S. National Park Service",
+      "checked": "2026-12-03",
+      "quote": "There is no muscle movement. No heartbeat. No breathing."
+    }
+  },
+  {
+    "id": "animal-058",
+    "genre": "animal",
+    "text": "{凍|こお}ったアメリカアカガエルは、春に体の内がわからとける。まず{心臓|しんぞう}、次に{脳|のう}、さいごに足が動き出す。",
+    "source": {
+      "url": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm",
+      "title": "Biological Miracle - Gates Of The Arctic National Park & Preserve",
+      "publisher": "U.S. National Park Service",
+      "checked": "2026-12-03",
+      "quote": "In spring, the wood frog thaws from the inside outward. First the heart starts beating. Then the brain activates. Finally, the legs move."
+    }
+  },
+  {
+    "id": "animal-059",
+    "genre": "animal",
+    "text": "冬のアメリカアカガエルは、血の中の{糖|とう}がふだんの100倍になっても平気だ。",
+    "source": {
+      "url": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm",
+      "title": "Biological Miracle - Gates Of The Arctic National Park & Preserve",
+      "publisher": "U.S. National Park Service",
+      "checked": "2026-12-03",
+      "quote": "can tolerate blood sugar levels 100 times higher than normal"
+    }
+  },
+  {
+    "id": "animal-060",
+    "genre": "animal",
+    "text": "カエルは食べ物を飲みこむとき、目玉を口の中へしずめる。目玉がえものにふれて、のどのほうへ{押|お}す。",
+    "source": {
+      "url": "https://sicb.org/abstracts/contribution-of-eye-retraction-to-swallowing-performance-in-the-northern-leopard-frog-rana-pipiens/",
+      "title": "Contribution of eye retraction to swallowing performance in the northern leopard frog, Rana pipiens（要旨）",
+      "publisher": "Society for Integrative and Comparative Biology（Levine, Monroy, Brainerd）",
+      "checked": "2026-12-03",
+      "quote": "the eyes move ventrally and caudally, come in contact with the prey and appear to force it towards the pharynx"
+    }
+  },
+  {
+    "id": "animal-061",
+    "genre": "animal",
+    "text": "イチゴヤドクガエルのお母さんは、オタマジャクシを1ぴきずつせなかにのせ、木の上の小さな水たまりまで運ぶ。",
+    "source": {
+      "url": "https://nationalzoo.si.edu/news/strawberry-dart-frogs-climb-bolster-chance-species-survival",
+      "title": "Strawberry Dart Frogs Climb to Bolster Chance of Species Survival",
+      "publisher": "Smithsonian's National Zoo & Conservation Biology Institute",
+      "checked": "2026-12-03",
+      "quote": "the female carries each tadpole on her back, one at a time, up the side of a tree in search of a small pool of water"
+    }
+  },
+  {
+    "id": "animal-062",
+    "genre": "animal",
+    "text": "イチゴヤドクガエルのお母さんは6〜8週間、子どものいる水たまりをまわり、えさにする{卵|たまご}をうんであげる。",
+    "source": {
+      "url": "https://nationalzoo.si.edu/news/strawberry-dart-frogs-climb-bolster-chance-species-survival",
+      "title": "Strawberry Dart Frogs Climb to Bolster Chance of Species Survival",
+      "publisher": "Smithsonian's National Zoo & Conservation Biology Institute",
+      "checked": "2026-12-03",
+      "quote": "The female spends the next six to eight weeks feeding the tadpoles by going back and forth between them and laying unfertilized eggs in the pools"
+    }
+  },
+  {
+    "id": "animal-063",
+    "genre": "animal",
+    "text": "多くのカエルは、おなかの皮ふから水を{吸|す}いこむ。おなかに「水を飲むための場所」がある。",
+    "source": {
+      "url": "https://nationalzoo.si.edu/animals/news/how-care-frogs",
+      "title": "How to Care for Frogs",
+      "publisher": "Smithsonian's National Zoo & Conservation Biology Institute",
+      "checked": "2026-12-03",
+      "quote": "an area on their belly that allows them to absorb water"
+    }
+  },
+  {
+    "id": "animal-064",
+    "genre": "animal",
+    "text": "ボルネオ島には、{肺|はい}がまったくないカエルがいる。{息|いき}はすべて皮ふでする。",
+    "source": {
+      "url": "https://www.eurekalert.org/news-releases/477566",
+      "title": "Found: First lungless frog（Cell Press プレスリリース）",
+      "publisher": "Cell Press（EurekAlert! 掲載）",
+      "checked": "2026-12-03",
+      "quote": "an amazing ability to breathe entirely through its skin"
+    }
+  },
+  {
+    "id": "animal-065",
+    "genre": "animal",
+    "text": "オタマジャクシのしっぽは{胴|どう}の2倍以上も長いのに、カエルになるとき数日で体に{吸収|きゅうしゅう}されて消える。",
+    "source": {
+      "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2019.00143/full",
+      "title": "Tail Resorption During Metamorphosis in Xenopus Tadpoles (Frontiers in Endocrinology, 2019)",
+      "publisher": "Frontiers in Endocrinology（Yaoita）",
+      "checked": "2026-12-03",
+      "quote": "tail that is over twice as long as the tadpole trunk is absorbed within several days"
+    }
+  },
+  {
+    "id": "animal-066",
+    "genre": "animal",
+    "text": "ワラストビガエルは、大きな水かきを広げて、木から{滑空|かっくう}する。",
+    "source": {
+      "url": "https://animaldiversity.org/accounts/Rhacophorus_nigropalmatus/",
+      "title": "Rhacophorus nigropalmatus (Wallace's flying frog) | Animal Diversity Web",
+      "publisher": "University of Michigan Museum of Zoology",
+      "checked": "2026-12-03",
+      "quote": "This species has the ability to glide up to 50 ft"
+    }
+  },
+  {
+    "id": "animal-067",
+    "genre": "animal",
+    "text": "世界の{両生類|りょうせいるい}のうち、88%はカエルのなかまだ。",
+    "source": {
+      "url": "https://amphibiaweb.org/amphibian/speciesnums.html",
+      "title": "Amphibian Species By the Numbers | AmphibiaWeb",
+      "publisher": "AmphibiaWeb（University of California, Berkeley）",
+      "checked": "2026-12-03",
+      "quote": "Anura 88%"
+    }
   }
 ]
