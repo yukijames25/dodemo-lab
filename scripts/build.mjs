@@ -4,16 +4,18 @@
 import { createHash } from "node:crypto";
 import { mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
-import { loadMaterials, loadRarity, loadTrivia, ROOT, strip } from "./lib/load-data.mjs";
-import { genrePage, searchPage, sitemap, sourcesPage, triviaPage } from "./lib/pages.mjs";
+import { loadMaterials, loadNews, loadRarity, loadTrivia, ROOT, strip } from "./lib/load-data.mjs";
+import { genrePage, newsPage, searchPage, sitemap, sourcesPage, triviaPage } from "./lib/pages.mjs";
 import { addPhraseBreaks } from "./lib/phrase.mjs";
 import { GENRES, genrePath, triviaPath } from "../docs/js/shared.js";
-import { validateComparisons, validateMaterials, validateRarity, validateTrivia } from "./validate.mjs";
+import { validateComparisons, validateMaterials, validateNews, validateRarity, validateTrivia } from "./validate.mjs";
 
 const rarity = loadRarity();
 const trivia = loadTrivia().map((t) => ({ ...t, rarity: rarity[t.id] }));
 const materials = loadMaterials();
-const errors = [...validateTrivia(trivia), ...validateRarity(trivia, rarity), ...validateMaterials(materials)];
+// お知らせは新しい順（同じ日なら、あとに書いたものが上）
+const news = loadNews().map((n, i) => ({ ...n, i })).sort((a, b) => b.date.localeCompare(a.date) || b.i - a.i).map(({ i, ...n }) => n);
+const errors = [...validateTrivia(trivia), ...validateRarity(trivia, rarity), ...validateNews(news, trivia), ...validateMaterials(materials)];
 const comp = validateComparisons(materials);
 errors.push(...comp.errors);
 if (errors.length) {
@@ -62,7 +64,8 @@ for (const genre of Object.keys(GENRES)) {
 // さがすページと出典元いちらん（雑学wiki）
 writeFileSync(join(SITE, "w", "search.html"), searchPage({ siteUrl, total: shownTrivia.length }));
 writeFileSync(join(SITE, "w", "sources.html"), sourcesPage(shownTrivia, { siteUrl }));
-pagePaths.push("w/search.html", "w/sources.html");
+writeFileSync(join(SITE, "w", "news.html"), newsPage(news, shownTrivia, { siteUrl }));
+pagePaths.push("w/search.html", "w/sources.html", "w/news.html");
 for (const f of ["sitemap.xml", "robots.txt"]) rmSync(join(SITE, f), { force: true });
 if (siteUrl) {
   const lastmod = trivia.map((t) => t.source.checked).sort().pop();
@@ -74,6 +77,7 @@ const data = {
   trivia: shownTrivia.map(strip),
   materials: shownMaterials.map(strip),
   pairCount: comp.total,
+  news,
 };
 writeFileSync(join(SITE, "data.json"), JSON.stringify(data));
 

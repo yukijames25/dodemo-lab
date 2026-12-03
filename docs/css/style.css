@@ -441,6 +441,21 @@ img { display: block; }
 .page-card .card-rarity { top: -14px; }
 
 /* ずかん */
+/* ---------- 新発見のお知らせ ---------- */
+.news {
+  background: var(--white); border: var(--line); border-radius: var(--r-card);
+  box-shadow: var(--shadow); padding: 14px 16px; margin-top: 24px;
+}
+.news[hidden] { display: none; }
+.news h2 { margin: 0 0 6px; font-size: 1.05rem; }
+.news-top { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.news-top a { display: block; color: var(--ink); text-decoration: none; font-size: 0.88rem; line-height: 1.6; border-bottom: 1px dashed #d6dde6; padding-bottom: 6px; }
+.news-top li:last-child a { border-bottom: 0; }
+.news-top time, .news-head time { display: block; font-size: 0.75rem; font-weight: 800; color: var(--ink-soft); }
+.news-more { margin: 8px 0 0; text-align: right; font-size: 0.85rem; font-weight: 800; }
+.news-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.news-head { font-size: 1rem; margin: 0 0 8px; }
+
 .zukan {
   background: var(--white); border: var(--line); border-radius: var(--r-card);
   box-shadow: var(--shadow); padding: 14px 16px; margin-top: 24px;
