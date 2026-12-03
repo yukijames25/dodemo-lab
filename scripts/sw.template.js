@@ -25,7 +25,8 @@ self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET" || url.origin !== self.location.origin) return; // 出典リンクなど外のページはそのまま
   if (event.request.mode === "navigate" || FRESH.test(url.pathname)) {
     event.respondWith(
-      fetch(event.request)
+      // cache: "no-cache"：ブラウザの HTTP キャッシュ（GitHub Pages は10分）を使わず、毎回サーバーに新しい版があるか確かめる
+      fetch(event.request, { cache: "no-cache" })
         .then((res) => {
           if (res.ok) {
             const copy = res.clone();
