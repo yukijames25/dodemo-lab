@@ -370,6 +370,7 @@ img { display: block; }
 .site-foot { margin: 32px 0 24px; font-size: 0.8rem; color: var(--ink-soft); text-align: center; line-height: 2.2; }
 .site-foot p { margin: 4px 0; }
 .credit { font-size: 0.75rem; }
+.ai-note { font-size: 0.68rem; opacity: 0.75; margin-top: 10px; line-height: 1.6; }
 
 /* ---------- 動きをへらす設定：ゆれ・煙・回転をやめて、ふわっと出すだけ ---------- */
 /* 「ひかえめ」のとき（スマホの「動きをへらす」設定、またはページの切りかえボタンで選んだとき）。

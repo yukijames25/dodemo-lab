@@ -17,6 +17,15 @@ export const GENRES = {
   money: { label: "おかね", icon: "img/money.webp" },
   history: { label: "れきし", icon: "img/history.webp" },
   sports: { label: "スポーツ", icon: "img/sports.webp" },
+  dino: { label: "きょうりゅう・\u200Bかせき", icon: "img/dino.webp" },
+  weather: { label: "てんき", icon: "img/weather.webp" },
+  earth: { label: "ちきゅう・\u200Bいし", icon: "img/earth.webp" },
+  energy: { label: "でんき・\u200Bエネルギー", icon: "img/energy.webp" },
+  sky: { label: "ひこうき", icon: "img/sky.webp" },
+  tech: { label: "ロボット・\u200Bコンピュータ", icon: "img/tech.webp" },
+  art: { label: "おんがく・\u200Bびじゅつ", icon: "img/art.webp" },
+  school: { label: "がっこう", icon: "img/school.webp" },
+  post: { label: "ゆうびん・\u200Bでんわ", icon: "img/post.webp" },
 };
 
 export const esc = (s) =>

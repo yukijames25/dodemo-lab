@@ -188,7 +188,7 @@ test("ふりがなは、漢字の真上にのっていて、漢字にかぶら�
   await ctx.close();
 });
 
-test("研究報告いちらんのタイルは、ぜんぶ同じ大きさで3×5", async () => {
+test("研究報告いちらんのタイルは、ぜんぶ同じ大きさで3×8", async () => {
   for (const width of [320, 390]) {
     const { ctx, page } = await phone({ viewport: { width, height: 800 } });
     for (const p of ["", "g/japan.html", "g/world.html"]) {
@@ -197,7 +197,7 @@ test("研究報告いちらんのタイルは、ぜんぶ同じ大きさで3×5"
         const r = a.getBoundingClientRect();
         return `${Math.round(r.width)}x${Math.round(r.height)}`;
       }));
-      assert.equal(sizes.length, 15, `${width}px ${p || "トップ"}`);
+      assert.equal(sizes.length, 24, `${width}px ${p || "トップ"}`);
       assert.equal(new Set(sizes).size, 1, `${width}px ${p || "トップ"}: ${[...new Set(sizes)].join(", ")}`);
     }
     await ctx.close();
