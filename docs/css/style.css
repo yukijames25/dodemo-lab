@@ -116,7 +116,9 @@ img { display: block; }
 /* マシンが止まっているあいだに進む分のすきま（これが「止まる長さ」になる） */
 /* padding ではマシンが動ける場所にならないので、中に空の箱を入れて高さを足す */
 .result .card { scroll-margin-top: 24px; } /* 報告書までスクロールしたとき、レア度の札が切れないように */
-.machine-hold::after { content: ""; display: block; height: var(--machine-hold, 30vh); }
+/* マシンのところで一回止まっているあいだ、スマホの慣性スクロールを止める（PC はホイールを止めるだけ。スクロールバーが消えて横にずれないように） */
+@media (pointer: coarse) { html.scroll-stop, html.scroll-stop body { overflow-y: hidden; } }
+.machine-hold::after { content: ""; display: block; height: var(--machine-hold, 20vh); }
 .motion-calm .machine-hold::after { display: none; }
 .motion-calm .machine { position: relative; top: auto; }
 

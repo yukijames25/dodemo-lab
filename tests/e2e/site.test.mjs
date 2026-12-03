@@ -231,20 +231,22 @@ test("雑学wiki：さがすページで見つかり、出典元いちらんが�
   await ctx.close();
 });
 
-test("下にスクロールすると、研究マシンが画面のまんなかで少し止まってから動きだす（スクロールはじゃましない）", async () => {
+test("下にスクロールすると、研究マシンが画面のまんなかで一回止まる。もう一回スクロールすれば先へ進める", async () => {
   for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
     const { ctx, page } = await phone({ viewport, isMobile: false, hasTouch: false });
     const offCenter = () => page.evaluate(() => {
       const r = document.querySelector(".machine").getBoundingClientRect();
       return Math.round(r.top + r.height / 2 - innerHeight / 2);
     });
-    for (const y of [120, 200, 280]) {
-      await page.evaluate((y) => scrollTo(0, y), y);
-      assert.ok(Math.abs(await offCenter()) <= 2, `${viewport.width}px y=${y}: まんなかから ${await offCenter()}px ずれています`);
-      assert.equal(await page.evaluate(() => scrollY), y); // スクロールは引きもどされない
-    }
-    await page.evaluate(() => scrollTo(0, 900));
-    assert.ok((await offCenter()) < -200, "止まったあとは、また上へ流れていく");
+    await page.evaluate(() => scrollTo(0, 400)); // 止まる位置をこえてスクロール
+    await page.waitForTimeout(100);
+    assert.ok(Math.abs(await offCenter()) <= 2, `${viewport.width}px: まんなかで止まっていません（${await offCenter()}px）`);
+    assert.ok((await page.evaluate(() => scrollY)) < 400, "止まる位置まで、もどされる");
+    await page.waitForTimeout(700); // 落ち着いたら
+    await page.mouse.move(viewport.width / 2, viewport.height / 2);
+    for (let i = 0; i < 8; i++) { await page.mouse.wheel(0, 150); await page.waitForTimeout(80); }
+    await page.waitForTimeout(300);
+    assert.ok((await offCenter()) < -200, `${viewport.width}px: もう一回スクロールしたら先へ進めるはず（${await offCenter()}px）`);
     await ctx.close();
   }
 });
