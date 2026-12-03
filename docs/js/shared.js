@@ -71,6 +71,27 @@ export function conclusion(key) {
 }
 
 /** 手書き雑学1つぶんの静的ページの場所（サイトのルートからの相対パス） */
+// ---- レア度（ガチャ）：役に立つほどレア。rate は出る確率（%）
+export const RARITIES = {
+  N: { name: "どうでもいい", rate: 60 },
+  R: { name: "ウケる", rate: 25 },
+  SR: { name: "ためになる", rate: 12 },
+  SSR: { name: "役に立つ", rate: 3 },
+};
+export const RARITY_KEYS = Object.keys(RARITIES);
+/** 0以上1未満の数 u から、確率どおりにレア度を1つ決める */
+export function drawRarity(u) {
+  let acc = 0;
+  for (const k of RARITY_KEYS) {
+    acc += RARITIES[k].rate / 100;
+    if (u < acc) return k;
+  }
+  return "N";
+}
+/** カードの角につけるレア度の札 */
+export const rarityTag = (k) =>
+  `<span class="rarity-tag rarity-${k.toLowerCase()}"><b>${k}</b><span>${RARITIES[k].name}</span></span>`;
+
 export const triviaPath = (id) => `r/${id}.html`;
 export const genrePath = (genre) => `g/${genre}.html`;
 

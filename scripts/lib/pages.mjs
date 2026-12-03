@@ -1,7 +1,7 @@
 // 検索エンジン向けの静的ページを作る。
 // JS で雑学を出すトップページは、検索エンジンからは中身が見えないので、
 // 手書き雑学を1こずつ HTML に書き出し、ジャンルごとの一覧からリンクする。
-import { conclusion, esc, GENRES, genrePath, plain, postToXUrl, reportNo, ruby, triviaPath, X_LOGO } from "../../docs/js/shared.js";
+import { conclusion, esc, GENRES, genrePath, plain, postToXUrl, rarityTag, reportNo, ruby, triviaPath, X_LOGO } from "../../docs/js/shared.js";
 
 const SITE_NAME = "どうでもいい研究所";
 
@@ -67,7 +67,8 @@ export function triviaPage(t, { prev, next, siteUrl }) {
   const no = reportNo(t.id);
   const body = `
   <nav class="crumbs phrase" aria-label="現在地"><a href="../">研究所</a> › <a href="../${genrePath(t.genre)}">${esc(g.label)}</a> › 研究報告 No.${no}</nav>
-  <article class="card page-card">
+  <article class="card page-card${t.rarity && t.rarity !== "N" ? ` rare-${t.rarity.toLowerCase()}` : ""}">
+    ${t.rarity ? `<div class="card-rarity">${rarityTag(t.rarity)}</div>` : ""}
     <header class="card-head">
       <span class="card-no">研究報告 No.${no}</span>
       <span class="card-genre"><img src="../${g.icon}" alt="" width="20" height="20">${esc(g.label)}</span>

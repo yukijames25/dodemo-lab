@@ -1,5 +1,5 @@
 // data/ の JSON をまとめて読みこむ
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -19,4 +19,14 @@ function readDir(sub) {
 
 export function loadTrivia() { return readDir("trivia"); }
 export function loadMaterials() { return readDir("materials"); }
+/** data/rarity/*.json（{ id: "N" | "R" | "SR" | "SSR" }）をまとめて1つにする */
+export function loadRarity() {
+  const dir = join(ROOT, "data", "rarity");
+  if (!existsSync(dir)) return {};
+  const all = {};
+  for (const f of readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+    Object.assign(all, JSON.parse(readFileSync(join(dir, f), "utf8")));
+  }
+  return all;
+}
 export const strip = ({ __file, ...rest }) => rest;

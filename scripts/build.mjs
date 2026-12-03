@@ -4,15 +4,16 @@
 import { createHash } from "node:crypto";
 import { mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
-import { loadMaterials, loadTrivia, ROOT, strip } from "./lib/load-data.mjs";
+import { loadMaterials, loadRarity, loadTrivia, ROOT, strip } from "./lib/load-data.mjs";
 import { genrePage, sitemap, triviaPage } from "./lib/pages.mjs";
 import { addPhraseBreaks } from "./lib/phrase.mjs";
 import { GENRES, genrePath, triviaPath } from "../docs/js/shared.js";
-import { validateComparisons, validateMaterials, validateTrivia } from "./validate.mjs";
+import { validateComparisons, validateMaterials, validateRarity, validateTrivia } from "./validate.mjs";
 
-const trivia = loadTrivia();
+const rarity = loadRarity();
+const trivia = loadTrivia().map((t) => ({ ...t, rarity: rarity[t.id] }));
 const materials = loadMaterials();
-const errors = [...validateTrivia(trivia), ...validateMaterials(materials)];
+const errors = [...validateTrivia(trivia), ...validateRarity(trivia, rarity), ...validateMaterials(materials)];
 const comp = validateComparisons(materials);
 errors.push(...comp.errors);
 if (errors.length) {

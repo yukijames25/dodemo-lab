@@ -75,6 +75,7 @@
     <section class="result" aria-live="polite">
       <div class="smoke" id="smoke" aria-hidden="true"></div>
       <article class="card empty" id="card">
+        <div class="card-rarity" id="card-rarity"></div>
         <header class="card-head">
           <span class="card-no" id="card-no">研究報告 No.----</span>
           <span class="card-genre" id="card-genre">まだない</span>
@@ -94,6 +95,12 @@
         <button type="button" class="btn" id="share">ひとに教える</button>
         <button type="button" class="btn" id="again">もういっかい！</button>
       </div>
+    </section>
+
+    <section class="zukan" aria-labelledby="zukan-title">
+      <h2 id="zukan-title">ずかん</h2>
+      <p class="zukan-note phrase">役に立つ報告ほど<wbr>レアだぞ。<wbr>見た数／ぜんぶの数と、<wbr>出る確率。</p>
+      <ul class="zukan-list" id="zukan-list"></ul>
     </section>
 
     <nav class="genre-nav" aria-label="ジャンルべつ 研究報告いちらん">

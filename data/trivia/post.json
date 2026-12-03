@@ -1,0 +1,602 @@
+[
+  {
+    "id": "post-001",
+    "genre": "post",
+    "text": "日本で{郵便|ゆうびん}が始まった1871年、{最初|さいしょ}のポストも生まれた。木の箱で「{書状|しょじょう}集め箱」とよばれた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/transition/post_10.html",
+      "title": "郵便ポストの移り変わり 〜日本最初のポストから現在のポストまで〜",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "日本で郵便制度が始まった明治4(1871)年に、日本で最初のポストも誕生しました。脚付の台に四角い箱をのせた木製ポストは、書状(手紙)を集める箱であることから「書状集め箱」と呼ばれ"
+    }
+  },
+  {
+    "id": "post-002",
+    "genre": "post",
+    "text": "{明治|めいじ}のはじめのポストは赤ではなく黒。木の板を四角い柱の形に組んで、黒くぬっていた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/transition/post_10.html",
+      "title": "郵便ポストの移り変わり 〜日本最初のポストから現在のポストまで〜",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "杉板を四角い柱のように組み合わせ、かどに鉄板を張って黒いペンキを塗った「黒塗柱箱」(黒ポスト)が作られました"
+    }
+  },
+  {
+    "id": "post-003",
+    "genre": "post",
+    "text": "ポストが赤いのは、どこにあるか見つけやすくするため。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/transition/post_10.html",
+      "title": "郵便ポストの移り変わり 〜日本最初のポストから現在のポストまで〜",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "ポストを「赤色」に塗ったのはポストの位置をわかりやすくするためでした"
+    }
+  },
+  {
+    "id": "post-004",
+    "genre": "post",
+    "text": "{丸|まる}いポストのかどが{丸|まる}いのは、道を通る人のじゃまにならないようにするため。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/transition/post_10.html",
+      "title": "郵便ポストの移り変わり 〜日本最初のポストから現在のポストまで〜",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "かどを丸くして通行のじゃまにならないようにしました"
+    }
+  },
+  {
+    "id": "post-005",
+    "genre": "post",
+    "text": "黒いポストの「{郵便|ゆうびん}箱」という字を読みまちがえて、トイレとまちがえた人の話が本にのっている。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_17.html",
+      "title": "黒塗柱箱",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "ポストに書かれた「郵便箱」という文字を「垂便箱(たれべんばこ)」と読み違え、公衆便所と勘違したという笑い話のようなエピソードが『郵便創業談』に載っています"
+    }
+  },
+  {
+    "id": "post-006",
+    "genre": "post",
+    "text": "{丸|まる}ポストの{丸|まる}い入れ口は、昔はくるっと回るふただった。ふたが外されたあとも、形だけが受けつがれた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_23.html",
+      "title": "丸型ポストの差入口はなぜ丸い？",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "この時から丸い差入口が本来の用途を果たすことはなくなり、デザインだけが代々受け継がれていきました"
+    }
+  },
+  {
+    "id": "post-007",
+    "genre": "post",
+    "text": "{丸|まる}いポストは、1970年の決まりの{変更|へんこう}で四角に切りかわり、それからは新しく作られていない。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/transition/marupost_osakaexpo1970.html",
+      "title": "丸型ポストと1970年の大阪万博",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "その制式は1970（昭和45）年の規格改正で実質的に角型に切り替えられ （2） 、以後、新規製造や設置は行われていません"
+    }
+  },
+  {
+    "id": "post-008",
+    "genre": "post",
+    "text": "昭和4年、{飛行機|ひこうき}で運ぶ手紙{専用|せんよう}のポストが、東京・{大阪|おおさか}・{福岡|ふくおか}に{置|お}かれた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/transition/post_10.html",
+      "title": "郵便ポストの移り変わり 〜日本最初のポストから現在のポストまで〜",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "昭和4年4月1日、航空郵便制度が施行されました。それに伴い、航空郵便専用のポストが東京、大阪、福岡に設置されました"
+    }
+  },
+  {
+    "id": "post-009",
+    "genre": "post",
+    "text": "世界で{最初|さいしょ}の切手は、1840年にイギリスで{発行|はっこう}された。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/first-stamp.html",
+      "title": "世界最初の郵便切手",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "世界最初の切手は、1840年（天保11）5月6日（発行日は5月1日、使用開始が5月6日）、イギリスで発行された"
+    }
+  },
+  {
+    "id": "post-010",
+    "genre": "post",
+    "text": "世界{最初|さいしょ}の切手は、黒いインクの「ペニー・ブラック」と青いインクの「ペンス・ブルー」とよばれている。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/first-stamp.html",
+      "title": "世界最初の郵便切手",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "この切手は、色と料額から黒のインクを使った「ペニー・ブラック」(図1)と青色のインクを使った「ペンス・ブルー」(図2)の愛称で呼ばれています"
+    }
+  },
+  {
+    "id": "post-011",
+    "genre": "post",
+    "text": "イギリスの切手には国の名前が書いていない。世界で{最初|さいしょ}に切手を出した国というほこりがあるから。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/first-stamp.html",
+      "title": "世界最初の郵便切手",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "世界最初の切手発行国であるイギリスだけは、現在も国名のない切手を発行しています。それは、世界で最初に切手を発行した国という誇りを持っているからです"
+    }
+  },
+  {
+    "id": "post-012",
+    "genre": "post",
+    "text": "切手ができる前のイギリスでは、手紙の{料金|りょうきん}は受け取る人がはらっていた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/first-stamp.html",
+      "title": "世界最初の郵便切手",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "手紙を出す人が料金を支払うのではなく、受取る人が払うシステムだった"
+    }
+  },
+  {
+    "id": "post-013",
+    "genre": "post",
+    "text": "日本で{初|はじ}めての切手は、1871年に出た「{竜文|りゅうもん}切手」。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/transition/gigeigkan.html",
+      "title": "「技芸官」「切手デザイナー」、名称の移り変わり",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "1871（明治４）年に発行された日本初の切手である「竜文切手」"
+    }
+  },
+  {
+    "id": "post-014",
+    "genre": "post",
+    "text": "日本に{残|のこ}るいちばん古い{自動販売機|じどうはんばいき}は、切手とはがきを売る{機械|きかい}。1904年に{考|かんが}えられた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post.html",
+      "title": "自働郵便切手葉書売下機(じどうゆうびんきってはがきうりさげき)",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "明治37(1904)年、山口県赤間関(現在の下関市)の発明家俵谷高七(図2)により考案された「自働郵便切手葉書売下機」というもので、日本に現存する最も古い自動販売機です"
+    }
+  },
+  {
+    "id": "post-015",
+    "genre": "post",
+    "text": "世界{最初|さいしょ}のはがきは1869年、オーストリアで生まれた。日本の{最初|さいしょ}のはがきは、その4年後の1873年。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_8.html",
+      "title": "日本最初の郵便はがき",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "わが国最初の郵便はがきは、明治6(1873)年12月1日に発行されました。オーストリアで世界最初のはがきが発行(1869年)(図1)されてから、わずか4年後のことです"
+    }
+  },
+  {
+    "id": "post-016",
+    "genre": "post",
+    "text": "日本{最初|さいしょ}のはがきは二つ{折|お}り。{厚|あつ}い紙が作れなかったので、うすい紙を{重|かさ}ねてじょうぶにした。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_8.html",
+      "title": "日本最初の郵便はがき",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "形状は今日の往復はがきのような二つ折りで、普通はがきとしては世界にあまり例がありません。これは当時、厚手洋紙の製造技術を持たなかったため、薄手の洋紙を折り重ねて強度を増そうとしたためです"
+    }
+  },
+  {
+    "id": "post-017",
+    "genre": "post",
+    "text": "{平安|へいあん}時代の終わりごろには、もう手紙で新年のあいさつをしていた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_25.html",
+      "title": "年賀状",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "平安時代後期には年始の挨拶を手紙によって交わしていたことが、当時の手紙文例集によって分かっています"
+    }
+  },
+  {
+    "id": "post-018",
+    "genre": "post",
+    "text": "{昔|むかし}の{年賀状|ねんがじょう}はお正月に出すものだった。年末に出すようになったのは{明治|めいじ}の終わりごろから。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_25.html",
+      "title": "年賀状",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "明治も後半になると、年始に殺到する年賀状を円滑に処理するため、通常郵便とは別に年末に処理する年賀郵便特別取扱が開始されました（明治三十二年・指定局、同三十八年・全局）。この機を境に、年賀状の差し出し時期は年始から年末へと変わったわけです"
+    }
+  },
+  {
+    "id": "post-019",
+    "genre": "post",
+    "text": "くじつきの{年賀|ねんが}はがきは昭和24年に登場。{考|かんが}えたのは京都の{林正治|はやしまさじ}さん。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_25.html",
+      "title": "年賀状",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "昭和二十四年に「お年玉つき郵便葉書」という名称で発行された葉書は、当初から「お年玉くじ」が付いていました。世界でも類のないこのアイデアの主は、京都在住の林正治さんです"
+    }
+  },
+  {
+    "id": "post-020",
+    "genre": "post",
+    "text": "{最初|さいしょ}のお年玉つき{年賀|ねんが}はがきの{特等|とくとう}は、高級ミシンだった。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_25.html",
+      "title": "年賀状",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "特等が高級ミシン、末等は現在と同じ切手シートでした"
+    }
+  },
+  {
+    "id": "post-021",
+    "genre": "post",
+    "text": "日本は1877年に{万国郵便連合|ばんこくゆうびんれんごう}に入り、外国にもはがきを送れるようになった。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_2.html",
+      "title": "日本最初の外国郵便用はがき",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "日本最初の外国郵便用のはがきは、明治10(1877)年11月20日に発行された「万国郵便連合はがき」(図1)です。このはがきは、同年6月にわが国が万国郵便連合(UPU：Union Postale Universelle)に加盟し、海外にもはがきを送ることが可能となったことにより発行されました"
+    }
+  },
+  {
+    "id": "post-022",
+    "genre": "post",
+    "text": "{郵便|ゆうびん}を自動車で運び始めたのは1908年。それまでは馬車で運んでいた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/mail-van.html",
+      "title": "郵便自動車",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "郵便物の輸送で初めて自動車が使用されたのは、明治41(1908)年12月15日でした。それまで郵便局間の郵便物の輸送には、1頭又は2頭立ての馬車を利用していました"
+    }
+  },
+  {
+    "id": "post-023",
+    "genre": "post",
+    "text": "{郵便|ゆうびん}が始まったころの手おし車「人車」は赤色。とても目立って、{郵便|ゆうびん}の{宣伝|せんでん}にもなった。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/man-car.html",
+      "title": "人車(じんしゃ)",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "当時、赤い人車は大変珍しく、町なかでは非常に目立っていたため、「東京中の多くの人々に郵便のことを知らせる広告となった。」"
+    }
+  },
+  {
+    "id": "post-024",
+    "genre": "post",
+    "text": "{郵便|ゆうびん}を馬で集めていたころ、{前島密|まえじまひそか}の家の長屋が、{郵便|ゆうびん}の馬小屋になっていた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/maejima_hikkoshi.html",
+      "title": "前島密の引っ越し事情",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "郵便集配のために馬を使った集配が行われていました。当初は局舎で厩が十分確保できずに一時は番町の前島邸の長屋を修繕して厩にしていました"
+    }
+  },
+  {
+    "id": "post-025",
+    "genre": "post",
+    "text": "{郵便|ゆうびん}{番号|ばんごう}の{仕組|しく}みは1968年7月1日に始まった。その日、番号を読む{機械|きかい}もおひろめされた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_27.html",
+      "title": "最初の郵便番号自動読取区分機",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "TR-4型が昭和四十三（一九六八）年七月一日の郵便番号制度発足の日に東京中央郵便局で一般公開されました"
+    }
+  },
+  {
+    "id": "post-026",
+    "genre": "post",
+    "text": "手書きの数字を{機械|きかい}で読む{試作機|しさくき}は、1967年に日本で{完成|かんせい}。世界{初|はつ}だった。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_27.html",
+      "title": "最初の郵便番号自動読取区分機",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "昭和四十二（一九六七）年には、光学文字読取技術（OCR)を使用した世界初の手書文字読取試作機（TR-2型）が完成しました"
+    }
+  },
+  {
+    "id": "post-027",
+    "genre": "post",
+    "text": "{郵便|ゆうびん}{番号|ばんごう}が今の7けたになったのは、1998年2月2日から。",
+    "source": {
+      "url": "https://www.japanpost.jp/group/about/milestone/chronicle/pdf/chronicle45.pdf",
+      "title": "郵政150年史 第4編 第2章 第2節 業務運行の確保",
+      "publisher": "日本郵政",
+      "checked": "2026-12-03",
+      "quote": "1998年2月2日から導入すること。 新郵便番号は7桁となること。"
+    }
+  },
+  {
+    "id": "post-028",
+    "genre": "post",
+    "text": "世界の{郵便|ゆうびん}をつなぐ「{万国郵便連合|ばんこくゆうびんれんごう}」は1874年生まれ。世界で2番目に古い{国際|こくさい}{機関|きかん}で、192か国が入っている。",
+    "source": {
+      "url": "https://www.upu.int/en/Universal-Postal-Union",
+      "title": "About UPU",
+      "publisher": "Universal Postal Union (UPU)",
+      "checked": "2026-12-03",
+      "quote": "Established in 1874, the Universal Postal Union (UPU), with its headquarters in the Swiss capital Berne, is the second oldest international organization worldwide. With its 192 member countries"
+    }
+  },
+  {
+    "id": "post-029",
+    "genre": "post",
+    "text": "10月9日は「世界{郵便|ゆうびん}デー」。1874年のこの日、世界の{郵便|ゆうびん}の集まりを作る{条約|じょうやく}が{結|むす}ばれた。",
+    "source": {
+      "url": "https://upu.int/en/universal-postal-union/about-upu/history",
+      "title": "History",
+      "publisher": "Universal Postal Union (UPU)",
+      "checked": "2026-12-03",
+      "quote": "On 9 October of the same year – a day now celebrated throughout the world as World Post Day – the Treaty of Bern, establishing the General Postal Union, was signed"
+    }
+  },
+  {
+    "id": "post-030",
+    "genre": "post",
+    "text": "アメリカの{最初|さいしょ}の{郵便|ゆうびん}{長官|ちょうかん}は、ベンジャミン・フランクリン。1775年のこと。",
+    "source": {
+      "url": "https://facts.usps.com/index.php",
+      "title": "Postal Facts",
+      "publisher": "United States Postal Service",
+      "checked": "2026-12-03",
+      "quote": "appointed Benjamin Franklin the first postmaster general in 1775"
+    }
+  },
+  {
+    "id": "post-031",
+    "genre": "post",
+    "text": "アメリカのグランドキャニオンの{谷底|たにぞこ}の町には、ラバが{郵便|ゆうびん}を運んでいる（2016年の記事）。",
+    "source": {
+      "url": "https://news.usps.com/?p=10708",
+      "title": "Animals help USPS deliver",
+      "publisher": "United States Postal Service",
+      "checked": "2026-12-03",
+      "quote": "The Postal Service continues to use mules to deliver mail to Supai, AZ, a tiny town at the bottom of the Grand Canyon"
+    }
+  },
+  {
+    "id": "post-032",
+    "genre": "post",
+    "text": "馬で手紙をリレーした「ポニー・エクスプレス」は、たった18か月でおしまいになった。",
+    "source": {
+      "url": "https://www.nps.gov/poex/learn/historyculture/index.htm",
+      "title": "Pony Express National Historic Trail: History & Culture",
+      "publisher": "U.S. National Park Service",
+      "checked": "2026-12-03",
+      "quote": "In operation for only 18 months between April 1860 and October 1861"
+    }
+  },
+  {
+    "id": "post-033",
+    "genre": "post",
+    "text": "ペリーは日本にモールス{電信機|でんしんき}を持ってきて、{横浜|よこはま}で{約|やく}900mの電線をはって{実験|じっけん}した。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_7.html",
+      "title": "ペリー提督が献上したエンボッシング・モールス電信機",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "ペリーは、電線や電池など装置一式を持参し、横浜の応接所から8町（約900ｍ）の間に電線を架し、同機を使って通信実験を行いました"
+    }
+  },
+  {
+    "id": "post-034",
+    "genre": "post",
+    "text": "日本の{電信|でんしん}は1869年、東京と{横浜|よこはま}の間で始まった。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/breguet.html",
+      "title": "ブレゲ指字電信機",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "明治2(1869)年に、東京築地の運上所と横浜裁判所の間で公衆通信業務が開始されたのが、我が国の電信事業の始まりでした"
+    }
+  },
+  {
+    "id": "post-035",
+    "genre": "post",
+    "text": "日本{最初|さいしょ}の{電信機|でんしんき}は、{針|はり}が文字をさす{仕組|しく}み。{針|はり}から目がはなせないので、モールス{式|しき}に{変|か}わった。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/breguet.html",
+      "title": "ブレゲ指字電信機",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "受信側では針から目が離せないという難点がありました。そのため、明治5(1872)年にはモールス方式の電信機に取って換わられてしまいました"
+    }
+  },
+  {
+    "id": "post-036",
+    "genre": "post",
+    "text": "{初|はじ}めのころの{電話機|でんわき}にはダイヤルがなかった。{受話器|じゅわき}を上げると、つないでくれる人「{交換手|こうかんしゅ}」につながった。",
+    "source": {
+      "url": "https://business.ntt-east.co.jp/content/denwa/tel_column/01.html",
+      "title": "電話サービスが開始されてからの歴史・その技術とは",
+      "publisher": "NTT東日本",
+      "checked": "2026-12-03",
+      "quote": "受話器を上げるだけで交換手につながる仕組みだったため、初期の電話機にはダイヤルがありませんでした"
+    }
+  },
+  {
+    "id": "post-037",
+    "genre": "post",
+    "text": "{明治|めいじ}の電話は音をひろいすぎるので、口から3〜6cmはなして話すよう注意されていた。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/delvillewalltelephone.html",
+      "title": "デルビル磁石式壁掛電話機",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "逆に周囲の騒音まで拾ってしまうほどでした。その為、通話の際は送話口から三~六センチメートルほど離れて通話をするようにという注意事項がありました"
+    }
+  },
+  {
+    "id": "post-038",
+    "genre": "post",
+    "text": "ダイヤルで{相手|あいて}につながる電話は、1926年1月20日に東京の{京橋|きょうばし}局から始まった。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/post_31.html",
+      "title": "２号自動式卓上電話機（ダイヤル式第１号）",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "一九二六（大正十五）年一月二十日午前零時から東京京橋局で、同二十五日には本所局でＡ形交換機による自動交換が"
+    }
+  },
+  {
+    "id": "post-039",
+    "genre": "post",
+    "text": "世界で{初|はじ}めて{実用化|じつようか}された{無線|むせん}電話は、日本の「TYK{式|しき}」。TYKは作った3人の名前の頭文字。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/tykwirelesstelephone.html",
+      "title": "TYK式無線電話機",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "世界で初めて実用化された無線電話機がTYK式無線電話機です。TYKとは開発者である逓信省電機試験所三人の頭文字です"
+    }
+  },
+  {
+    "id": "post-040",
+    "genre": "post",
+    "text": "ファクシミリ（ファクス）は、電話よりも古い{起源|きげん}をもつ{発明|はつめい}。",
+    "source": {
+      "url": "https://www.postalmuseum.jp/column/collection/syashindensou.html",
+      "title": "ＮＥ式写真電送装置",
+      "publisher": "郵政博物館",
+      "checked": "2026-12-03",
+      "quote": "実際は電信に次ぐ発明で電話より古い起源を持っています"
+    }
+  },
+  {
+    "id": "post-041",
+    "genre": "post",
+    "text": "{固定|こてい}電話の{市外局番|しがいきょくばん}は、1けた目の数字が北から南へ行くほど大きくなる。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/q_and_a.html",
+      "title": "電気通信番号制度｜電話番号に関するQ&A",
+      "publisher": "総務省",
+      "checked": "2026-12-03",
+      "quote": "市外局番の1桁目は、北から南へいくにつれて数字が大きくなっていきます"
+    }
+  },
+  {
+    "id": "post-042",
+    "genre": "post",
+    "text": "{市外局番|しがいきょくばん}は東京が「3」、{大阪|おおさか}が「6」。{伊豆大島|いずおおしま}は「4992」と4けたもある（2021年）。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/q_and_a.html",
+      "title": "電気通信番号制度｜電話番号に関するQ&A",
+      "publisher": "総務省",
+      "checked": "2026-12-03",
+      "quote": "東京－3、大阪－6 △△ ××× 横浜―45、京都―75、神戸―78 △△△ ×× 旭川―166、松本―263、栃木―282、鳥取－857、宮崎―985 △△△△ × 伊豆大島－4992 （令和3年10月1日現在）"
+    }
+  },
+  {
+    "id": "post-043",
+    "genre": "post",
+    "text": "「0120」の電話番号にかけると、電話代は電話を受けた{側|がわ}がはらう。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/q_and_a.html",
+      "title": "電気通信番号制度｜電話番号に関するQ&A",
+      "publisher": "総務省",
+      "checked": "2026-12-03",
+      "quote": "「0120」「0800」から始まる番号に電話すればその通話料は着信者（電話を受ける人）が支払うこととなります"
+    }
+  },
+  {
+    "id": "post-044",
+    "genre": "post",
+    "text": "日本の国番号は「81」。外国から日本に電話するときに使う。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/q_and_a.html",
+      "title": "電気通信番号制度｜電話番号に関するQ&A",
+      "publisher": "総務省",
+      "checked": "2026-12-03",
+      "quote": "国際プレフィックス、日本の国番号「81」、そして日本国内の電話番号を続けてダイヤルします"
+    }
+  },
+  {
+    "id": "post-045",
+    "genre": "post",
+    "text": "{緊急|きんきゅう}の電話は110番（{警察|けいさつ}）と119番（{消防|しょうぼう}）のほかに、海の118番もある。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/q_and_a.html",
+      "title": "電気通信番号制度｜電話番号に関するQ&A",
+      "publisher": "総務省",
+      "checked": "2026-12-03",
+      "quote": "警察機関への通報（110）、海上保安機関への通報（118）、消防機関への通報（119）"
+    }
+  },
+  {
+    "id": "post-046",
+    "genre": "post",
+    "text": "電話の117番は{時報|じほう}、115番は{電報|でんぽう}の{受付|うけつけ}の番号。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/q_and_a.html",
+      "title": "電気通信番号制度｜電話番号に関するQ&A",
+      "publisher": "総務省",
+      "checked": "2026-12-03",
+      "quote": "115：電報受付 117：時報"
+    }
+  },
+  {
+    "id": "post-047",
+    "genre": "post",
+    "text": "電話で{天気予報|てんきよほう}が聞ける177番は、2025年3月31日でサービスを{終|お}えた。",
+    "source": {
+      "url": "https://www.ntt-east.co.jp/helloinfo/pdf/2024167.pdf",
+      "title": "提供を終了するサービスについて",
+      "publisher": "NTT東日本",
+      "checked": "2026-12-03",
+      "quote": "天気予報（177） 2025年3月31日"
+    }
+  },
+  {
+    "id": "post-048",
+    "genre": "post",
+    "text": "{携帯|けいたい}電話の番号は「070」「080」「090」で始まる11けた。",
+    "source": {
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/q_and_a.html",
+      "title": "電気通信番号制度｜電話番号に関するQ&A",
+      "publisher": "総務省",
+      "checked": "2026-12-03",
+      "quote": "携帯電話とPHSは「070」、「080」又は「090」から始まる11桁の番号です"
+    }
+  },
+  {
+    "id": "post-049",
+    "genre": "post",
+    "text": "日本と外国の{通信|つうしん}の{約|やく}99%は、海の{底|そこ}のケーブルを通っている（2023年の白書）。",
+    "source": {
+      "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd132130.html",
+      "title": "令和5年版 情報通信白書 データセンター、海底ケーブルの機能及び安全対策の強化",
+      "publisher": "総務省",
+      "checked": "2026-12-03",
+      "quote": "我が国は、国際通信の約99％を海底ケーブルに依存しており"
+    }
+  },
+  {
+    "id": "post-050",
+    "genre": "post",
+    "text": "{電波|でんぱ}時計は、{福島|ふくしま}と九州の山から出る「時こくの{電波|でんぱ}」を受けて時間を合わせている。",
+    "source": {
+      "url": "https://www.nict.go.jp/sts/jjy.html",
+      "title": "JJY - 標準電波",
+      "publisher": "情報通信研究機構（NICT）",
+      "checked": "2026-12-03",
+      "quote": "福島長波局（おおたかどや山:40 kHz） 九州長波局（はがね山:60 kHz） 過去の運用情報 現在の送信状況 標準電波には、タイムコード化された時刻情報が含まれており、標準電波を受信し時刻を自動修正する機能を持った電波時計等に利用されています"
+    }
+  }
+]
