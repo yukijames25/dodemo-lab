@@ -436,6 +436,7 @@ async function pull() {
   lever.disabled = false;
   busy = false;
   if (card.getBoundingClientRect().top > window.innerHeight * 0.6) {
+    skipStop();
     card.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" });
   }
 }
@@ -463,7 +464,37 @@ function placeMachine() {
   const center = Math.round((window.innerHeight - m.offsetHeight) / 2);
   const top = Math.max(8, Math.min(center, Math.round(hold)));
   document.documentElement.style.setProperty("--machine-top", `${top}px`);
+  stopY = Math.max(0, Math.round(hold - top)); // ここまでスクロールすると、マシンが止まる位置に来る
 }
+
+// ---- 研究マシンのところで、スクロールを一回とめる
+// 下にスクロールしてマシンが止まる位置をこえたら、その位置にもどして、しばらく（指やホイールが落ち着くまで）
+// スクロールを受けつけない。もう一回スクロールすれば、その先へ進める。上へもどると、また止まるようになる。
+let stopY = 0, lastY = 0, armed = true, lockedUntil = 0, lastInput = 0;
+const LOCK_MIN = 450, LOCK_QUIET = 250, LOCK_MAX = 1500;
+const blockInput = (e) => { if (document.documentElement.classList.contains("scroll-stop")) { lastInput = performance.now(); e.preventDefault(); } };
+function stopScroll() {
+  const html = document.documentElement;
+  const start = performance.now();
+  armed = false;
+  lastInput = start;
+  html.classList.add("scroll-stop"); // overflow:hidden で、スマホの慣性スクロールも止める
+  window.scrollTo(0, stopY);
+  const release = () => {
+    const now = performance.now();
+    if (now - start < LOCK_MIN || (now - lastInput < LOCK_QUIET && now - start < LOCK_MAX)) { setTimeout(release, 60); return; }
+    html.classList.remove("scroll-stop");
+  };
+  setTimeout(release, LOCK_MIN);
+}
+function onScroll() {
+  const y = window.scrollY;
+  if (y < stopY - 40) armed = true; // 上へもどったら、また止まるように
+  if (armed && !reduceMotion() && performance.now() > lockedUntil && lastY < stopY && y >= stopY) stopScroll();
+  lastY = y;
+}
+/** ボタンでスクロールするとき（報告書へ移動など）は止めない */
+function skipStop(ms = 1500) { armed = false; lockedUntil = performance.now() + ms; }
 
 async function init() {
   $("motion-toggle").addEventListener("click", toggleMotion);
@@ -472,6 +503,10 @@ async function init() {
   $("lever").addEventListener("click", pull);
   placeMachine();
   window.addEventListener("resize", placeMachine);
+  lastY = window.scrollY;
+  if (lastY > stopY) armed = false; // とちゅうから開いたときは止めない
+  window.addEventListener("scroll", onScroll, { passive: true });
+  for (const ev of ["wheel", "touchmove"]) window.addEventListener(ev, blockInput, { passive: false });
   $("again").addEventListener("click", () => { window.scrollTo({ top: 0, behavior: reduceMotion() ? "auto" : "smooth" }); pull(); });
   $("share").addEventListener("click", share);
   for (let i = 0; i < 3; i++) fillReel($(`reel${i}`), randomIcons(1));
