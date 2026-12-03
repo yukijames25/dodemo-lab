@@ -66,8 +66,24 @@ const CONCLUSIONS = [
   "それが​どうした。",
   "ちょっと​得した​気がする。​気のせいである。",
 ];
-export function conclusion(key) {
-  return CONCLUSIONS[Number(reportNo(key + "考察")) % CONCLUSIONS.length];
+// SR・SSR は「役に立つ」側なので、「役に立たない」系の考察を出さない
+const CONCLUSIONS_BY_RARITY = {
+  SR: [
+    "テストに​出るかもしれない。",
+    "ちょっと​かしこくなった​気がする。",
+    "しくみが​わかると、​世界が​ちょっと​おもしろい。",
+    "{授業|じゅぎょう}で​思い出したら​勝ち。",
+  ],
+  SSR: [
+    "めずらしく​役に立つ。​研究所としては​{想定外|そうていがい}である。",
+    "これは​本当に​使える。​どうでもよくない。",
+    "おぼえておくと、​いつか​助かる。",
+    "家の人にも​教えてあげよう。",
+  ],
+};
+export function conclusion(key, rarity = "N") {
+  const list = CONCLUSIONS_BY_RARITY[rarity] ?? CONCLUSIONS;
+  return list[Number(reportNo(key + "考察")) % list.length];
 }
 
 /** 手書き雑学1つぶんの静的ページの場所（サイトのルートからの相対パス） */

@@ -27,3 +27,12 @@ test("レア度の確率は合計100%で、u の位置どおりに決まる", ()
   assert.equal(drawRarity(0.975), "SSR");
   assert.equal(drawRarity(0.99999), "SSR");
 });
+
+test("考察：SR・SSR には「役に立たない」系の一言を出さない", async () => {
+  const { conclusion } = await import("../../docs/js/shared.js");
+  const useless = /役に立たない|1ミリも|テストには​出ない|わすれている|それが​どうした|気のせい/;
+  for (let i = 0; i < 300; i++) {
+    for (const r of ["SR", "SSR"]) assert.doesNotMatch(conclusion(`x-${i}`, r), useless);
+  }
+  assert.equal(conclusion("x-1"), conclusion("x-1", "N"));
+});
