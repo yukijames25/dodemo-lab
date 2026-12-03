@@ -1,0 +1,542 @@
+[
+  {
+    "id": "sports-001",
+    "genre": "sports",
+    "text": "{相撲|すもう}の決まり手は82{手|て}。ほかに、{技|わざ}ではない「{勝負|しょうぶ}{結果|けっか}」も5つある。",
+    "source": {
+      "url": "https://www.sumo.or.jp/Kimarite/show/",
+      "title": "決まり手八十二手",
+      "publisher": "公益財団法人日本相撲協会",
+      "checked": "2026-12-03",
+      "quote": "現在は全部で八十二手と決められていますが、他にも非技という 五の勝負結果があります"
+    }
+  },
+  {
+    "id": "sports-002",
+    "genre": "sports",
+    "text": "{力士|りきし}になる{検査|けんさ}の{基準|きじゅん}は、{身長|しんちょう}167cm{以上|いじょう}、{体重|たいじゅう}67kg{以上|いじょう}（2024年9月の時点）。",
+    "source": {
+      "url": "https://www.sumo.or.jp/IrohaKnowledge/nyumon/",
+      "title": "力士になるには",
+      "publisher": "公益財団法人日本相撲協会",
+      "checked": "2026-12-03",
+      "quote": "＊身長・体重の基準（令和6年9月26日現在） ・身長167センチ以上 ・体重67キロ以上"
+    }
+  },
+  {
+    "id": "sports-003",
+    "genre": "sports",
+    "text": "プロ{野球|やきゅう}のボールの{縫|ぬ}い目の数は108と決まっている。",
+    "source": {
+      "url": "https://npb.jp/npb/20150203release.html",
+      "title": "統一試合球に関する規則改正について",
+      "publisher": "一般社団法人日本野球機構",
+      "checked": "2026-12-03",
+      "quote": "またその縫い目の数は108とする"
+    }
+  },
+  {
+    "id": "sports-004",
+    "genre": "sports",
+    "text": "プロ野球のボールの重さは141.7〜148.8gと決まっている。",
+    "source": {
+      "url": "https://npb.jp/npb/20150203release.html",
+      "title": "統一試合球に関する規則改正について",
+      "publisher": "一般社団法人日本野球機構",
+      "checked": "2026-12-03",
+      "quote": "ボールの重量は、5オンス（141.7g）～5オンス1/4（148.8g）の範囲内とする"
+    }
+  },
+  {
+    "id": "sports-005",
+    "genre": "sports",
+    "text": "サッカーボールは、まわりの長さ68〜70cm、重さは{試合|しあい}の{始|はじ}めに410〜450g。",
+    "source": {
+      "url": "https://www.theifab.com/laws/chapter/22/section/32",
+      "title": "Law 2 - The Ball",
+      "publisher": "The IFAB",
+      "checked": "2026-12-03",
+      "quote": "of a circumference of between 68 cm (27 ins) and 70 cm (28 ins) between 410 g (14 oz) and 450 g (16 oz) in weight at the start of the match"
+    }
+  },
+  {
+    "id": "sports-006",
+    "genre": "sports",
+    "text": "サッカーのゴールは、{幅|はば}7.32m、高さ2.44m。ヤードとフィートで{測|はか}ると8ヤードと8フィート。",
+    "source": {
+      "url": "https://www.theifab.com/laws/latest/the-field-of-play",
+      "title": "Law 1 - The Field of Play",
+      "publisher": "The IFAB",
+      "checked": "2026-12-03",
+      "quote": "The distance between the inside of the posts is 7.32 m (8 yds) and the distance from the lower edge of the crossbar to the ground is 2.44 m (8 ft)"
+    }
+  },
+  {
+    "id": "sports-007",
+    "genre": "sports",
+    "text": "サッカーでは、どちらかのチームが7人より少ないと、{試合|しあい}を始めることも{続|つづ}けることもできない。",
+    "source": {
+      "url": "https://www.theifab.com/laws/latest/the-players",
+      "title": "Law 3 - The Players",
+      "publisher": "The IFAB",
+      "checked": "2026-12-03",
+      "quote": "A match may not start or continue if either team has fewer than seven players"
+    }
+  },
+  {
+    "id": "sports-008",
+    "genre": "sports",
+    "text": "バドミントンのシャトルには、羽根が16{枚|まい}ついている。",
+    "source": {
+      "url": "https://www.badminton.or.jp/asset/pdf/corporate/concerned/referee/baj_rulebook_2026_rules.pdf",
+      "title": "競技規則（2026年度版ルールブック）",
+      "publisher": "公益財団法人日本バドミントン協会",
+      "checked": "2026-12-03",
+      "quote": "シャトルは16枚の羽根を台に取り付けたものとする"
+    }
+  },
+  {
+    "id": "sports-009",
+    "genre": "sports",
+    "text": "バドミントンのシャトルの重さは、たった4.74〜5.50g。",
+    "source": {
+      "url": "https://www.badminton.or.jp/asset/pdf/corporate/concerned/referee/baj_rulebook_2026_rules.pdf",
+      "title": "競技規則（2026年度版ルールブック）",
+      "publisher": "公益財団法人日本バドミントン協会",
+      "checked": "2026-12-03",
+      "quote": "シャトルの重さは、4.74gから5.50gとする"
+    }
+  },
+  {
+    "id": "sports-010",
+    "genre": "sports",
+    "text": "バドミントンのネットは、まん中が1.524m、ダブルスのはしが1.550m。まん中が少しひくい。",
+    "source": {
+      "url": "https://www.badminton.or.jp/asset/pdf/corporate/concerned/referee/baj_rulebook_2026_rules.pdf",
+      "title": "競技規則（2026年度版ルールブック）",
+      "publisher": "公益財団法人日本バドミントン協会",
+      "checked": "2026-12-03",
+      "quote": "コート面からのネットの高さは、中央で1.524m、ダブルスのサイド ライン上では1.550mとする"
+    }
+  },
+  {
+    "id": "sports-011",
+    "genre": "sports",
+    "text": "大人の{試合|しあい}で使うテニスボールの重さは、56.0〜59.4g。",
+    "source": {
+      "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+      "title": "2026 Rules of Tennis",
+      "publisher": "International Tennis Federation",
+      "checked": "2026-12-03",
+      "quote": "MASS (WEIGHT) 56.0-59.4 grams 56.0-59.4 grams 56.0-59.4 grams 56.0-59.4 grams"
+    }
+  },
+  {
+    "id": "sports-012",
+    "genre": "sports",
+    "text": "テニスのネットの高さは、まん中で3フィート（0.914m）。",
+    "source": {
+      "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+      "title": "2026 Rules of Tennis",
+      "publisher": "International Tennis Federation",
+      "checked": "2026-12-03",
+      "quote": "The height of the net shall be 3 feet (0.914 m) at the centre"
+    }
+  },
+  {
+    "id": "sports-013",
+    "genre": "sports",
+    "text": "バスケットボールでは、ボールを{持|も}ったチームは24{秒|びょう}{以内|いない}にシュートしなければならない。",
+    "source": {
+      "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-v1-0.pdf",
+      "title": "Official Basketball Rules 2026",
+      "publisher": "FIBA",
+      "checked": "2026-12-03",
+      "quote": "that team must attempt a shot for a goal within 24 seconds"
+    }
+  },
+  {
+    "id": "sports-014",
+    "genre": "sports",
+    "text": "バレーボールのネットの高さは、{男子|だんし}2.43m、{女子|じょし}2.24m。",
+    "source": {
+      "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+      "title": "Official Volleyball Rules 2025-2028",
+      "publisher": "FIVB",
+      "checked": "2026-12-03",
+      "quote": "a net whose top is set at the 1.3.3, 2.1.2 height of 2.43 m for men and 2.24 m for women"
+    }
+  },
+  {
+    "id": "sports-015",
+    "genre": "sports",
+    "text": "バレーボールは3回でボールを返すが、ブロックでさわった分は、その3回に数えない。",
+    "source": {
+      "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+      "title": "Official Volleyball Rules 2025-2028",
+      "publisher": "FIVB",
+      "checked": "2026-12-03",
+      "quote": "after a 9.1, 14.4.2 block contact, a team is entitled to three hits to return the ball"
+    }
+  },
+  {
+    "id": "sports-016",
+    "genre": "sports",
+    "text": "バレーボールのボールは、まわりの長さ65〜67cm、重さ260〜280g。",
+    "source": {
+      "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+      "title": "Official Volleyball Rules 2025-2028",
+      "publisher": "FIVB",
+      "checked": "2026-12-03",
+      "quote": "Its circumference is 65-67 cm and its weight is 260-280 g"
+    }
+  },
+  {
+    "id": "sports-017",
+    "genre": "sports",
+    "text": "カーリングのストーンは、取っ手もふくめて17.24kg〜19.96kg。",
+    "source": {
+      "url": "https://worldcurling.org/wp-content/uploads/2026/10/Rules-of-Curling-2026.pdf",
+      "title": "The Rules of Curling 2026",
+      "publisher": "World Curling",
+      "checked": "2026-12-03",
+      "quote": "a weight, including handle and bolt, no greater than 19.96 kg (44 lbs.) and no less than 17.24 kg (38 lbs.)"
+    }
+  },
+  {
+    "id": "sports-018",
+    "genre": "sports",
+    "text": "ラグビーボールは、4{枚|まい}のパネルをつないだだ円形。重さは410〜460g。",
+    "source": {
+      "url": "https://passport.world.rugby/laws-of-the-game/laws-by-number/2-ball/",
+      "title": "Law 2 - Ball",
+      "publisher": "World Rugby",
+      "checked": "2026-12-03",
+      "quote": "The ball is oval and made of four panels. 2.2 It has dimensions as shown here: 2.3 It weighs 410-460 grams."
+    }
+  },
+  {
+    "id": "sports-019",
+    "genre": "sports",
+    "text": "{卓球|たっきゅう}で1ゲームが10分たっても終わらないと、レシーブを13回返した{側|がわ}に1点が入るルールになることがある。",
+    "source": {
+      "url": "https://www.jtta.or.jp/rule",
+      "title": "卓球の基本的なルール",
+      "publisher": "公益財団法人日本卓球協会",
+      "checked": "2026-12-03",
+      "quote": "各ゲーム開始後、10分経ってもそのゲームが終了しない場合、「促進ル ール」が適用される（両者のスコアの合計が18以上の時は適用されない）。 促進ルールでは、レシーバー（サービスを受ける選手）が13回返球すると、レシーバーのポイントとなる"
+    }
+  },
+  {
+    "id": "sports-020",
+    "genre": "sports",
+    "text": "{卓球|たっきゅう}のタイムアウトは、{両手|りょうて}で「T」の字をつくってお{願|ねが}いする。",
+    "source": {
+      "url": "https://www.jtta.or.jp/rule",
+      "title": "卓球の基本的なルール",
+      "publisher": "公益財団法人日本卓球協会",
+      "checked": "2026-12-03",
+      "quote": "タイムアウトの要求は、 両手で「T」の字を 示して行う"
+    }
+  },
+  {
+    "id": "sports-021",
+    "genre": "sports",
+    "text": "{卓球|たっきゅう}で、ボールが台のふち（エッジ）に当たるとセーフ。台の{側面|そくめん}に当たるとミス。",
+    "source": {
+      "url": "https://www.jtta.or.jp/rule",
+      "title": "卓球の基本的なルール",
+      "publisher": "公益財団法人日本卓球協会",
+      "checked": "2026-12-03",
+      "quote": "打ったボールが台の角、ふち（エッジ）に当たった場合を「エッジボール」と言い、正しいリターンとなる。 ただし、ボールがサイド（側面）に当たった場合はミス（失点）"
+    }
+  },
+  {
+    "id": "sports-022",
+    "genre": "sports",
+    "text": "ラージボール{卓球|たっきゅう}のボールは、{直径|ちょっけい}44mmで重さ2.2〜2.4gのオレンジ色。",
+    "source": {
+      "url": "https://jtta.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2025/11/07155119/large_rule_2025.11.1_hp1107.pdf",
+      "title": "ラージボール卓球ルール（2025年11月1日改定）",
+      "publisher": "公益財団法人日本卓球協会",
+      "checked": "2026-12-03",
+      "quote": "ボールは、プラスチック製とし直径 44mm の球体で、重さ 2.2～2.4ｇのオレンジ色で無光沢のものとす る"
+    }
+  },
+  {
+    "id": "sports-023",
+    "genre": "sports",
+    "text": "{一般|いっぱん}男子の{砲丸|ほうがん}投げの玉は7.26kg。中学生の男子は5kg。",
+    "source": {
+      "url": "https://www.jaaf.or.jp/pdf/about/rule/2025/all.pdf",
+      "title": "陸上競技ルールブック2025年度版",
+      "publisher": "公益財団法人日本陸上競技連盟",
+      "checked": "2026-12-03",
+      "quote": "砲丸 一般 高校・U20 中学・U18 一般・高校・U20 U18 中学 競技会で許可され 7.260㎏ 6.000㎏ 5.000㎏"
+    }
+  },
+  {
+    "id": "sports-024",
+    "genre": "sports",
+    "text": "{一般|いっぱん}男子のやり投げのやりは、重さ800gで長さ2.6〜2.7m。",
+    "source": {
+      "url": "https://www.jaaf.or.jp/pdf/about/rule/2025/all.pdf",
+      "title": "陸上競技ルールブック2025年度版",
+      "publisher": "公益財団法人日本陸上競技連盟",
+      "checked": "2026-12-03",
+      "quote": "記録が公認される最小重量 800g 700g 600g 500g 記録が公認される最小重量 700g （グリップの紐を含む） （グリップの紐を含む） 全長 2m600 〜 2m700"
+    }
+  },
+  {
+    "id": "sports-025",
+    "genre": "sports",
+    "text": "1908年のロンドン{大会|たいかい}で、マラソンのスタートは、王室の子ども{部屋|べや}から見えるように{後|うし}ろへずらされた。",
+    "source": {
+      "url": "https://worldathletics.org/disciplines/road-running/marathon",
+      "title": "Marathon",
+      "publisher": "World Athletics",
+      "checked": "2026-12-03",
+      "quote": "1908 Olympic Games in London, and increased another 385 yards when the starting line was pulled back so it could be seen by the children in the Royal Nursery at Windsor"
+    }
+  },
+  {
+    "id": "sports-026",
+    "genre": "sports",
+    "text": "マラソンの42.195kmが{正式|せいしき}な長さに決まったのは1921年。",
+    "source": {
+      "url": "https://worldathletics.org/disciplines/road-running/marathon",
+      "title": "Marathon",
+      "publisher": "World Athletics",
+      "checked": "2026-12-03",
+      "quote": "This distance was standardised at 26 miles 385 yards (42.195km) in 1921"
+    }
+  },
+  {
+    "id": "sports-027",
+    "genre": "sports",
+    "text": "{古代|こだい}オリンピックのもとの{種目|しゅもく}は、192mを走る「スタード」という{競走|きょうそう}。",
+    "source": {
+      "url": "https://worldathletics.org/disciplines/sprints/100-metres",
+      "title": "100 Metres",
+      "publisher": "World Athletics",
+      "checked": "2026-12-03",
+      "quote": "The original event in the Ancient Olympics was the stade, a 192m race"
+    }
+  },
+  {
+    "id": "sports-028",
+    "genre": "sports",
+    "text": "3000m{障害|しょうがい}のハードルは{固定|こてい}されていて、上に足をのせてこえてもいい。",
+    "source": {
+      "url": "https://worldathletics.org/disciplines/middlelong/3000-metres-steeplechase",
+      "title": "3000 Metres Steeplechase",
+      "publisher": "World Athletics",
+      "checked": "2026-12-03",
+      "quote": "fixed in place, athletes can step on them"
+    }
+  },
+  {
+    "id": "sports-029",
+    "genre": "sports",
+    "text": "{柔道|じゅうどう}の{技|わざ}は、{投技|なげわざ}68本と{固技|かためわざ}32本で、ちょうど100本。",
+    "source": {
+      "url": "https://www.judo.or.jp/what-is-judo/judo-waza/",
+      "title": "柔道の技数",
+      "publisher": "公益財団法人全日本柔道連盟",
+      "checked": "2026-12-03",
+      "quote": "柔道の技の種類は投技が68本、固技が32本あり、併せて100本になります"
+    }
+  },
+  {
+    "id": "sports-030",
+    "genre": "sports",
+    "text": "{柔道|じゅうどう}は、1882年に{嘉納治五郎|かのうじごろう}がつくった。",
+    "source": {
+      "url": "https://www.judo.or.jp/what-is-judo/judo-history/",
+      "title": "柔道の始まり",
+      "publisher": "公益財団法人全日本柔道連盟",
+      "checked": "2026-12-03",
+      "quote": "1882年に嘉納治五郎師範によって創設されました"
+    }
+  },
+  {
+    "id": "sports-031",
+    "genre": "sports",
+    "text": "{柔道|じゅうどう}がオリンピックに{初|はじ}めて入ったのは1964年の東京大会。そのときは男子だけの4{階級|かいきゅう}。",
+    "source": {
+      "url": "https://www.judo.or.jp/what-is-judo/judo-tournament/",
+      "title": "柔道の大会について",
+      "publisher": "公益財団法人全日本柔道連盟",
+      "checked": "2026-12-03",
+      "quote": "柔道は、1964年に開催された東京オリンピックで初めて採用されました。 当時は、男子のみで4階級にて行われました"
+    }
+  },
+  {
+    "id": "sports-032",
+    "genre": "sports",
+    "text": "{柔道|じゅうどう}の{国際|こくさい}大会で{着|き}る{柔道衣|じゅうどうぎ}の色は、「白」と「青」の2つ。",
+    "source": {
+      "url": "https://www.judo.or.jp/what-is-judo/buy-uniform-belt/",
+      "title": "柔道衣・帯について",
+      "publisher": "公益財団法人全日本柔道連盟",
+      "checked": "2026-12-03",
+      "quote": "現在、国際柔道連盟の大会で使用されている上衣と下穿きの色は「白」と「青」があります"
+    }
+  },
+  {
+    "id": "sports-033",
+    "genre": "sports",
+    "text": "五{輪|りん}の5色に白をたすと、世界のほとんどの国の{旗|はた}がかける。それでこの色にしたと、クーベルタンが書きのこしている。",
+    "source": {
+      "url": "https://www.joc.or.jp/olympism/principles/symbol/",
+      "title": "オリンピック・シンボル",
+      "publisher": "公益財団法人日本オリンピック委員会",
+      "checked": "2026-12-03",
+      "quote": "青、黄、黒、緑、赤の色は、地色の白を加えると、世界の国旗のほとんどを描くことができるという理由で選んだ、と、クーベルタン自身が書き残しています"
+    }
+  },
+  {
+    "id": "sports-034",
+    "genre": "sports",
+    "text": "オリンピックの5つの{輪|わ}は、上の{段|だん}が{左|ひだり}から青・黒・赤、下の{段|だん}が黄・緑。",
+    "source": {
+      "url": "https://www.joc.or.jp/olympism/principles/symbol/",
+      "title": "オリンピック・シンボル",
+      "publisher": "公益財団法人日本オリンピック委員会",
+      "checked": "2026-12-03",
+      "quote": "左から順に上段に青、黒、赤の輪を、下段には黄、緑の輪を配置する"
+    }
+  },
+  {
+    "id": "sports-035",
+    "genre": "sports",
+    "text": "オリンピックのモットー「より速く、より高く、より強く」に「-{共|とも}に」がついたのは2021年。",
+    "source": {
+      "url": "https://www.joc.or.jp/olympism/principles/motto/",
+      "title": "オリンピックのモットー",
+      "publisher": "公益財団法人日本オリンピック委員会",
+      "checked": "2026-12-03",
+      "quote": "最後の言葉の「-共に」は2021年の IOC総会で加えられました"
+    }
+  },
+  {
+    "id": "sports-036",
+    "genre": "sports",
+    "text": "日本人で{初|はじ}めてIOC{委員|いいん}になったのは、{嘉納治五郎|かのうじごろう}。1909年のこと。",
+    "source": {
+      "url": "https://www.joc.or.jp/olympism/history/kano/",
+      "title": "オリンピックムーブメントと嘉納治五郎",
+      "publisher": "公益財団法人日本オリンピック委員会",
+      "checked": "2026-12-03",
+      "quote": "嘉納治五郎（1860〜1938年）が、1909年に国際オリンピック委員会（IOC）委員に日本人として初めて就任してから"
+    }
+  },
+  {
+    "id": "sports-037",
+    "genre": "sports",
+    "text": "6月23日は「オリンピックデー」。1894年のこの日に、IOCをつくることが決まった。",
+    "source": {
+      "url": "https://www.joc.or.jp/olympism/history/coubertin/",
+      "title": "クーベルタンとオリンピズム",
+      "publisher": "公益財団法人日本オリンピック委員会",
+      "checked": "2026-12-03",
+      "quote": "1894年6月23日、パリでスポーツ競技者連合の会議が開催されました。その席上で、古代オリンピックにならった近代オリンピックの開催と、そのための国際オリンピック委員会（IOC）の設立が決定されたのです。 これを記念して、後にIOCはこの日を「オリンピックデー」として推奨しました"
+    }
+  },
+  {
+    "id": "sports-038",
+    "genre": "sports",
+    "text": "第1回の{冬|ふゆ}のオリンピックは、1924年にフランスのシャモニーで{開|ひら}かれた。",
+    "source": {
+      "url": "https://www.joc.or.jp/olympism/charter/pdf/olympiccharter2024.pdf",
+      "title": "オリンピック憲章（2024年版・英和対訳）",
+      "publisher": "公益財団法人日本オリンピック委員会",
+      "checked": "2026-12-03",
+      "quote": "The first Olympic Winter Games were celebrated in Chamonix, France, in 1924"
+    }
+  },
+  {
+    "id": "sports-039",
+    "genre": "sports",
+    "text": "冬のオリンピックに入れるのは、雪の上か氷の上でする{競技|きょうぎ}だけ。",
+    "source": {
+      "url": "https://www.joc.or.jp/olympism/charter/pdf/olympiccharter2024.pdf",
+      "title": "オリンピック憲章（2024年版・英和対訳）",
+      "publisher": "公益財団法人日本オリンピック委員会",
+      "checked": "2026-12-03",
+      "quote": "Only those sports which are practised on snow or ice are considered as"
+    }
+  },
+  {
+    "id": "sports-040",
+    "genre": "sports",
+    "text": "パラリンピックのマーク「スリーアギトス」の「アギト」は、ラテン{語|ご}で「{私|わたし}は動く」。",
+    "source": {
+      "url": "https://www.parasports.or.jp/paralympic/what/index.html",
+      "title": "パラリンピックとは",
+      "publisher": "公益財団法人日本パラスポーツ協会",
+      "checked": "2026-12-03",
+      "quote": "「アギト」とは、ラテン語で「私は動く」という意味で"
+    }
+  },
+  {
+    "id": "sports-041",
+    "genre": "sports",
+    "text": "パラリンピックのマークの赤・青・緑は、世界の{国旗|こっき}でいちばん多く使われている色。",
+    "source": {
+      "url": "https://www.parasports.or.jp/paralympic/what/index.html",
+      "title": "パラリンピックとは",
+      "publisher": "公益財団法人日本パラスポーツ協会",
+      "checked": "2026-12-03",
+      "quote": "赤・青・緑の三色は、世界の国旗で最も多く使用されている色ということで選ばれました"
+    }
+  },
+  {
+    "id": "sports-042",
+    "genre": "sports",
+    "text": "東京の国立{競技場|きょうぎじょう}のまわりをかこむ木のひさしには、47{都道府県|とどうふけん}から{集|あつ}めた木が使われている。",
+    "source": {
+      "url": "https://www.rinya.maff.go.jp/j/riyou/kidukai/tokyo2020_kinokuni_kokuritsu.html",
+      "title": "国立競技場における木材利用",
+      "publisher": "林野庁",
+      "checked": "2026-12-03",
+      "quote": "47都道府県から調達した木材を使用し、それらを方位に応じてスタジアム全周に配置しています"
+    }
+  },
+  {
+    "id": "sports-043",
+    "genre": "sports",
+    "text": "スキージャンプの板の長さは、{最大|さいだい}で{身長|しんちょう}の145%まで。体重などの{条件|じょうけん}もある（2025/26年）。",
+    "source": {
+      "url": "https://assets.fis-ski.com/f/252177/x/378627bb31/merged-specifications-for-cc_jp_nc_competiton-equipment_2025_26-marked-up.pdf",
+      "title": "Specifications for Cross-Country, Ski Jumping and Nordic Combined Competition Equipment 2025/26",
+      "publisher": "FIS",
+      "checked": "2026-12-03",
+      "quote": "However, the maximum ski length is 145 % of the total body length of the competitor based on a minimum BMI of 21 for Women and Men"
+    }
+  },
+  {
+    "id": "sports-044",
+    "genre": "sports",
+    "text": "{競泳|きょうえい}のプールの水の{温度|おんど}は、25〜28度と決まっている。",
+    "source": {
+      "url": "https://resources.fina.org/fina/document/2025/11/04/ea5e650d-44a0-4619-a705-c7354a367995/WA-Pool-Certification-Swimming.pdf",
+      "title": "Swimming Pool Certification",
+      "publisher": "World Aquatics",
+      "checked": "2026-12-03",
+      "quote": "THE WATER TEMPERATURE SHALL BE 25º TO 28º CENTIGRADE"
+    }
+  },
+  {
+    "id": "sports-045",
+    "genre": "sports",
+    "text": "50mプールは、タッチ板をつけないとき、{壁|かべ}から{壁|かべ}まで50.020〜50.030mでつくる。",
+    "source": {
+      "url": "https://resources.fina.org/fina/document/2025/11/04/ea5e650d-44a0-4619-a705-c7354a367995/WA-Pool-Certification-Swimming.pdf",
+      "title": "Swimming Pool Certification",
+      "publisher": "World Aquatics",
+      "checked": "2026-12-03",
+      "quote": "Wall to Wall without touch panels: Minimum 50.020m - Maximum 50.030m"
+    }
+  }
+]
