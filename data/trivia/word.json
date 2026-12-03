@@ -382,5 +382,161 @@
       "checked": "2026-12-01",
       "quote": "「16文字以内であること」"
     }
+  },
+  {
+    "id": "word-033",
+    "genre": "word",
+    "text": "{鉛筆|えんぴつ}1本は、しんを全部使いきると{約|やく}50kmも書ける。マラソンより長い。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/pencil/faq/",
+      "title": "鉛筆のよくある質問",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "芯を全部つかいきると約50キロメートルも書けます"
+    }
+  },
+  {
+    "id": "word-034",
+    "genre": "word",
+    "text": "{鉛筆|えんぴつ}に六角形が多いのは、親指・人さし指・中指の3本でおさえるから。3の倍数がにぎりやすい。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/pencil/faq/",
+      "title": "鉛筆のよくある質問",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "必ず3点（親指、人差し指、中指）で押さえるので3の倍数である必要があるからです"
+    }
+  },
+  {
+    "id": "word-035",
+    "genre": "word",
+    "text": "HBの{鉛筆|えんぴつ}のしんは、{黒鉛|こくえん}が{約|やく}70%、{粘土|ねんど}が{約|やく}30%でできている。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/pencil/faq/",
+      "title": "鉛筆のよくある質問",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "HBでは、黒鉛が約70％、粘土が約30％という割合になります"
+    }
+  },
+  {
+    "id": "word-036",
+    "genre": "word",
+    "text": "HとHBのあいだにある{鉛筆|えんぴつ}の「F」は、Firm（ひきしまった）の頭文字。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/pencil/types/",
+      "title": "鉛筆の種類・分類",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "HとHBの間にFがありますが、これはFirm（ひきしまった）の頭文字を使っています"
+    }
+  },
+  {
+    "id": "word-037",
+    "genre": "word",
+    "text": "{直径|ちょっけい}2m・高さ20mのインセンスシダーの木1本から、{鉛筆|えんぴつ}が75万〜80万本とれる。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/pencil/faq/",
+      "title": "鉛筆のよくある質問",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "直径2メートル、高さ20メートルの場合、75万から80万本の鉛筆がとれます"
+    }
+  },
+  {
+    "id": "word-038",
+    "genre": "word",
+    "text": "{鉛筆|えんぴつ}の長さは、JIS（日本の{規格|きかく}）で172mm{以上|いじょう}と決められている。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/pencil/faq/",
+      "title": "鉛筆のよくある質問",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "長さについては172mm以上とJIS規格で決められています"
+    }
+  },
+  {
+    "id": "word-039",
+    "genre": "word",
+    "text": "消しゴムのはじまりは1770年。イギリスの化学者プリーストリーが、ゴムで{鉛筆|えんぴつ}の字が消せると発見した。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/eraser/eraser-history/",
+      "title": "消しゴムの歴史",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "1770年、イギリスの化学者ジョセフ・プリーストリーが天然ゴムで鉛筆の字が消せる事を発見したのが、消しゴムの起源です"
+    }
+  },
+  {
+    "id": "word-040",
+    "genre": "word",
+    "text": "1772年にイギリスで{初|はじ}めて売られた消しゴムは、角{砂糖|ざとう}くらいの大きさだった。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/eraser/eraser-history/",
+      "title": "消しゴムの歴史",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "1772年にはイギリスで初めて角砂糖ぐらいの大きさの消しゴムが売られるようになりました"
+    }
+  },
+  {
+    "id": "word-041",
+    "genre": "word",
+    "text": "プラスチックの消しゴムを世界でいちばん早く売り出したのは、日本のメーカー。1959年のこと。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/eraser/eraser-history/",
+      "title": "消しゴムの歴史",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "日本メーカーは、1959年、世界のどの国よりも早く「プラスチック字消し」を発売しました"
+    }
+  },
+  {
+    "id": "word-042",
+    "genre": "word",
+    "text": "{砂|すな}消しゴムの{砂|すな}は、海の{砂|すな}より少し細かい「{珪砂|けいしゃ}」という、ガラスのような{粉|こな}。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/eraser/eraser-types/",
+      "title": "消しゴムの種類・しくみ",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "海辺の砂よりも少し細かい珪砂（けいしゃ）というガラス状の粉が使われており"
+    }
+  },
+  {
+    "id": "word-043",
+    "genre": "word",
+    "text": "消しゴムつき{鉛筆|えんぴつ}は1858年の発明。そばに{置|お}いた消しゴムを{探|さが}すのがめんどうだったから。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/pencil/types/",
+      "title": "鉛筆の種類・分類",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "1858年にアメリカ人のハイマン・リップマンによって消しゴム付鉛筆が発明されました"
+    }
+  },
+  {
+    "id": "word-044",
+    "genre": "word",
+    "text": "「シャープペンシル」という名前は、{大正|たいしょう}時代の日本の{商品|しょうひん}「エバー・レディー・シャープペンシル」から来ている。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/mechanical-pencil/core-history/",
+      "title": "シャープペンシルの歴史・名称の由来",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "これが私たちが「シャープペンシル」と呼ぶようになった由来です"
+    }
+  },
+  {
+    "id": "word-045",
+    "genre": "word",
+    "text": "{修正液|しゅうせいえき}は1951年、アメリカの銀行の{秘書|ひしょ}が、タイプライターの打ちまちがいを直すために作った。",
+    "source": {
+      "url": "https://www.jwima.org/knowledge/types/eraser/whiteout-history/",
+      "title": "修正液の歴史",
+      "publisher": "日本筆記具工業会",
+      "checked": "2026-12-03",
+      "quote": "1951年、ベティは当時の画家が使っていた美術用の修正液からヒントを得て、タイプ用修正液を開発しました"
+    }
   }
 ]

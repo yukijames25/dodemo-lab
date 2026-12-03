@@ -634,5 +634,185 @@
       "checked": "2026-12-03",
       "quote": "北極は海になっていますが、南極は陸地になっているからです"
     }
+  },
+  {
+    "id": "weather-054",
+    "genre": "weather",
+    "text": "{気象学|きしょうがく}の英語では、空や地面で見られる{現象|げんしょう}を「meteor（メテオ）」とよぶ。",
+    "source": {
+      "url": "https://cloudatlas.wmo.int/en/introduction.html",
+      "title": "International Cloud Atlas: Introduction",
+      "publisher": "WMO",
+      "checked": "2026-12-03",
+      "quote": "In meteorology, a phenomenon observed in the atmosphere or on the surface of the Earth is known as a meteor."
+    }
+  },
+  {
+    "id": "weather-055",
+    "genre": "weather",
+    "text": "すじ雲（{巻雲|けんうん}）の学名「シーラス」は、ラテン語で「かみの毛のふさ」という意味。",
+    "source": {
+      "url": "https://cloudatlas.wmo.int/en/appendix-1-etymology-of-latin-names-of-clouds.html",
+      "title": "Appendix 1 - Etymology of latin names of clouds",
+      "publisher": "WMO",
+      "checked": "2026-12-03",
+      "quote": "Cirrus From the Latin cirrus , which means a lock of hair"
+    }
+  },
+  {
+    "id": "weather-056",
+    "genre": "weather",
+    "text": "レンズ雲の学名「レンティキュラリス」は、ラテン語の「レンズ豆」からきている。",
+    "source": {
+      "url": "https://cloudatlas.wmo.int/en/appendix-1-etymology-of-latin-names-of-clouds.html",
+      "title": "Appendix 1 - Etymology of latin names of clouds",
+      "publisher": "WMO",
+      "checked": "2026-12-03",
+      "quote": "Lenticularis From the Latin lenticularis , derived from lenticula , diminutive of lens meaning a lentil"
+    }
+  },
+  {
+    "id": "weather-057",
+    "genre": "weather",
+    "text": "{滝|たき}がもとでできる雲には「カタラクタゲニトゥス」という名前がある。ラテン語で「{滝|たき}から生まれた」。",
+    "source": {
+      "url": "https://cloudatlas.wmo.int/en/appendix-1-etymology-of-latin-names-of-clouds.html",
+      "title": "Appendix 1 - Etymology of latin names of clouds",
+      "publisher": "WMO",
+      "checked": "2026-12-03",
+      "quote": "Cataractagenitus From the Latin cataracta , meaning waterfall, and genitus , meaning generated or made"
+    }
+  },
+  {
+    "id": "weather-058",
+    "genre": "weather",
+    "text": "2017年、{国際|こくさい}{雲図帳|うんずちょう}に「アスペリタス」など、雲の新しい{特徴|とくちょう}が5つ{加|くわ}わった。",
+    "source": {
+      "url": "https://cloudatlas.wmo.int/en/foreword-to-the-2017-edition.html",
+      "title": "Foreword to the 2017 edition",
+      "publisher": "WMO",
+      "checked": "2026-12-03",
+      "quote": "five new supplementary features (asperitas, cauda, cavum, fluctus and murus)"
+    }
+  },
+  {
+    "id": "weather-059",
+    "genre": "weather",
+    "text": "{夜光雲|やこううん}は、マイナス120度くらいより{冷|つめ}たくないとできない。だから、とても高い空がいちばん{冷|ひ}える夏にだけ出る。",
+    "source": {
+      "url": "https://cloudatlas.wmo.int/en/noctilucent-clouds.html",
+      "title": "Noctilucent clouds (polar mesospheric clouds)",
+      "publisher": "WMO",
+      "checked": "2026-12-03",
+      "quote": "Noctilucent clouds form only during the summer when temperatures in the mesosphere are coldest. Temperatures lower than about −120 °C are required"
+    }
+  },
+  {
+    "id": "weather-060",
+    "genre": "weather",
+    "text": "{気象庁|きしょうちょう}は、天気を15{種類|しゅるい}に分けている。{国際的|こくさいてき}には96{種類|しゅるい}もある。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/tenki.html",
+      "title": "天気とその変化に関する用語",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "気象庁では国内用として、次の15種類に分けているが、国際的には96種類が決められている。"
+    }
+  },
+  {
+    "id": "weather-061",
+    "genre": "weather",
+    "text": "空全体を10として、雲が2〜8なら「晴れ」。雲が1{以下|いか}だと「{快晴|かいせい}」。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/tenki.html",
+      "title": "天気とその変化に関する用語",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "快晴 全雲量が１以下の状態。 備考 予報文には用いない。 晴れ 全雲量が２以上８以下の状態。"
+    }
+  },
+  {
+    "id": "weather-062",
+    "genre": "weather",
+    "text": "天気図で使う天気の記号は21{種類|しゅるい}。{前線|ぜんせん}の記号は4{種類|しゅるい}ある。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a5_51.html",
+      "title": "天気図の記号って何種類あるのですか？",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "天気を表す記号が２１種類、前線を表す記号が４種類あります"
+    }
+  },
+  {
+    "id": "weather-063",
+    "genre": "weather",
+    "text": "{気象庁|きしょうちょう}の天気図は3時間おきに作られる。ただし夜の12時の分はなく、1日7回。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kids/kids/faq/a5_35.html",
+      "title": "気象庁が発表する天気図は、いつ更新されるの？",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "天気図は3時間おきに更新されています。24時以外の1日7回作成されています。"
+    }
+  },
+  {
+    "id": "weather-064",
+    "genre": "weather",
+    "text": "アメダスは1974年に始まった。雨をはかる{観測所|かんそくじょ}は全国に{約|やく}1,300か所、{約|やく}17kmおきにある。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/amedas/kaisetsu.html",
+      "title": "アメダスの概要",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "アメダスは1974年11月1日に運用を開始して、現在、降水量を観測する観測所は全国に 約1,300か所 （約17km間隔）あります。"
+    }
+  },
+  {
+    "id": "weather-065",
+    "genre": "weather",
+    "text": "アメダスは「Automated Meteorological Data Acquisition System」を{略|りゃく}した名前。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/amedas/kaisetsu.html",
+      "title": "アメダスの概要",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "アメダス（AMeDAS）とは「Automated Meteorological Data Acquisition System」の略"
+    }
+  },
+  {
+    "id": "weather-066",
+    "genre": "weather",
+    "text": "アメダスの風速は、{観測|かんそく}する前の10分間の{平均|へいきん}の速さ。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/amedas/kaisetsu.html",
+      "title": "アメダスの概要",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "0.1m/s単位で表します（アメダス地図形式は1m/s単位）。観測前10分間の平均値です。"
+    }
+  },
+  {
+    "id": "weather-067",
+    "genre": "weather",
+    "text": "日本でいちばん低い気温の{記録|きろく}は、1902年1月25日に{旭川|あさひかわ}で{観測|かんそく}したマイナス41.0度。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+      "title": "歴代全国ランキング",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "旭川 * -41.0 1902年1月25日"
+    }
+  },
+  {
+    "id": "weather-068",
+    "genre": "weather",
+    "text": "日本でいちばん高い気温の{記録|きろく}は、2025年8月5日に{群馬県|ぐんまけん}{伊勢崎|いせさき}で{観測|かんそく}した41.8度。",
+    "source": {
+      "url": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+      "title": "歴代全国ランキング",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "伊勢崎 41.8 2025年8月5日"
+    }
   }
 ]

@@ -610,5 +610,161 @@
       "checked": "2026-12-03",
       "quote": "Computer Space became the first commercial arcade video game. It pitted solo players against alien spaceships, or two competing players against each other. Although Computer Space sold poorly, it got high marks for its futuristic cabinet"
     }
+  },
+  {
+    "id": "tech-052",
+    "genre": "tech",
+    "text": "コンピュータの{部品|ぶひん}「パラメトロン」は1954年、{大学院生|だいがくいんせい}だった{後藤英一|ごとうえいいち}が{発明|はつめい}した。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/parametron.html",
+      "title": "パラメトロン素子｜情報処理技術遺産",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "1954年に後藤英一によって発明された新論理素子．後藤は当時東京大学高橋秀俊研究室の大学院生であった"
+    }
+  },
+  {
+    "id": "tech-053",
+    "genre": "tech",
+    "text": "パラメトロン{計算機|けいさんき}「MUSASINO-1」の名前は、研究所が{武蔵野|むさしの}にあったことから。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/musasino_1b.html",
+      "title": "MUSASINO-1B｜情報処理技術遺産",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "MUSASINO-1の名は研究所が武蔵野の地にあることから喜安により命名された"
+    }
+  },
+  {
+    "id": "tech-054",
+    "genre": "tech",
+    "text": "リレー式{計算機|けいさんき}「ETL Mark II」は、電気のスイッチ「リレー」を{約|やく}22,000{個|こ}も使っていた。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/ETL_Mark_II.html",
+      "title": "ETL Mark II｜情報処理技術遺産",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "リレー約22,000個を使用している"
+    }
+  },
+  {
+    "id": "tech-055",
+    "genre": "tech",
+    "text": "「{九元連立方程式求解機|きゅうげんれんりつほうていしききゅうかいき}」は、{真鍮|しんちゅう}の{棒|ぼう}の{角度|かくど}を{変|か}えて{方程式|ほうていしき}をとく{機械|きかい}。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/kyugen.html",
+      "title": "九元連立方程式求解機｜情報処理技術遺産",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "真鍮製のバーの角度を変えることによって，ベルトの長さを変化させ，複雑な連立方程式を解くことができる"
+    }
+  },
+  {
+    "id": "tech-056",
+    "genre": "tech",
+    "text": "{潮|しお}の{満|み}ち引きを計算する「{潮候推算機|ちょうこうすいさんき}」は、42{枚|まい}の{円盤|えんばん}を使った{機械|きかい}じかけの{計算機|けいさんき}。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/suisanki.html",
+      "title": "潮候推算機｜情報処理技術遺産",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "42枚の偏芯したプーリー（円盤）により，その計算を自動化した機構である"
+    }
+  },
+  {
+    "id": "tech-057",
+    "genre": "tech",
+    "text": "{東京大学|とうきょうだいがく}のコンピュータ「TAC」は、{真空管|しんくうかん}を{約|やく}7,000本も使っていた。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/TAC.html",
+      "title": "TACウイリアムス管・真空管および関連資料｜情報処理技術遺産",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "真空管を約7,000本，ダイオード約3,000本を使用し"
+    }
+  },
+  {
+    "id": "tech-058",
+    "genre": "tech",
+    "text": "1950年ごろ、{乱数表|らんすうひょう}を作るのに、{番号|ばんごう}を書いたコインを使っていた。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/butsuriransu.html",
+      "title": "物理乱数発生装置群｜情報処理技術遺産",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "1950年頃に発行された統計数値表の乱数表作成のためには番号を書いたコインを用いていたが"
+    }
+  },
+  {
+    "id": "tech-059",
+    "genre": "tech",
+    "text": "1964年の東京オリンピックでは、8台の{計算機|けいさんき}をつないだ日本{初|はつ}のオンラインシステムが使われた。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/olympic.html",
+      "title": "東京オリンピック情報システム関連資料｜情報処理技術遺産",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "汎用機で構成された本邦初のオンライン情報システムが使用された．8台の計算機による複合システムで"
+    }
+  },
+  {
+    "id": "tech-060",
+    "genre": "tech",
+    "text": "プログラミング{言語|げんご}「Python」の名前は、イギリスのお{笑|わら}い{番組|ばんぐみ}「モンティ・パイソン」から。",
+    "source": {
+      "url": "https://docs.python.org/3/faq/general.html",
+      "title": "General Python FAQ",
+      "publisher": "Python Software Foundation（Python公式ドキュメント）",
+      "checked": "2026-12-03",
+      "quote": "When he began implementing Python, Guido van Rossum was also reading the published scripts from “Monty Python’s Flying Circus” , a BBC comedy series from the 1970s"
+    }
+  },
+  {
+    "id": "tech-061",
+    "genre": "tech",
+    "text": "文字の{国際|こくさい}ルール「Unicode」のバージョン18.0には、172,808もの文字が入っている。",
+    "source": {
+      "url": "https://www.unicode.org/versions/Unicode18.0.0/",
+      "title": "Unicode 18.0.0",
+      "publisher": "Unicode Consortium",
+      "checked": "2026-12-03",
+      "quote": "Unicode 18.0 adds 13,007 characters, for a total of 172,808 characters"
+    }
+  },
+  {
+    "id": "tech-062",
+    "genre": "tech",
+    "text": "{真空管|しんくうかん}{約|やく}18,000本のコンピュータENIACは、1〜2日に1本ほど{真空管|しんくうかん}がこわれた。",
+    "source": {
+      "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78",
+      "title": "ENIAC - CHM Revolution",
+      "publisher": "Computer History Museum",
+      "checked": "2026-12-03",
+      "quote": "ENIAC lost one vacuum tube roughly every day or two. With almost 18,000 tubes"
+    }
+  },
+  {
+    "id": "tech-063",
+    "genre": "tech",
+    "text": "火星ロボット「パーサヴィアランス」には、同じコンピュータが2つある。いつでも{予備|よび}の「{頭脳|ずのう}」があるように。",
+    "source": {
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/rover-components/",
+      "title": "Rover Components - NASA Science",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "has two identical RCEs so there is always a spare \"brain.\""
+    }
+  },
+  {
+    "id": "tech-064",
+    "genre": "tech",
+    "text": "はじめて火星の{地面|じめん}を走ったロボット{探査車|たんさしゃ}は、NASAの「ソジャーナ」。",
+    "source": {
+      "url": "https://science.nasa.gov/mission/mars-pathfinder/",
+      "title": "Mars Pathfinder - NASA Science",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "deliver the first-ever robotic rover, Sojourner, to the Martian surface"
+    }
   }
 ]
