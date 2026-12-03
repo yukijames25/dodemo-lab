@@ -1,0 +1,554 @@
+[
+  {
+    "id": "nature-001",
+    "genre": "nature",
+    "text": "ハキリアリは、切った葉っぱを{巣|す}に運び、それを使って「{菌|きん}」を育てて食べる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/leaf-cutter-ant/index.html",
+      "title": "ハキリアリ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "葉を切り取って巣に持ち込み、食料とする菌を育てます"
+    }
+  },
+  {
+    "id": "nature-002",
+    "genre": "nature",
+    "text": "ハキリアリの{働|はたら}きアリは、みんなメス。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/leaf-cutter-ant/index.html",
+      "title": "ハキリアリ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "働きアリはすべてメスで"
+    }
+  },
+  {
+    "id": "nature-003",
+    "genre": "nature",
+    "text": "オオゴマダラというチョウのさなぎは、金ぞくのようにかがやく金色。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/tree-nymph/index.html",
+      "title": "オオゴマダラ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "蛹は金属光沢をもつ黄金色になります"
+    }
+  },
+  {
+    "id": "nature-004",
+    "genre": "nature",
+    "text": "ゲンジボタルのメスは、葉の上にとまって光りながら、オスを待つ。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/genji-firefly/index.html",
+      "title": "ゲンジボタル | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "メスは葉の上でとまって光り、オスを待ちます"
+    }
+  },
+  {
+    "id": "nature-005",
+    "genre": "nature",
+    "text": "カブトムシの{卵|たまご}は丸くて、お米のつぶくらいの大きさ。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/japanese-rhinoceros-beetle/index.html",
+      "title": "カブトムシ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "丸い米つぶほどの卵を産みます"
+    }
+  },
+  {
+    "id": "nature-006",
+    "genre": "nature",
+    "text": "トノサマバッタは、{幼虫|ようちゅう}のときに{群|む}れで育つと、茶色くてはねの長いおとなになる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/migratory-locust/index.html",
+      "title": "トノサマバッタ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "幼虫のときに群れで育つと、茶色で羽が長く活発な型の成虫になり"
+    }
+  },
+  {
+    "id": "nature-007",
+    "genre": "nature",
+    "text": "オーストラリアの光る虫「グローワーム」。光るのは{幼虫|ようちゅう}だけで、おとなになると光らない。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/glow-worm/index.html",
+      "title": "リチャーズヒカリキノコバエ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "光ることができるのは幼虫だけで、蛹と成虫は光りません"
+    }
+  },
+  {
+    "id": "nature-008",
+    "genre": "nature",
+    "text": "タガメは、オスが{卵|たまご}を守る。{卵|たまご}がかえるまで、ずっとそばにいる。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/giant-water-bug/index.html",
+      "title": "タガメ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "オスは卵がかえるまで守ります"
+    }
+  },
+  {
+    "id": "nature-009",
+    "genre": "nature",
+    "text": "ゲンゴロウは、はねの下に空気をためて、水の中で{息|いき}をする。",
+    "source": {
+      "url": "https://www.tokyo-zoo.net/tama/encyclopedia/diving-beetle/index.html",
+      "title": "ゲンゴロウ | 多摩動物公園 生き物図鑑",
+      "publisher": "公益財団法人 東京動物園協会（東京ズーネット）",
+      "checked": "2026-12-03",
+      "quote": "鞘翅（さやばね）の下に空気をためて呼吸に使います"
+    }
+  },
+  {
+    "id": "nature-010",
+    "genre": "nature",
+    "text": "アメリカの「{周期|しゅうき}ゼミ」は、13年か17年も、{幼虫|ようちゅう}のまま土の中ですごす。",
+    "source": {
+      "url": "https://www.kyoto-u.ac.jp/ja/archive/prev/news_data/h/h1/news6/2012/130319_1",
+      "title": "昆虫で最も不思議な生活史を持つ北米の周期ゼミの進化史を解明",
+      "publisher": "京都大学",
+      "checked": "2026-12-03",
+      "quote": "周期ゼミは13年または17年を土の中で幼虫として過ごし"
+    }
+  },
+  {
+    "id": "nature-011",
+    "genre": "nature",
+    "text": "セミのぬけがらから、そのセミの{遺伝子|いでんし}を調べる方法がある。日本の大学が世界で{初|はじ}めて作った。",
+    "source": {
+      "url": "https://www.fukushima-u.ac.jp/news/Files/2021/07/210726-3.pdf",
+      "title": "世界初、セミの抜け殻DNAから遺伝子型を決定する方法を開発（プレスリリース）",
+      "publisher": "筑波大学・福島大学・北海道大学",
+      "checked": "2026-12-03",
+      "quote": "セミの抜け殻から抽出した核 DNA を遺伝解析に利用 する方法を、世界で初めて開発することに成功しました"
+    }
+  },
+  {
+    "id": "nature-012",
+    "genre": "nature",
+    "text": "エゾハルゼミの鳴き声は「ミョーケン、ミョーケン、ケケケケケー」。",
+    "source": {
+      "url": "https://www.fukushima-u.ac.jp/news/Files/2021/07/210726-3.pdf",
+      "title": "世界初、セミの抜け殻DNAから遺伝子型を決定する方法を開発（プレスリリース）",
+      "publisher": "筑波大学・福島大学・北海道大学",
+      "checked": "2026-12-03",
+      "quote": "「ミョーケン、ミョーケン、ケケケケケ―」と独特の鳴声"
+    }
+  },
+  {
+    "id": "nature-014",
+    "genre": "nature",
+    "text": "ナナフシのなかまの多くは、メスだけで子どもをふやせる。",
+    "source": {
+      "url": "https://www.tuat.ac.jp/documents/tuat/outline/disclosure/pressrelease/2018/20180525_01.pdf",
+      "title": "ナナフシは鳥に食べられて子孫を拡散させる！？（プレスリリース）",
+      "publisher": "神戸大学・高知大学・東京農工大学",
+      "checked": "2026-12-03",
+      "quote": "多くのナナフシは，単為生殖が可能で"
+    }
+  },
+  {
+    "id": "nature-015",
+    "genre": "nature",
+    "text": "テントウムシのはねのたたみ方を見るために、ネイルアート用の{樹脂|じゅし}で{透明|とうめい}なはねを作った{研究|けんきゅう}がある。",
+    "source": {
+      "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/a_00586.html",
+      "title": "テントウムシのはねを折り畳むメカニズムを解明",
+      "publisher": "東京大学",
+      "checked": "2026-12-03",
+      "quote": "ネイルアートでよく使われる透明な紫外線硬化樹脂から透明な人工さやばねを造り"
+    }
+  },
+  {
+    "id": "nature-016",
+    "genre": "nature",
+    "text": "マルハナバチは、体をブルブルふるわせて、花から{花粉|かふん}をふり落とす。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/insect-pollination.html",
+      "title": "Seven insect heroes of pollination",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "Bumblebees can vibrate their bodies to dislodge pollen from a flower"
+    }
+  },
+  {
+    "id": "nature-017",
+    "genre": "nature",
+    "text": "イギリスにすむチョウは57{種|しゅ}だけ。ガは2,500{種|しゅ}{以上|いじょう}もいる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/insect-pollination.html",
+      "title": "Seven insect heroes of pollination",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "There are just 57 resident butterfly species in the UK, compared to more than 2,500 moth species"
+    }
+  },
+  {
+    "id": "nature-018",
+    "genre": "nature",
+    "text": "アブラムシを食べるテントウムシのなかには、{花粉|かふん}もおやつのように食べるものがいる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/insect-pollination.html",
+      "title": "Seven insect heroes of pollination",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "some ladybirds that supplement their usual carnivorous diet of aphids with pollen"
+    }
+  },
+  {
+    "id": "nature-019",
+    "genre": "nature",
+    "text": "{野生|やせい}のイチジクは、「イチジクコバチ」というハチに{花粉|かふん}を運んでもらう。このコンビは{約|やく}6000万年つづいている。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/insect-pollination.html",
+      "title": "Seven insect heroes of pollination",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "In an alliance that is around 60 million years old, the fig plant needs to be pollinated by fig wasps"
+    }
+  },
+  {
+    "id": "nature-020",
+    "genre": "nature",
+    "text": "トンボの目には、{片方|かたほう}だけで3万{個|こ}ものレンズがあることもある。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dragonflies-the-ultimate-hunters.html",
+      "title": "Dragonflies: The ultimate hunters",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "dragonflies can have as many as 30,000 lenses per eye"
+    }
+  },
+  {
+    "id": "nature-021",
+    "genre": "nature",
+    "text": "いちばん速く飛ぶ虫は、オーストラリアにすむトンボのなかま。時速58kmで飛ぶ。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dragonflies-the-ultimate-hunters.html",
+      "title": "Dragonflies: The ultimate hunters",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "The record holder is the southern giant darner, Austrophlebia costalis , which lives in eastern Australia. It can race through the air at 58 kilometres per hour"
+    }
+  },
+  {
+    "id": "nature-022",
+    "genre": "nature",
+    "text": "トンボの小さな{脳|のう}は、1秒に{約|やく}200まいの{画像|がぞう}を{処理|しょり}できる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dragonflies-the-ultimate-hunters.html",
+      "title": "Dragonflies: The ultimate hunters",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "Dragonfly brains may be tiny, but they can process about 200 images per second"
+    }
+  },
+  {
+    "id": "nature-023",
+    "genre": "nature",
+    "text": "マダガスカルのダーウィンズ・バーク・スパイダーは、川の上に{巣|す}をはる。まん中の円は2m{以上|いじょう}にもなる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/the-worlds-most-extreme-spiders.html",
+      "title": "The world’s most extreme spiders",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "build enormous webs with central orbs that can span more than two metres. They build these huge webs over rivers"
+    }
+  },
+  {
+    "id": "nature-024",
+    "genre": "nature",
+    "text": "「ゴライアス・バードイーター（鳥を食べるもの）」という名前のクモは、じつは鳥をめったに食べない。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/the-worlds-most-extreme-spiders.html",
+      "title": "The world’s most extreme spiders",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "Its name, however, is actually quite deceiving, as this species, despite its huge size, rarely actually preys on birds"
+    }
+  },
+  {
+    "id": "nature-025",
+    "genre": "nature",
+    "text": "3{億|おく}年前には、はねを広げると71cmもある、トンボににた虫がいた。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/garden-highlights.html",
+      "title": "Twelve treasures of our gardens",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "These dragonfly-like insects lived 300 million years ago . They had an enormous, 71-centimetre wingspan"
+    }
+  },
+  {
+    "id": "nature-026",
+    "genre": "nature",
+    "text": "東南アジアのランのなかまには、アブラムシのふりをして、ハナアブをよびよせるものがいる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/insect-pollination.html",
+      "title": "Seven insect heroes of pollination",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "The orchid Cypripedium subtropicum (which is native to southeast Asia) mimics aphids to lure hoverflies"
+    }
+  },
+  {
+    "id": "nature-027",
+    "genre": "nature",
+    "text": "ヤドリギのなかまには、{種|たね}を時速90kmでとばすものがある。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/parasitic-plants.html",
+      "title": "Unwanted guests: The weird world of parasitic plants",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "shooting the seed at speeds of up to 90 kilometres per hour"
+    }
+  },
+  {
+    "id": "nature-028",
+    "genre": "nature",
+    "text": "世界一大きい花ラフレシアは、{直径|ちょっけい}1m、重さ11kgにもなる。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/parasitic-plants.html",
+      "title": "Unwanted guests: The weird world of parasitic plants",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "is the world’s largest flower. It grows up to one metre across and weighs up to 11 kilogrammes"
+    }
+  },
+  {
+    "id": "nature-029",
+    "genre": "nature",
+    "text": "オーストラリアの「クリスマスツリー」という木の根は、地下の電線を切ってしまうほど強い。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/parasitic-plants.html",
+      "title": "Unwanted guests: The weird world of parasitic plants",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "This cutter is so strong that can chop through underground cables like fibre optic and power cables"
+    }
+  },
+  {
+    "id": "nature-030",
+    "genre": "nature",
+    "text": "北アメリカなどの「ゴーストプラント」が{真|ま}っ白なのは、{葉緑素|ようりょくそ}をもっていないから。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/parasitic-plants.html",
+      "title": "Unwanted guests: The weird world of parasitic plants",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "It lacks chlorophyll, which is the reason for its distinctive white hue"
+    }
+  },
+  {
+    "id": "nature-031",
+    "genre": "nature",
+    "text": "ネナシカズラは、まわりのどの{植物|しょくぶつ}がよい「やど」かを感じとって、そっちへのびていく。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/parasitic-plants.html",
+      "title": "Unwanted guests: The weird world of parasitic plants",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "it can sense which nearby plants would make the best hosts and actively grow in their direction"
+    }
+  },
+  {
+    "id": "nature-032",
+    "genre": "nature",
+    "text": "世界一大きい木「シャーマン{将軍|しょうぐん}の木」の{幹|みき}は、オリンピック用プールの6{割|わり}近くをうめる大きさ。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/giant-sequoia-sequoiadendron-giganteum-worlds-biggest-tree.html",
+      "title": "The giant sequoia, Sequoiadendron giganteum: The biggest tree in the world",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "is the biggest tree in the world alive today, by volume. This massive redwood tree is more than 83m tall and 7.7m in diameter. Estimated to have a volume of more than 1,485m 3 , its trunk would fill nearly 60% of an Olympic-size swimming pool"
+    }
+  },
+  {
+    "id": "nature-033",
+    "genre": "nature",
+    "text": "世界にある木の数は、3{兆|ちょう}本{以上|いじょう}と見つもられている。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-trees-changed-the-world.html",
+      "title": "How trees changed the world",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "There’s estimated to be more than three trillion trees worldwide"
+    }
+  },
+  {
+    "id": "nature-034",
+    "genre": "nature",
+    "text": "ヤシや、木のように大きくなるシダには、「{木材|もくざい}」の部分がまったくない。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-trees-changed-the-world.html",
+      "title": "How trees changed the world",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "tree ferns and palms don’t have any wood at all"
+    }
+  },
+  {
+    "id": "nature-035",
+    "genre": "nature",
+    "text": "「木」とは何か。{植物|しょくぶつ}学者が100年{以上|いじょう}なやんでも、はっきりした決まりはない。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/how-trees-changed-the-world.html",
+      "title": "How trees changed the world",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "botanists have been struggling with for more than 100 years. It’s a grey area. There’s no real definition"
+    }
+  },
+  {
+    "id": "nature-036",
+    "genre": "nature",
+    "text": "シダの{胞子|ほうし}からは、まずハートの形をした、つめくらいの小さな{植物|しょくぶつ}が生える。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/ferns.html",
+      "title": "Unfurl the secrets of ferns",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "start growing into a small, green, heart-shaped plant called a gametophyte. A gametophyte is a relatively tiny life form, about the same size as your fingernail"
+    }
+  },
+  {
+    "id": "nature-037",
+    "genre": "nature",
+    "text": "ワラビは、5500万年前の{化石|かせき}も見つかっている、とても古いシダ。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/ferns.html",
+      "title": "Unfurl the secrets of ferns",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "Bracken is one of the oldest ferns still living today and there are fossil records of it growing 55 million years ago"
+    }
+  },
+  {
+    "id": "nature-038",
+    "genre": "nature",
+    "text": "{恐竜|きょうりゅう}の時代からある木「ウォレマイ・パイン」は、{絶滅|ぜつめつ}したと思われていたが、1994年に見つかった。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/garden-highlights.html",
+      "title": "Twelve treasures of our gardens",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "Dating back to the time of the dinosaurs, Wollemi pine trees were thought to be extinct, until a chance finding in the Australian Blue Mountains in 1994"
+    }
+  },
+  {
+    "id": "nature-039",
+    "genre": "nature",
+    "text": "キノコは、リンゴの木の「リンゴ」のようなもの。{幹|みき}や{枝|えだ}にあたる部分は、土の中にある。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/growing-mushrooms-in-the-city.html",
+      "title": "Making room for mushrooms",
+      "publisher": "Natural History Museum, London",
+      "checked": "2026-12-03",
+      "quote": "The mushrooms are like the apples on an apple tree, but imagine that the trunk, branches and leaves of the tree are underground"
+    }
+  },
+  {
+    "id": "nature-040",
+    "genre": "nature",
+    "text": "{熱帯|ねったい}の木には、{年輪|ねんりん}ができない。1年中、同じように育つから。",
+    "source": {
+      "url": "https://www.rinya.maff.go.jp/kinki/mie/mori-enjoy/mametisiki.html",
+      "title": "森の豆知識（三重森林管理署）",
+      "publisher": "林野庁 近畿中国森林管理局",
+      "checked": "2026-12-03",
+      "quote": "四季の移り変わりの少ない熱帯地方の木は、1年中同じような成長をするので、「年輪」はできません"
+    }
+  },
+  {
+    "id": "nature-041",
+    "genre": "nature",
+    "text": "{防風林|ぼうふうりん}が風を弱めるはんいは、風下では木の高さの30{倍|ばい}にもなる。",
+    "source": {
+      "url": "https://www.rinya.maff.go.jp/kinki/mie/mori-enjoy/mametisiki.html",
+      "title": "森の豆知識（三重森林管理署）",
+      "publisher": "林野庁 近畿中国森林管理局",
+      "checked": "2026-12-03",
+      "quote": "林帯の風上で樹高の3～4倍、風下は30倍にも及びます"
+    }
+  },
+  {
+    "id": "nature-042",
+    "genre": "nature",
+    "text": "オジギソウの{枝|えだ}が動く力を使って、水の通り道を開け{閉|し}めする「{弁|べん}」が作られた。",
+    "source": {
+      "url": "https://www.riken.jp/press/2022/20220523_3/index.html",
+      "title": "オジギソウ駆動型バルブ（プレスリリース）",
+      "publisher": "理化学研究所",
+      "checked": "2026-12-03",
+      "quote": "オジギソウの枝に触れた際の枝の上下運動を利用したバルブを試作しました"
+    }
+  },
+  {
+    "id": "nature-043",
+    "genre": "nature",
+    "text": "ザゼンソウは、花の部分が自分で{熱|ねつ}を出し、その{温度|おんど}をほぼ同じに{保|たも}つ。",
+    "source": {
+      "url": "https://www.iwate-u.ac.jp/upload/0c7b21ed36e9386bce25e7fce4774126.pdf",
+      "title": "発熱植物ザゼンソウの温度調節メカニズムの核心に迫る新しい遺伝子を発見！（プレスリリース）",
+      "publisher": "岩手大学",
+      "checked": "2026-12-03",
+      "quote": "ザゼンソウは、肉穂花序と呼ばれる花器が特異的に発熱し、その温度をほぼ一定に維持することができる"
+    }
+  },
+  {
+    "id": "nature-044",
+    "genre": "nature",
+    "text": "{光合成|こうごうせい}をやめたランの「ツチアケビ」は、鳥に{種|たね}を運んでもらう。",
+    "source": {
+      "url": "https://www.kyoto-u.ac.jp/ja/research-news/2015-05-12",
+      "title": "光合成をやめたラン科植物ツチアケビにおける鳥による種子散布",
+      "publisher": "京都大学",
+      "checked": "2026-12-03",
+      "quote": "光合成をやめたラン科植物ツチアケビにおける鳥による種子散布"
+    }
+  },
+  {
+    "id": "nature-045",
+    "genre": "nature",
+    "text": "{広島|ひろしま}で、ハチクという竹が120年ぶりに花をさかせた。",
+    "source": {
+      "url": "https://www.hiroshima-u.ac.jp/system/files/211218/Does%20monocarpic%20Phyllostachys%20nigra%20var.%20henonis%20regenerate%20after%20flowering%20in%20Japan.pdf",
+      "title": "ハチク（淡竹）が120年ぶりに開花！？（ニュースリリース）",
+      "publisher": "広島大学",
+      "checked": "2026-12-03",
+      "quote": "そのハチクが 120 年ぶりに東広島市内で開花し ました"
+    }
+  },
+  {
+    "id": "nature-046",
+    "genre": "nature",
+    "text": "竹が花をさかせる{周期|しゅうき}は、{種類|しゅるい}によって48年、60年、120年などがある。",
+    "source": {
+      "url": "https://www.hiroshima-u.ac.jp/system/files/211218/Does%20monocarpic%20Phyllostachys%20nigra%20var.%20henonis%20regenerate%20after%20flowering%20in%20Japan.pdf",
+      "title": "ハチク（淡竹）が120年ぶりに開花！？（ニュースリリース）",
+      "publisher": "広島大学",
+      "checked": "2026-12-03",
+      "quote": "開花の周期は竹の種類によって異なり、48 年周期や 60 年周期、120 年周期等があり"
+    }
+  },
+  {
+    "id": "nature-047",
+    "genre": "nature",
+    "text": "日本中のソメイヨシノは、さし木などでふやした、みんな同じ「クローン」。",
+    "source": {
+      "url": "https://www.fukushima-u.ac.jp/news/Files/2023/04/jyumoku_20230326.pdf",
+      "title": "福島県内の低線量放射線被ばくは樹木次世代の新規突然変異を増やしていない（プレスリリース）",
+      "publisher": "森林研究・整備機構 森林総合研究所・福島大学",
+      "checked": "2026-12-03",
+      "quote": "「ソメイヨシノ」は国内の広い範囲に植栽されている人気のある品種で、挿し木等によって増殖させた 同一のクローン"
+    }
+  }
+]
