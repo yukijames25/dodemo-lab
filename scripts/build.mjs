@@ -4,15 +4,16 @@
 import { createHash } from "node:crypto";
 import { mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
-import { loadMaterials, loadTrivia, ROOT, strip } from "./lib/load-data.mjs";
-import { genrePage, sitemap, triviaPage } from "./lib/pages.mjs";
+import { loadMaterials, loadRarity, loadTrivia, ROOT, strip } from "./lib/load-data.mjs";
+import { genrePage, searchPage, sitemap, sourcesPage, triviaPage } from "./lib/pages.mjs";
 import { addPhraseBreaks } from "./lib/phrase.mjs";
 import { GENRES, genrePath, triviaPath } from "../docs/js/shared.js";
-import { validateComparisons, validateMaterials, validateTrivia } from "./validate.mjs";
+import { validateComparisons, validateMaterials, validateRarity, validateTrivia } from "./validate.mjs";
 
-const trivia = loadTrivia();
+const rarity = loadRarity();
+const trivia = loadTrivia().map((t) => ({ ...t, rarity: rarity[t.id] }));
 const materials = loadMaterials();
-const errors = [...validateTrivia(trivia), ...validateMaterials(materials)];
+const errors = [...validateTrivia(trivia), ...validateRarity(trivia, rarity), ...validateMaterials(materials)];
 const comp = validateComparisons(materials);
 errors.push(...comp.errors);
 if (errors.length) {
@@ -43,7 +44,7 @@ if (missing.length) {
 const pkg = JSON.parse(readFileSync(join(ROOT, "package.json"), "utf8"));
 const rawUrl = process.env.SITE_URL ?? pkg.homepage ?? "";
 const siteUrl = rawUrl ? rawUrl.replace(/\/?$/, "/") : null;
-for (const dir of ["r", "g"]) {
+for (const dir of ["r", "g", "w"]) {
   rmSync(join(SITE, dir), { recursive: true, force: true }); // 前回のビルドで作ったページを作りなおす
   mkdirSync(join(SITE, dir), { recursive: true });
 }
@@ -58,6 +59,10 @@ for (const genre of Object.keys(GENRES)) {
   writeFileSync(join(SITE, genrePath(genre)), genrePage(genre, items, { siteUrl }));
   pagePaths.push(genrePath(genre));
 }
+// さがすページと出典元いちらん（雑学wiki）
+writeFileSync(join(SITE, "w", "search.html"), searchPage({ siteUrl, total: shownTrivia.length }));
+writeFileSync(join(SITE, "w", "sources.html"), sourcesPage(shownTrivia, { siteUrl }));
+pagePaths.push("w/search.html", "w/sources.html");
 for (const f of ["sitemap.xml", "robots.txt"]) rmSync(join(SITE, f), { force: true });
 if (siteUrl) {
   const lastmod = trivia.map((t) => t.source.checked).sort().pop();
@@ -84,7 +89,7 @@ const files = walk(SITE)
   .filter((f) => !["sw.js", "CNAME", "sitemap.xml", "robots.txt"].includes(f) && !f.startsWith(".") && !f.endsWith(".txt"))
   // 雑学1こずつのページ（r/）とジャンル一覧（g/）は数百あるので、最初にまとめては保存しない。
   // ひらいたときに Service Worker が保存する（オフラインでも、一度見たページは見られる）
-  .filter((f) => !f.startsWith("r/") && !f.startsWith("g/"))
+  .filter((f) => !f.startsWith("r/") && !f.startsWith("g/") && !f.startsWith("w/"))
   .sort();
 const hash = createHash("sha256");
 for (const f of files) hash.update(f).update(readFileSync(join(SITE, f)));

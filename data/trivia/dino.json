@@ -1,0 +1,662 @@
+[
+  {
+    "id": "dino-001",
+    "genre": "dino",
+    "text": "{鳥|とり}は{恐竜|きょうりゅう}のなかま。だから今も世界には、1{万|まん}{種|しゅ}ほどの{恐竜|きょうりゅう}がいることになる。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02002.html",
+      "title": "恐竜・古生物 Q&A 鳥が恐竜ってホント？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "ですので、現在も1万種ほどの恐竜類が世界中にいることになります"
+    }
+  },
+  {
+    "id": "dino-002",
+    "genre": "dino",
+    "text": "「{恐竜|きょうりゅう}」のもとの{学名|がくめい}DINOSAURIAは、ギリシャ{語|ご}で「おそろしいほど大きいトカゲ」。1842年に作られた。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02005.html",
+      "title": "恐竜・古生物 Q&A なぜ「恐竜」という呼び名なの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "1842年に新しい生物のグループ「DINOSAURIA」を作りました。これは、ギリシャ語の「deinos sauros」に由来し、「恐ろしいほどに大きい」という意味の「deinos」と、「トカゲ」を意味する「sauros」を合わせて作られた言葉です"
+    }
+  },
+  {
+    "id": "dino-003",
+    "genre": "dino",
+    "text": "DINOSAURIAが日本語で「{恐龍|きょうりゅう}」と書かれたのは、1895年の本が{初|はじ}めて。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02005.html",
+      "title": "恐竜・古生物 Q&A なぜ「恐竜」という呼び名なの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "1895年、古生物学者の横山又次郎が著した「化石学教科書（中巻）」の中で、はじめてDINOSAURIAが「恐龍」と日本語訳されました"
+    }
+  },
+  {
+    "id": "dino-004",
+    "genre": "dino",
+    "text": "バシロサウルスは「トカゲの王」という名前なのに、じつは大昔のクジラのなかま。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02007.html",
+      "title": "恐竜・古生物 Q&A ティラノサウルスの「サウルス」ってどんな意味？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "Basileus（【ギリシャ語】王）＋sauros（【ギリシャ語】トカゲ）で「トカゲの王」という意味ですが、実際には原始的なクジラのなかまです"
+    }
+  },
+  {
+    "id": "dino-005",
+    "genre": "dino",
+    "text": "イグアノドンの「ドン」は「{歯|は}」という意味。イグアノドンは「イグアナの歯」。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02008.html",
+      "title": "恐竜・古生物 Q&A 恐竜の名前についている「ドン」ってどんな意味？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "「イグアノドン」や「ヒプシロフォドン」などの「ドン」は、ギリシャ語で「歯」という意味の単語「odont」から来ています。イグアノドンは「イグアナの歯」"
+    }
+  },
+  {
+    "id": "dino-006",
+    "genre": "dino",
+    "text": "鳥もふくめると、いちばん小さい{恐竜|きょうりゅう}はマメハチドリという鳥。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02011.html",
+      "title": "恐竜・古生物 Q&A 一番小さな恐竜はなに？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "現在の鳥類までを含めると、最小の恐竜はマメハチドリという現在の中央アメリカにいる鳥です"
+    }
+  },
+  {
+    "id": "dino-007",
+    "genre": "dino",
+    "text": "{恐竜|きょうりゅう}の{卵|たまご}は、知られているいちばん大きいものでも長さ60cmくらい。体のわりに小さい。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02018.html",
+      "title": "恐竜・古生物 Q&A 恐竜の卵はどれくらい大きいの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "知られている最大のものでも長さ60cm程度ですので、大型の恐竜のからだの大きさに比べると小さく感じます"
+    }
+  },
+  {
+    "id": "dino-008",
+    "genre": "dino",
+    "text": "マイアサウラの赤ちゃんは全長{約|やく}40cm。1年で{約|やく}1.5mと3倍以上に育った。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02023.html",
+      "title": "恐竜・古生物 Q&A 生まれたときの恐竜はどれくらいの大きさ？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "マイアサウラは、ふ化直後には全長約40cmだったのが、生後1年で全長約1.5mと3倍以上の大きさに成長しました"
+    }
+  },
+  {
+    "id": "dino-009",
+    "genre": "dino",
+    "text": "ティラノサウルスは10代のころ、1日に{約|やく}2kgのペースで体重がふえた。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02026.html",
+      "title": "恐竜・古生物 Q&A 恐竜は生まれてからどのくらいで大人になるの？寿命はどのくらい？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "ティラノサウルスは10代の頃に最も成長が早く（最速で1日あたり約2kgのペースで体重が増加）"
+    }
+  },
+  {
+    "id": "dino-010",
+    "genre": "dino",
+    "text": "草食{恐竜|きょうりゅう}の化石のおなかから、角の丸い小石がたくさん出ることがある。食べ物をすりつぶすために飲みこんだ石。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02032.html",
+      "title": "恐竜・古生物 Q&A おなかに石を飲みこんでいた恐竜がいたってホント？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "草食恐竜の化石では、おなかのあたりから小さく角が丸い石がたくさん発見されることがあります。これは、食べ物をすり潰して消化を助けるために恐竜が飲みこんだ"
+    }
+  },
+  {
+    "id": "dino-011",
+    "genre": "dino",
+    "text": "パラサウロロフスは、頭のトサカに空気を通して、トロンボーンのような{低|ひく}い音を出していた。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02036.html",
+      "title": "恐竜・古生物 Q&A 恐竜は話すことができたの？どんな声で話したの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "このトサカに空気が流すことによって、音を作り出すことが出来たと考えられています。例えば、パラサウロロフスは楽器のトロンボーンのような低い音を出していたことがわかっています"
+    }
+  },
+  {
+    "id": "dino-012",
+    "genre": "dino",
+    "text": "{映画|えいが}とちがい、ティラノサウルスは止まっている{動物|どうぶつ}も、ちゃんと{目|め}で見分けられたと考えられている。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02041.html",
+      "title": "恐竜・古生物 Q&A ティラノサウルスは動く獲物しか見えなかったの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "映画「ジュラシック・パーク」では、ティラノサウルスは動いている動物しか見えないとされていますが、実際には動いていない動物でも目でしっかりと認識することができたと考えられます"
+    }
+  },
+  {
+    "id": "dino-013",
+    "genre": "dino",
+    "text": "{恐竜|きょうりゅう}でいちばん大きい{脳|のう}はティラノサウルスの424g（{推定|すいてい}）。人間の{脳|のう}（{約|やく}1400g）の方が3倍以上重い。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02042.html",
+      "title": "恐竜・古生物 Q&A 人間の脳よりも大きい脳を持つ恐竜はいるの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "恐竜の中で最も大きな脳をもっているのはティラノサウルスで、その重さは424gだったと推定されています。一方で、人間のおとなの脳の平均は約1400gであり、推定されているティラノサウルスの脳の3倍以上の重さがあります"
+    }
+  },
+  {
+    "id": "dino-014",
+    "genre": "dino",
+    "text": "ステゴサウルスの{脳|のう}の重さは47gほどと考えられている。小さめのニワトリの{卵|たまご}より少し軽い。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02043.html",
+      "title": "恐竜・古生物 Q&A ステゴサウルスなどの体の大きな恐竜は、小さな脳で生きていけたの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "現在は小さめのニワトリの卵よりも少し軽いくらい（47g）だったと考えられています"
+    }
+  },
+  {
+    "id": "dino-015",
+    "genre": "dino",
+    "text": "見つかっているいちばん大きい{恐竜|きょうりゅう}の足あとは、長さ{約|やく}1.7mもある。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02053.html",
+      "title": "恐竜・古生物 Q&A 一番大きい恐竜の足跡は？一番小さいのは？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "今まで知られているうちで一番大きい足跡は、約1.7mの長さがあります"
+    }
+  },
+  {
+    "id": "dino-016",
+    "genre": "dino",
+    "text": "「{白亜紀|はくあき}」の「{白亜|はくあ}」は、チョークのこと。ヨーロッパのこの時代の{地層|ちそう}によく見られる。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02066.html",
+      "title": "恐竜・古生物 Q&A 三畳紀、ジュラ紀、白亜紀といった地質時代の名前の由来は？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "白亜紀はヨーロッパのこの時代の地層によく見られるチョーク（ラテン語で Creta ：クレタ、日本語で白亜）に由来します"
+    }
+  },
+  {
+    "id": "dino-017",
+    "genre": "dino",
+    "text": "今わたしたちの足元に生えている「草（イネのなかま）」は、{恐竜|きょうりゅう}がいなくなった後に出てきたとされる。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02068.html",
+      "title": "恐竜・古生物 Q&A 恐竜時代の植物にはどんな種類があったの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "現在私たちの足元にあるいわゆる「草（イネ科植物）」は恐竜が絶滅した後に出現したとされています"
+    }
+  },
+  {
+    "id": "dino-018",
+    "genre": "dino",
+    "text": "日本で{初|はじ}めて{恐竜|きょうりゅう}の化石が見つかったのは1978年。場所は{岩手県|いわてけん}。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02073.html",
+      "title": "恐竜・古生物 Q&A 日本で恐竜化石が発見されているのはどこ？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "1978年に岩手県から日本初の恐竜化石が見つかりました"
+    }
+  },
+  {
+    "id": "dino-019",
+    "genre": "dino",
+    "text": "{福井県|ふくいけん}勝山市の{恐竜|きょうりゅう}といっしょに、アンモナイトは出てこない。{恐竜|きょうりゅう}は川でできた{地層|ちそう}から出るから。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02079.html",
+      "title": "恐竜・古生物 Q&A アンモナイトは勝山の恐竜たちといっしょに見つかる？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "勝山の恐竜は、陸上の川でたまった北谷層という地層から見つかっています。そのため、アンモナイトが勝山の恐竜たちといっしょに見つかることはありません"
+    }
+  },
+  {
+    "id": "dino-020",
+    "genre": "dino",
+    "text": "アンモナイトはカタツムリのなかまではない。イカやタコのなかま。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02085.html",
+      "title": "恐竜・古生物 Q&A アンモナイトって何のなかま？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "アンモナイトは、よく似た殻をもつカタツムリなどの巻貝のなかまではなく、イカやタコなどの頭足類のなかまです"
+    }
+  },
+  {
+    "id": "dino-021",
+    "genre": "dino",
+    "text": "こおったマンモスも、こはくの中の虫も、石油も、みんな「化石」の一つ。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02092.html",
+      "title": "恐竜・古生物 Q&A 化石ってなに？冷凍マンモスは化石なの？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "この回答の最初にあるルールを満たしているので、れっきとした「化石」です。その他、琥珀の中の虫や石油も「化石」と言えます"
+    }
+  },
+  {
+    "id": "dino-022",
+    "genre": "dino",
+    "text": "「ブラックビューティ」というティラノサウルスの化石が黒いのは、マンガンという{成分|せいぶん}がしみこんだから。",
+    "source": {
+      "url": "https://www.dinosaur.pref.fukui.jp/dino/faq/r02095.html",
+      "title": "恐竜・古生物 Q&A 化石の色に違いがあるのはなぜ？",
+      "publisher": "福井県立恐竜博物館",
+      "checked": "2026-12-03",
+      "quote": "通称「ブラックビューティ」とよばれる黒光りする大迫力のティラノサウルスが展示されていました（ダイノラボにあるティラノサウルスはそのレプリカです）。その黒い色は、マンガンという成分が染み込んだせいなのです"
+    }
+  },
+  {
+    "id": "dino-023",
+    "genre": "dino",
+    "text": "ステゴサウルスの名前は「屋根トカゲ」という意味。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html",
+      "title": "Stegosaurus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "Name meaning: ' roof lizard '"
+    }
+  },
+  {
+    "id": "dino-024",
+    "genre": "dino",
+    "text": "ティラノサウルスの{骨|ほね}には、先に「マノスポンディルス・ギガス」という{別|べつ}の名前がついていた。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+      "title": "Tyrannosaurus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "In 1892, some of the first known bones of Tyrannosaurus were named Manospondylus gigas by Edward Drinker Cope"
+    }
+  },
+  {
+    "id": "dino-025",
+    "genre": "dino",
+    "text": "ティラノサウルスの{歯|は}は長いもので20cm。ぜんぶで60本あった。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+      "title": "Tyrannosaurus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "The teeth of T. rex were up to 20 centimetres long and it had 60 in total"
+    }
+  },
+  {
+    "id": "dino-026",
+    "genre": "dino",
+    "text": "大きなティラノサウルスの頭の{骨|ほね}は、長さ1.5m以上。人の{身長|しんちょう}より長い。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+      "title": "Tyrannosaurus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "At over 1.5 metres in length, some of the largest T. rex skulls are longer than people are tall!"
+    }
+  },
+  {
+    "id": "dino-027",
+    "genre": "dino",
+    "text": "{歴史|れきし}上{初|はじ}めて名前がついた{恐竜|きょうりゅう}は、1824年のメガロサウルス。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/megalosaurus.html",
+      "title": "Megalosaurus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "In 1824, Megalosaurus was the first dinosaur in history given a name."
+    }
+  },
+  {
+    "id": "dino-028",
+    "genre": "dino",
+    "text": "メガロサウルスは昔、全長20mと思われていた。今は6mくらいと考えられている。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/megalosaurus.html",
+      "title": "Megalosaurus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "In Victorian times, when nobody knew what the dinosaur really looked like, people thought it might have been 20 metres long. That’s huge – almost as long as a tennis court! As more discoveries were made, scientists started to get a better idea of Megalosaurus ’ true size. Our founder Richard Owen gave a smaller estimate of nine metres long in 1842. Today, experts think it was more likely to have been around six metres long."
+    }
+  },
+  {
+    "id": "dino-029",
+    "genre": "dino",
+    "text": "ディプロドクスの名前は「2本の{梁|はり}」という意味。しっぽの{骨|ほね}の形から。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html",
+      "title": "Diplodocus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "Diplodocus translates as ‘double beam’. It refers to the dinosaur’s tail bones."
+    }
+  },
+  {
+    "id": "dino-030",
+    "genre": "dino",
+    "text": "ロンドンの{博物館|はくぶつかん}の{恐竜|きょうりゅう}「ディッピー」は{骨|ほね}が292本。そうじは2人で2日がかりだった。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html",
+      "title": "Diplodocus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "Every two years or so, our experts used specialist equipment to clean the 292 bones that make up Dippy. It took two staff two days to clean"
+    }
+  },
+  {
+    "id": "dino-031",
+    "genre": "dino",
+    "text": "ロンドンにディプロドクスの{骨格|こっかく}の{複製|ふくせい}が来たのは、イギリスの王様が絵を見てほしがったから。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html",
+      "title": "Diplodocus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "In 1905, the wealthy businessman Andrew Carnegie donated a cast of a Diplodocus skeleton to us. It was based on the original specimen in the Carnegie Museum in the USA. King Edward VII had requested a copy of the newly discovered dinosaur after seeing a picture of it in Carnegie’s Scottish castle."
+    }
+  },
+  {
+    "id": "dino-032",
+    "genre": "dino",
+    "text": "ロンドン{自然史|しぜんし}{博物館|はくぶつかん}の庭にあるディプロドクスの{像|ぞう}は、子どもたちが「ファーン」と名づけた。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html",
+      "title": "Diplodocus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "Children from local community groups helped to name this shiny new Diplodocus . Thanks to their creativity, it’s called Fern."
+    }
+  },
+  {
+    "id": "dino-033",
+    "genre": "dino",
+    "text": "イグアノドンの手の親指は、大きなトゲになっていた。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/iguanodon.html",
+      "title": "Iguanodon | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "It had a large thumb spike on the end of its hand"
+    }
+  },
+  {
+    "id": "dino-034",
+    "genre": "dino",
+    "text": "バリオニクスは口の形がワニにそっくり。長さ{約|やく}31cmの大きなつめももっていた。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/baryonyx.html",
+      "title": "Baryonyx | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "The mouth shape of this dinosaur was very similar to that of a crocodile, and it had a large claw, about 31cm long"
+    }
+  },
+  {
+    "id": "dino-035",
+    "genre": "dino",
+    "text": "トリケラトプスの角の化石は、{最初|さいしょ}、大きなバイソン（ウシのなかま）の角とまちがえられた。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html",
+      "title": "Triceratops | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "To begin with, Othniel thought the horn cores belonged to a giant bison, so he called his find Bison alticornis ."
+    }
+  },
+  {
+    "id": "dino-036",
+    "genre": "dino",
+    "text": "{映画|えいが}のヴェロキラプトルは、本物の2{倍|ばい}の大きさで作られていた。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/velociraptor.html",
+      "title": "Velociraptor | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "As portrayed in the Jurassic Park movies, Velociraptor was recreated at twice its actual size"
+    }
+  },
+  {
+    "id": "dino-037",
+    "genre": "dino",
+    "text": "スピノサウルスの{背中|せなか}の{帆|ほ}は、高さが1.5mもあった。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/spinosaurus.html",
+      "title": "Spinosaurus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "the impressive 1.5-metre-high sail on Spinosaurus ' back"
+    }
+  },
+  {
+    "id": "dino-038",
+    "genre": "dino",
+    "text": "アンキロサウルスは1日に{約|やく}60kgの植物を食べる{必要|ひつよう}があった。今のゾウと同じくらい。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/ankylosaurus.html",
+      "title": "Ankylosaurus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "Ankylosaurus would've needed to eat around 60 kilogrammes of plant matter a day. That's about the same as a modern elephant."
+    }
+  },
+  {
+    "id": "dino-039",
+    "genre": "dino",
+    "text": "{始祖鳥|しそちょう}の化石で{最初|さいしょ}に見つかったのは、羽1まいだけだった。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/archaeopteryx.html",
+      "title": "Archaeopteryx | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "The first Archaeopteryx fossil ever found was a single feather."
+    }
+  },
+  {
+    "id": "dino-040",
+    "genre": "dino",
+    "text": "コンプソグナトゥスは全長0.7m、体重3kgの小さな{恐竜|きょうりゅう}。名前は「きれいなあご」という意味。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/compsognathus.html",
+      "title": "Compsognathus | Dino Directory",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "Name meaning: ' pretty jaw ' Type of dinosaur: small theropod Length: 0.7 m Weight: 3 kg"
+    }
+  },
+  {
+    "id": "dino-041",
+    "genre": "dino",
+    "text": "{魚竜|ぎょりゅう}イクチオサウルスの名前は「魚トカゲ」。でも、魚でもトカゲでもない海の{爬虫類|はちゅうるい}。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html",
+      "title": "Mary Anning: The unsung hero of fossil discovery",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "named Ichthyosaurus , or ‘fish lizard’ – though we now know it was neither fish nor lizard, but a marine reptile"
+    }
+  },
+  {
+    "id": "dino-042",
+    "genre": "dino",
+    "text": "メアリー・アニングが12さいのころ、{兄|あに}が大きな{頭|あたま}の化石を見つけた。{約|やく}1年後、{残|のこ}りをほり出すと5mの海の{爬虫類|はちゅうるい}だった。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html",
+      "title": "Mary Anning fossils: Seven highlights from the Jurassic Coast",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "When she was 12, Mary’s older brother Joseph discovered an enormous, strange-looking skull on the beach between the town of Lyme Regis and village of Charmouth. About a year later, in 1812, Mary took on the task of painstakingly uncovering the rest of what turned out to be a five-metre-long ancient marine reptile"
+    }
+  },
+  {
+    "id": "dino-043",
+    "genre": "dino",
+    "text": "{首長竜|くびながりゅう}プレシオサウルスの首は、{胴|どう}としっぽを合わせたのと同じくらいの長さ。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html",
+      "title": "Mary Anning fossils: Seven highlights from the Jurassic Coast",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "its long neck, which is roughly the same length as its body and tail combined"
+    }
+  },
+  {
+    "id": "dino-044",
+    "genre": "dino",
+    "text": "{首長竜|くびながりゅう}の化石が見つかったとき、有名な学者キュビエは「にせものでは？」とうたがった。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html",
+      "title": "Mary Anning fossils: Seven highlights from the Jurassic Coast",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "initially, respected French naturalist Georges Cuvier disputed the find, thinking it was a fake, a mistake or two different animals put together"
+    }
+  },
+  {
+    "id": "dino-045",
+    "genre": "dino",
+    "text": "メアリー・アニングは、ほかの人から買った{首長竜|くびながりゅう}の化石を、キュビエに3{倍|ばい}のねだんで売った。",
+    "source": {
+      "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html",
+      "title": "Mary Anning fossils: Seven highlights from the Jurassic Coast",
+      "publisher": "Natural History Museum",
+      "checked": "2026-12-03",
+      "quote": "Mary bought a specimen from another collector and then sold it to Georges for three times the price."
+    }
+  },
+  {
+    "id": "dino-046",
+    "genre": "dino",
+    "text": "むかわ{竜|りゅう}の名前「カムイサウルス・ジャポニクス」は、「日本の{竜|りゅう}の神」という意味。",
+    "source": {
+      "url": "https://www.hokudai.ac.jp/news/190906_pr.pdf",
+      "title": "むかわ竜を新属新種の恐竜として「カムイサウルス・ジャポニクス」と命名（プレスリリース）",
+      "publisher": "北海道大学",
+      "checked": "2026-12-03",
+      "quote": "この学名の意味は，「日本の竜の神（日本の神トカゲ）」です"
+    }
+  },
+  {
+    "id": "dino-047",
+    "genre": "dino",
+    "text": "{北海道|ほっかいどう}むかわ町の「むかわ{竜|りゅう}」は、日本でいちばん大きな{恐竜|きょうりゅう}の全身{骨格|こっかく}。",
+    "source": {
+      "url": "https://www.hokudai.ac.jp/news/190906_pr.pdf",
+      "title": "むかわ竜を新属新種の恐竜として「カムイサウルス・ジャポニクス」と命名（プレスリリース）",
+      "publisher": "北海道大学",
+      "checked": "2026-12-03",
+      "quote": "北海道むかわ町穂別で発見された国内最大の恐竜全身骨格である，通称「むかわ竜」"
+    }
+  },
+  {
+    "id": "dino-048",
+    "genre": "dino",
+    "text": "カムイサウルスは体長8m、体重4〜5.3トン。9さい以上のおとなだった。",
+    "source": {
+      "url": "https://www.hokudai.ac.jp/news/190906_pr.pdf",
+      "title": "むかわ竜を新属新種の恐竜として「カムイサウルス・ジャポニクス」と命名（プレスリリース）",
+      "publisher": "北海道大学",
+      "checked": "2026-12-03",
+      "quote": "年齢が9歳以上の成体で，体長8メートル，体重4〜5.3トンの恐竜であることが判明しました"
+    }
+  },
+  {
+    "id": "dino-049",
+    "genre": "dino",
+    "text": "{恐竜|きょうりゅう}カムイサウルスの化石は、海でたまった{地層|ちそう}から見つかった。",
+    "source": {
+      "url": "https://www.hokudai.ac.jp/news/190906_pr.pdf",
+      "title": "むかわ竜を新属新種の恐竜として「カムイサウルス・ジャポニクス」と命名（プレスリリース）",
+      "publisher": "北海道大学",
+      "checked": "2026-12-03",
+      "quote": "カムイサウルスは，海成層から発見されています"
+    }
+  },
+  {
+    "id": "dino-050",
+    "genre": "dino",
+    "text": "{淡路島|あわじしま}の{恐竜|きょうりゅう}「ヤマトサウルス・イザナギイ」の名前は、「イザナギの{倭|やまと}の{竜|りゅう}」という意味。",
+    "source": {
+      "url": "https://www.hokudai.ac.jp/news/pdf/210427_pr.pdf",
+      "title": "淡路島の恐竜化石を新属新種「ヤマトサウルス・イザナギイ」と命名（プレスリリース）",
+      "publisher": "北海道大学",
+      "checked": "2026-12-03",
+      "quote": "新属新種として「ヤマトサウルス・イザナギイ（伊弉諾の倭竜という意）」と命名しました"
+    }
+  },
+  {
+    "id": "dino-051",
+    "genre": "dino",
+    "text": "{恐竜|きょうりゅう}ニッポノサウルスは1934年、{樺太|からふと}（今のサハリン）で見つかった。",
+    "source": {
+      "url": "https://costep.open-ed.hokudai.ac.jp/like_hokudai/?p=19034",
+      "title": "ニッポノサウルスが静岡にやってきた（いいね！Hokudai）",
+      "publisher": "北海道大学",
+      "checked": "2026-12-03",
+      "quote": "ニッポノサウルス（ハドロサウルス科）は1934年（昭和9年）に、北海道帝国大学の長尾巧博士によって、当時の日本領であった樺太（サハリン）で発見されました"
+    }
+  },
+  {
+    "id": "dino-052",
+    "genre": "dino",
+    "text": "大昔の{哺乳類|ほにゅうるい}デスモスチルスの全身{骨格|こっかく}を世界で{初|はじ}めてほり出したのは、{北海道|ほっかいどう}大学の{長尾巧|ながおたくみ}。",
+    "source": {
+      "url": "https://www.hokudai.ac.jp/news/170120_pr_4.pdf",
+      "title": "北海道大学総合博物館 冬季企画展示「北大古生物学の巨人たち」の開催について",
+      "publisher": "北海道大学",
+      "checked": "2026-12-03",
+      "quote": "初代教授の長尾巧は，戦前に，当時日本領であった樺太で発掘し自ら命名した「ニッポノサウルス」の研究や，水生哺乳類「デスモスチルス」の世界初となる全身骨格の発掘・研究を行ったことで知られています"
+    }
+  },
+  {
+    "id": "dino-053",
+    "genre": "dino",
+    "text": "{丹波竜|たんばりゅう}の化石は2006年8月7日、{兵庫県|ひょうごけん}の川の{底|そこ}で見つかった。",
+    "source": {
+      "url": "https://www.hitohaku.jp/research/news/kaisetu.pdf",
+      "title": "丹波産竜脚類化石について（日本古生物学会発表内容）",
+      "publisher": "兵庫県立人と自然の博物館",
+      "checked": "2026-12-03",
+      "quote": "産地：兵庫県丹波市山南町上滝の篠山川河床 （２） 化石産出層：篠山層群下部層（約1億2千万～１億４千万年前） （３） 発見者：村上茂・足立洌両氏（丹波市在住） （４） 発見年月日：２００６年８月７日"
+    }
+  },
+  {
+    "id": "dino-054",
+    "genre": "dino",
+    "text": "{兵庫県|ひょうごけん}で2007年に見つかった化石は、植物を食べる新{種|しゅ}の{恐竜|きょうりゅう}「ササヤマグノームス・サエグサイ」だった。",
+    "source": {
+      "url": "https://web.pref.hyogo.lg.jp/kk03/dayori2412/pickup3.html",
+      "title": "17年前の発見が新種の恐竜と判明",
+      "publisher": "兵庫県",
+      "checked": "2026-12-03",
+      "quote": "2007（平成19）年に丹波篠山市の篠山層群で発見された化石が新属新種の植物食恐竜と判明し、「ササヤマグノームス・サエグサイ」と名付けられました"
+    }
+  },
+  {
+    "id": "dino-055",
+    "genre": "dino",
+    "text": "アンモナイトは「{菊石|きくいし}」ともよばれる。化石を見ると、その{地層|ちそう}の時代がわかる。",
+    "source": {
+      "url": "https://www.gsj.jp/Muse/QR/122_detail/542_Ammonoids.html",
+      "title": "アンモナイト（菊石）類 Ammonoids | 地質標本館QRコード",
+      "publisher": "産業技術総合研究所 地質調査総合センター 地質標本館",
+      "checked": "2026-12-03",
+      "quote": "アンモナイトの化石は，それを含む地層の時代を決定することに役立つ示準化石です．「菊石」とも呼ばれ"
+    }
+  }
+]

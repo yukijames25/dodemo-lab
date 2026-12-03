@@ -188,7 +188,7 @@ test("ふりがなは、漢字の真上にのっていて、漢字にかぶら�
   await ctx.close();
 });
 
-test("研究報告いちらんのタイルは、ぜんぶ同じ大きさで3×5", async () => {
+test("研究報告いちらんのタイルは、ぜんぶ同じ大きさで3×8", async () => {
   for (const width of [320, 390]) {
     const { ctx, page } = await phone({ viewport: { width, height: 800 } });
     for (const p of ["", "g/japan.html", "g/world.html"]) {
@@ -197,7 +197,7 @@ test("研究報告いちらんのタイルは、ぜんぶ同じ大きさで3×5"
         const r = a.getBoundingClientRect();
         return `${Math.round(r.width)}x${Math.round(r.height)}`;
       }));
-      assert.equal(sizes.length, 15, `${width}px ${p || "トップ"}`);
+      assert.equal(sizes.length, 24, `${width}px ${p || "トップ"}`);
       assert.equal(new Set(sizes).size, 1, `${width}px ${p || "トップ"}: ${[...new Set(sizes)].join(", ")}`);
     }
     await ctx.close();
@@ -214,5 +214,19 @@ test("一度ひらけば、オフラインでも動く", async () => {
   await page.waitForFunction(() => document.getElementById("count-trivia").textContent !== "-");
   await page.click("#lever");
   await page.waitForSelector("#card.reveal", { timeout: 5000 });
+  await ctx.close();
+});
+
+test("雑学wiki：さがすページで見つかり、出典元いちらんがある。カードにはレア度の札がつく", async () => {
+  const { ctx, page, errors } = await phone({ viewport: { width: 360, height: 780 } });
+  await pull(page);
+  assert.match(await page.textContent("#card-rarity"), /^(N|R|SR|SSR)/);
+  await page.goto(new URL("w/search.html?q=" + encodeURIComponent("きょうりゅう"), base).href);
+  await page.waitForFunction(() => document.querySelectorAll("#search-results li").length > 0);
+  const href = await page.$eval("#search-results a", (a) => a.getAttribute("href"));
+  assert.match(href, /^\.\.\/r\/[a-z]+(-[a-z]+)?-\d+\.html$/);
+  await page.goto(new URL("w/sources.html", base).href);
+  assert.ok((await page.$$(".sources-list > li")).length > 50);
+  assert.deepEqual(errors, []);
   await ctx.close();
 });

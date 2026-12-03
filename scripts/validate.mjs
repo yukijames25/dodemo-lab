@@ -3,10 +3,11 @@
 // - 出典（URL・出典名・確認日・原文）がない雑学
 // - 「〜らしい」などの伝聞表現、子どもに見せられない言葉
 // - 比べっこの全組み合わせで、丸めた数字が誤解を招かないか
-import { loadMaterials, loadTrivia } from "./lib/load-data.mjs";
+import { loadMaterials, loadRarity, loadTrivia } from "./lib/load-data.mjs";
+import { RARITY_KEYS } from "../docs/js/shared.js";
 import { allPairs, describe, RATIO_MAX, RATIO_MIN } from "../docs/js/compare.js";
 
-export const GENRES = ["animal", "food", "body", "space", "ride", "word", "japan", "gourmet", "world", "landmark", "sea", "nature", "money", "history", "sports"];
+export const GENRES = ["animal", "food", "body", "space", "ride", "word", "japan", "gourmet", "world", "landmark", "sea", "nature", "money", "history", "sports", "dino", "weather", "earth", "energy", "sky", "tech", "art", "school", "post"];
 export const KINDS = ["length", "mass", "speed", "area", "energy"];
 const UNITS = { length: "m", mass: "kg", speed: "km/h", area: "m2", energy: "kcal/100g" };
 
@@ -16,7 +17,7 @@ export const HEARSAY = ["らしい", "といわれ", "と言われ", "言われ�
 export const NG_WORDS = [
   "うんこ", "うんち", "おしっこ", "おなら", "ゲロ", "吐", "糞", "尿",
   "死", "殺", "血まみれ", "遺体", "死体", "自殺", "戦争", "爆弾", "事故", "災害",
-  "ブス", "デブ", "キモ",
+  "デブ", "キモ",
 ];
 
 /** ふりがなの記法 {漢字|よみ} を外して、読める文字だけにする */
@@ -58,8 +59,8 @@ export function validateTrivia(items) {
     if (p.length > 90) e(`text が長すぎます（${p.length}字）`);
     for (const w of HEARSAY) if (p.includes(w)) e(`伝聞・あいまいな表現「${w}」があります`);
     for (const w of NG_WORDS) if (p.includes(w)) e(`子ども向けにしない言葉「${w}」があります`);
-    // 「ばか」「バカ」「アホ」は、ふつうの言葉の一部（〜したばかり・アバカ・アホウドリ）のときは止めない
-    if (/ばか(?!り)|(?<![アァ])バカ|アホ(?!ウドリ)/.test(p)) e("子ども向けにしない言葉（ばか・アホなど）があります");
+    // 「ばか」「バカ」「アホ」「ブス」は、ふつうの言葉の一部（〜したばかり・アバカ・アホウドリ・ペロブスカイト）のときは止めない
+    if (/ばか(?!り)|(?<![アァ])バカ|アホ(?!ウドリ)|(?<!ペロ)ブス/.test(p)) e("子ども向けにしない言葉（ばか・アホ・ブスなど）があります");
     for (const m of checkSource(t.source, 8)) e(m);
   }
   return errors;
@@ -87,6 +88,18 @@ export function validateMaterials(items) {
   return errors;
 }
 
+/** どの雑学にもレア度がついているか（ない id・知らない id・まちがった値は失敗） */
+export function validateRarity(trivia, rarity) {
+  const errors = [];
+  const ids = new Set(trivia.map((t) => t.id));
+  for (const t of trivia) {
+    if (!(t.id in rarity)) errors.push(`${t.__file ?? ""} ${t.id}: レア度（data/rarity/）がありません`);
+    else if (!RARITY_KEYS.includes(rarity[t.id])) errors.push(`${t.id}: レア度「${rarity[t.id]}」は使えません`);
+  }
+  for (const id of Object.keys(rarity)) if (!ids.has(id)) errors.push(`rarity ${id}: そんな雑学はありません`);
+  return errors;
+}
+
 /** 比べっこの全組み合わせを作って、数字が誤解を招かないかを調べる */
 export function validateComparisons(materials) {
   const errors = [];
@@ -110,13 +123,16 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const trivia = loadTrivia();
   const materials = loadMaterials();
   const tErr = validateTrivia(trivia);
+  const rarity = loadRarity();
+  const rErr = validateRarity(trivia, rarity);
   const mErr = validateMaterials(materials);
   const c = validateComparisons(materials.filter((m) => !mErr.some((e) => e.includes(` ${m.id}:`))));
-  const errors = [...tErr, ...mErr, ...c.errors];
+  const errors = [...tErr, ...rErr, ...mErr, ...c.errors];
 
   const byGenre = Object.fromEntries(GENRES.map((g) => [g, trivia.filter((t) => t.genre === g).length]));
   const byKind = Object.fromEntries(KINDS.map((k) => [k, materials.filter((m) => m.kind === k).length]));
   console.log(`手書き雑学: ${trivia.length}こ`, byGenre);
+  console.log("レア度:", Object.fromEntries(RARITY_KEYS.map((k) => [k, trivia.filter((t) => rarity[t.id] === k).length])));
   console.log(`比べっこ材料: ${materials.length}こ`, byKind);
   console.log(`比べっこの組み合わせ: ${c.total}通り`, c.perKind);
   const noSource = [...trivia, ...materials].filter((x) => !x.source?.url).length;

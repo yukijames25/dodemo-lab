@@ -1,0 +1,590 @@
+[
+  {
+    "id": "school-001",
+    "genre": "school",
+    "text": "日本で{最初|さいしょ}の{給食|きゅうしょく}は1889年。{山形県|やまがたけん}の、お寺の中にあった小学校で{始|はじ}まった。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/pr/aff/2006/food01.html",
+      "title": "学校給食の変遷 - ふるさと給食自慢",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "1889（明治22）年、山形県鶴岡町（現・鶴岡市）の大督寺というお寺の中に建てられた私立忠愛小学校"
+    }
+  },
+  {
+    "id": "school-002",
+    "genre": "school",
+    "text": "1923年の{給食|きゅうしょく}には「五色ごはん」と「{栄養|えいよう}みそ{汁|しる}」が出た。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/pr/aff/2006/food01.html",
+      "title": "学校給食の変遷 - ふるさと給食自慢",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "1923（大正12）年の給食（五色ごはん、栄養みそ汁）"
+    }
+  },
+  {
+    "id": "school-003",
+    "genre": "school",
+    "text": "{給食|きゅうしょく}の「ソフトめん」は、{正式|せいしき}には「ソフトスパゲッティ式めん」という名前。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/pr/aff/2006/food01.html",
+      "title": "学校給食の変遷 - ふるさと給食自慢",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "ソフトめん 正式名称はソフトスパゲッティ式めん。学校給食向けに開発され"
+    }
+  },
+  {
+    "id": "school-004",
+    "genre": "school",
+    "text": "{給食|きゅうしょく}にごはんが{正式|せいしき}に入ったのは1976年。それまではコッペパンが{主食|しゅしょく}だった。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/pr/aff/2006/food01.html",
+      "title": "学校給食の変遷 - ふるさと給食自慢",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "コッペパン ジャムを塗ったり、おかずを挟んだりして食べます。1976（昭和51）年に米飯の給食が正式導入されるまで主食として定着していました。"
+    }
+  },
+  {
+    "id": "school-005",
+    "genre": "school",
+    "text": "{給食|きゅうしょく}は、1日に{必要|ひつよう}な{栄養|えいよう}の{約|やく}3分の1がとれるように作られている。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/pr/aff/2006/food01.html",
+      "title": "学校給食の変遷 - ふるさと給食自慢",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "学校給食は1日に必要な栄養素の約3分の1がとれるように、バランスを考えながら作られるようになりました"
+    }
+  },
+  {
+    "id": "school-006",
+    "genre": "school",
+    "text": "1947年には、{全国|ぜんこく}の{都市|とし}の子ども290万人に{給食|きゅうしょく}が出された。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20230920-mxt_kenshoku-000008678_1.pdf",
+      "title": "日本の学校給食と食育",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "昭和22年（1947） 全国都市部の児童（290万人） に対し、学校給食が提供される。"
+    }
+  },
+  {
+    "id": "school-007",
+    "genre": "school",
+    "text": "むかしの{給食|きゅうしょく}の{脱脂粉乳|だっしふんにゅう}は、{脂肪|しぼう}をぬいた{粉|こな}ミルクを水でとかして{温|あたた}めたもの。",
+    "source": {
+      "url": "https://www.maff.go.jp/j/pr/aff/2006/food01.html",
+      "title": "学校給食の変遷 - ふるさと給食自慢",
+      "publisher": "農林水産省",
+      "checked": "2026-12-03",
+      "quote": "飲み物には脱脂粉乳が提供されていました。牛乳から脂肪分をぬいた粉ミルクを水でとかしてあたためたもの"
+    }
+  },
+  {
+    "id": "school-008",
+    "genre": "school",
+    "text": "1月24日から30日は「学校{給食|きゅうしょく}{週間|しゅうかん}」。冬休みと{重|かさ}ならない日がえらばれた。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/sports/syokuiku/1299359.htm",
+      "title": "全国学校給食週間について",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "冬季休業と重ならない1月24日から1月30日までの1週間を「学校給食週間」としました"
+    }
+  },
+  {
+    "id": "school-009",
+    "genre": "school",
+    "text": "12月24日は「学校{給食|きゅうしょく}{感謝|かんしゃ}の日」。1946年のこの日、{給食|きゅうしょく}の品物をおくる式があった。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/sports/syokuiku/1299359.htm",
+      "title": "全国学校給食週間について",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "昭和21年12月24日に、東京都内の小学校でLARAからの給食用物資の贈呈式が行われ、 それ以来、この日を学校給食感謝の日と定めました"
+    }
+  },
+  {
+    "id": "school-010",
+    "genre": "school",
+    "text": "{給食|きゅうしょく}のごはんは、1976年は週0.6回。1990年には週2.5回にふえた。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318472.htm",
+      "title": "学制百二十年史 四 学校給食の充実",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "五十一年五月現在における平均実施回数は週○・六回であったが、平成二年五月には週二・五回に達している"
+    }
+  },
+  {
+    "id": "school-011",
+    "genre": "school",
+    "text": "{給食|きゅうしょく}ではしを使う学校は、1981年は69.0%。1987年には90.3%にふえた。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318472.htm",
+      "title": "学制百二十年史 四 学校給食の充実",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "はし使用校が増え、五十六年十月、小・中学校合わせて六九・○％であったのが、六十二年五月には九〇・三％の学校で使用されるようになった"
+    }
+  },
+  {
+    "id": "school-012",
+    "genre": "school",
+    "text": "1987年の{調査|ちょうさ}で、{給食|きゅうしょく}の{食器|しょっき}はアルマイトが54.8%でいちばん多かった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318472.htm",
+      "title": "学制百二十年史 四 学校給食の充実",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "小・中学校合わせてアルマイト五四・八％、ポリプロピレン四〇・九％、メラミン一七・四％、ステンレス一三・七％等となっている"
+    }
+  },
+  {
+    "id": "school-013",
+    "genre": "school",
+    "text": "2023年、小学生の99.2%が、学校で「{完全給食|かんぜんきゅうしょく}」を食べていた。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20240612-mxt-kenshoku-000036440-1.pdf",
+      "title": "学校給食実施状況調査（令和5年5月1日現在）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "令和５年５月１日現在 完全給食 補食給食 ミルク給食 計 区 分 全国総数 実施数 百分比 実施数 百分比 実施数 百分比 実施数 百分比 学 校 数 18,755 18,532 98.8 23 0.1 29 0.2 18,584 99.1 小 学 校 児 童 数 6,049,683 6,001,602 99.2"
+    }
+  },
+  {
+    "id": "school-014",
+    "genre": "school",
+    "text": "{給食|きゅうしょく}や食の{指導|しどう}をする「{栄養教諭|えいようきょうゆ}」という先生は、2005年度にできた。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20230920-mxt_kenshoku-000008678_1.pdf",
+      "title": "日本の学校給食と食育",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "栄養教諭は、児童生徒の栄養の指導及び管理をつかさどる職として、平成17（2005）年度に創設されました"
+    }
+  },
+  {
+    "id": "school-015",
+    "genre": "school",
+    "text": "{給食|きゅうしょく}の{施設|しせつ}や作る人のお金は学校をつくった{側|がわ}が出す。家が出すのは主に{材料|ざいりょう}のお金。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20230920-mxt_kenshoku-000008678_1.pdf",
+      "title": "日本の学校給食と食育",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "学校給食に必要な施設や人件費等は各学校の設置者が負担しています。 保護者が負担するのは主に食材費です。"
+    }
+  },
+  {
+    "id": "school-016",
+    "genre": "school",
+    "text": "2026年度（{速報|そくほう}）の{調査|ちょうさ}で、日本の小学校は18,383校。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20260826-mxt_chousa01-000050842_01.pdf",
+      "title": "令和8年度学校基本統計（学校基本調査の結果）速報値",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "小 学 校 18,383 66 18,065 252 5,654,461"
+    }
+  },
+  {
+    "id": "school-017",
+    "genre": "school",
+    "text": "2026年度（{速報|そくほう}）の日本の小学生は、{約|やく}565万人。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20260826-mxt_chousa01-000050842_01.pdf",
+      "title": "令和8年度学校基本統計（学校基本調査の結果）速報値",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "小学校は、565万４千人で、前年度より15万8千人減少し、過去最少。"
+    }
+  },
+  {
+    "id": "school-018",
+    "genre": "school",
+    "text": "1958年度、日本の小学生は{約|やく}1349万人もいた。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20251226-mxt_chousa01-000044291_01.pdf",
+      "title": "令和7年度学校基本統計（学校基本調査の結果）確定値",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "（千人） 15,000 【第１次ベビーブーム】 小学校 昭33 13,492"
+    }
+  },
+  {
+    "id": "school-019",
+    "genre": "school",
+    "text": "2026年度（{速報|そくほう}）、小学校の先生は{約|やく}42万4千人。そのうち62.8%が女の先生。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20260826-mxt_chousa01-000050842_01.pdf",
+      "title": "令和8年度学校基本統計（学校基本調査の結果）速報値",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "小 学 校 18,383 66 18,065 252 5,654,461 34,101 5,542,138 78,222 424,351 266,458 62.8"
+    }
+  },
+  {
+    "id": "school-020",
+    "genre": "school",
+    "text": "小・中学校をひとつにした新しい学校「{義務教育学校|ぎむきょういくがっこう}」は、2016年度に始まった。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shotou/ikkan/1400462_00001.htm",
+      "title": "小中一貫した教育課程の編成・実施等に関する事例集（第2版）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "平成28年度から、義務教育学校、中学校併設型小学校及び小学校併設型中学校が制度化されました"
+    }
+  },
+  {
+    "id": "school-021",
+    "genre": "school",
+    "text": "2026年度（{速報|そくほう}）、「{義務教育学校|ぎむきょういくがっこう}」は{全国|ぜんこく}に296校ある。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20260826-mxt_chousa01-000050842_01.pdf",
+      "title": "令和8年度学校基本統計（学校基本調査の結果）速報値",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "義務教育学校 296 6 288 2 95,010"
+    }
+  },
+  {
+    "id": "school-022",
+    "genre": "school",
+    "text": "日本の{近代的|きんだいてき}な学校は、1872年（{明治|めいじ}5年）8月に出された「{学制|がくせい}」から始まった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318227.htm",
+      "title": "学制百年史 一 近代教育制度の創始",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "我が国の近代教育は、明治五年八月公布の「学制」により開始された。"
+    }
+  },
+  {
+    "id": "school-023",
+    "genre": "school",
+    "text": "学校を{担当|たんとう}する国の役所「{文部省|もんぶしょう}」ができたのは、1871年7月。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/mext_03443.html",
+      "title": "学制百年史 ニ 近代教育制度の創始",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "明治四年、廃藩置県が行なわれ、中央における政府の行政機構がつくられることとなり、教育行政の府として同年七月文部省が設置された。"
+    }
+  },
+  {
+    "id": "school-024",
+    "genre": "school",
+    "text": "「{学制|がくせい}」では、{全国|ぜんこく}に小学校を53,760校つくる{計画|けいかく}だった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317586.htm",
+      "title": "学制百年史 一 学制における小学校の制度",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "全国に五万三、七六〇校の小学校が設けられるはずであった"
+    }
+  },
+  {
+    "id": "school-025",
+    "genre": "school",
+    "text": "1875年には、もう{全国|ぜんこく}に2万4303校の小学校があった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317590.htm",
+      "title": "学制百年史 四 小学校の普及と就学状況",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "すでに明治八年において二万四、三〇三校の小学校が開設され"
+    }
+  },
+  {
+    "id": "school-026",
+    "genre": "school",
+    "text": "1875年ごろ、小学校の{約|やく}40%はお寺を{借|か}りて{開|ひら}かれていた。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317590.htm",
+      "title": "学制百年史 四 小学校の普及と就学状況",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "八年当時の状況をみると、小学校総数の約四〇％は寺院を借用したものであり、約三〇％は民家の借用によっている"
+    }
+  },
+  {
+    "id": "school-027",
+    "genre": "school",
+    "text": "{江戸|えど}時代の終わりには、{寺子屋|てらこや}が{全国|ぜんこく}に{数万|すうまん}もあった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317590.htm",
+      "title": "学制百年史 四 小学校の普及と就学状況",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "寺子屋の発達普及は幕末においてすでに全国に及び、数万をもって数えられるまでになっていた"
+    }
+  },
+  {
+    "id": "school-028",
+    "genre": "school",
+    "text": "{明治|めいじ}のはじめ、{寺子屋|てらこや}の先生がそのまま小学校の先生になることも多かった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317590.htm",
+      "title": "学制百年史 四 小学校の普及と就学状況",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "多くの場合、いくつかの寺子屋・私塾を集めて一つの小学校をつくり、手習師匠を小学校教師に任命し、寺子をただちに小学校生徒としたのである"
+    }
+  },
+  {
+    "id": "school-029",
+    "genre": "school",
+    "text": "{寺子屋|てらこや}で{習|なら}うのは、おもに「読み・書き・{算|さん}」の3つだった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317589.htm",
+      "title": "学制百年史 三 小学校教育の内容と方法",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "寺子屋における読・書・算の三教科編成"
+    }
+  },
+  {
+    "id": "school-030",
+    "genre": "school",
+    "text": "{明治|めいじ}のはじめの小学校は、6か月ごとに「{級|きゅう}」が上がるしくみだった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317589.htm",
+      "title": "学制百年史 三 小学校教育の内容と方法",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "上下二等の小学を各八級に分け、下等八級より上等一級に至る毎級の授業期間を六か月とし"
+    }
+  },
+  {
+    "id": "school-031",
+    "genre": "school",
+    "text": "{明治|めいじ}のはじめの{授業|じゅぎょう}は、日曜日をのぞいて1日5時間、1週間で30時間だった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317589.htm",
+      "title": "学制百年史 三 小学校教育の内容と方法",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "毎週日曜日を除いて一日五時、一週三〇時の課程とし"
+    }
+  },
+  {
+    "id": "school-032",
+    "genre": "school",
+    "text": "今の中学校のしくみは、1947年4月に始まった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317744.htm",
+      "title": "学制百年史 一 新制中学校の発足と義務教育年限の延長",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "新制中学校は昭和二十二年四月から発足したが"
+    }
+  },
+  {
+    "id": "school-033",
+    "genre": "school",
+    "text": "できたばかりの{新制|しんせい}中学校には、えらんで学ぶ「自由研究」という{教科|きょうか}があった。",
+    "source": {
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317745.htm",
+      "title": "学制百年史 二 新制中学校の教育課程",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "必修教科と選択教科とに分けられ、前者は国語・社会・数学・理科・音楽・図画工作・体育および職業を基準とし、後者は外国語・習字・職業および自由研究を基準とすることと定められ"
+    }
+  },
+  {
+    "id": "school-034",
+    "genre": "school",
+    "text": "{授業|じゅぎょう}1こまの長さは、小学校が45分、中学校と高校が50分。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shotou/new-cs/senseiouen/mext_01497.html",
+      "title": "授業時数の弾力的な運用",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "１単位時間（小学校45分、中学校・高等学校50分）"
+    }
+  },
+  {
+    "id": "school-035",
+    "genre": "school",
+    "text": "2020年4月から、小学5・6年生は「{外国語|がいこくご}」を1年に70時間学んでいる。",
+    "source": {
+      "url": "https://www.pref.mie.lg.jp/common/content/000885948.pdf",
+      "title": "小学校外国語教育に関する資料",
+      "publisher": "三重県教育委員会",
+      "checked": "2026-12-03",
+      "quote": "2020年4月からの新小学校学習指導要領全面実施に伴い、小学校３・４年生を対象に「外国語活動」が年間35時間、５・６年生対象に「外国語」が年間70時間実施されます。"
+    }
+  },
+  {
+    "id": "school-036",
+    "genre": "school",
+    "text": "教科書がただになるしくみは1963年度の小学1年生から始まり、1969年度に小・中の全学年になった。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/1235098.htm",
+      "title": "教科書制度の概要 12．教科書無償給与制度",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "昭和38年度に小学校第1学年について実施され、以後、学年進行方式によって毎年拡大され、昭和44年度に小・中学校の全学年に無償給与が完成し"
+    }
+  },
+  {
+    "id": "school-037",
+    "genre": "school",
+    "text": "1951年度には、小学1年生に国語と算数の教科書がただで配られた。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/20260410-mxt_kyokasyo02-12.pdf",
+      "title": "コラム～義務教育教科書無償給与制度の意義を伝えるために～",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "教科書の無償給与が部分的に初めて実施されたのは，昭和 26 年度です。 「昭和 26 年度に入学する児童に対する教科用図書の給与に関する法律」に基づ き，小学校第１学年に入学する児童に対し，国語，算数の教科書が無償配布さ れました"
+    }
+  },
+  {
+    "id": "school-038",
+    "genre": "school",
+    "text": "新1年生の教科書は、1966年から、国がつくった紙{袋|ぶくろ}に入れてわたされてきた。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/20260410-mxt_kyokasyo02-12.pdf",
+      "title": "コラム～義務教育教科書無償給与制度の意義を伝えるために～",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "文部科学省では，昭和 41 年から，「義務教育教科書無償給与制度の意義」を 裏面に印刷した紙袋を作成し，小学校等に入学する新 1 年生の教科書をこの紙袋 に入れて"
+    }
+  },
+  {
+    "id": "school-039",
+    "genre": "school",
+    "text": "教科書の{裏表紙|うらびょうし}などには「{税金|ぜいきん}によって{無償|むしょう}で{支給|しきゅう}されています」という{文|ぶん}がある。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/20260410-mxt_kyokasyo02-12.pdf",
+      "title": "コラム～義務教育教科書無償給与制度の意義を伝えるために～",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "教科書の裏表紙等に「この教科書は，これからの日本を担う皆さ んへの期待をこめ，税金によって無償で支給されています。"
+    }
+  },
+  {
+    "id": "school-040",
+    "genre": "school",
+    "text": "2026年度用の小学校の教科書は、1{冊|さつ}あたり{平均|へいきん}461円。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/20260410-mxt_kyokasyo02-11.pdf",
+      "title": "表6 教科書1点当たりの平均定価（令和8年度用）ほか",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "表６ 教科書１点当たりの平均定価（令和８年度用） 区分 小学校用 中学校用 高等学校用 金額 461 617 932"
+    }
+  },
+  {
+    "id": "school-041",
+    "genre": "school",
+    "text": "2026年度用の教科書は、小・中・高などをあわせて1,489点もある。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/20260401-mxt_kyokasyo02-3.pdf",
+      "title": "付表3 教科書の種類数・点数（令和8年度用）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "（５）小・中・高・特別支援学校用教科書の合計 種類数（種） 点数（点） 合計 888 1,489"
+    }
+  },
+  {
+    "id": "school-042",
+    "genre": "school",
+    "text": "2026年度、国が{義務教育|ぎむきょういく}の教科書を買うお金は{約|やく}470{億|おく}円。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/1235098.htm",
+      "title": "教科書制度の概要 12．教科書無償給与制度",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "令和8年度政府予算には、義務教育教科書購入費として、約470億円が計上されています"
+    }
+  },
+  {
+    "id": "school-043",
+    "genre": "school",
+    "text": "学校のつくえの{天板|てんばん}は、1999年の新しい{規格|きかく}で、はば65cm・おく行き45cm{以上|いじょう}になった。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shisetu/shuppan/06051207/003.htm",
+      "title": "学校施設における木製家具の導入に関する調査研究 第2章 調査研究結果（2）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "新JIS規格（幅65センチメートル×奥行き45センチメートル以上）に対応している。（表2‐1）。この結果は、木製家具の導入時期が、新JIS規格への改正年（1999年）"
+    }
+  },
+  {
+    "id": "school-044",
+    "genre": "school",
+    "text": "ノートがB5からA4に大きくなったので、つくえを新しくしようと考えた学校もある。",
+    "source": {
+      "url": "https://www.mext.go.jp/a_menu/shisetu/shuppan/06051207/003.htm",
+      "title": "学校施設における木製家具の導入に関する調査研究 第2章 調査研究結果（2）",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "「ノートのサイズがB5からA4に移行したので机の更新を検討した」"
+    }
+  },
+  {
+    "id": "school-045",
+    "genre": "school",
+    "text": "フランスの{義務教育|ぎむきょういく}は、3さいから16さいまでの13年間。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20240604-mxt_chousa01-000036207_01.pdf",
+      "title": "諸外国の教育統計 令和6（2024）年版",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "義務教育は3～16歳の13年である（義務教育開始年齢は2019年度から6歳から3歳に引き下げられた）"
+    }
+  },
+  {
+    "id": "school-046",
+    "genre": "school",
+    "text": "イギリスの{義務教育|ぎむきょういく}は、5さいから16さいまでの11年間。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20240604-mxt_chousa01-000036207_01.pdf",
+      "title": "諸外国の教育統計 令和6（2024）年版",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "義務教育は5～16歳の11年である"
+    }
+  },
+  {
+    "id": "school-047",
+    "genre": "school",
+    "text": "ドイツの小学校にあたる「{基礎|きそ}学校」は、{多|おお}くの州で4年間。",
+    "source": {
+      "url": "https://www.mext.go.jp/content/20240604-mxt_chousa01-000036207_01.pdf",
+      "title": "諸外国の教育統計 令和6（2024）年版",
+      "publisher": "文部科学省",
+      "checked": "2026-12-03",
+      "quote": "初等教育は、基礎学校において4年間（一部の州は6年間）行われる"
+    }
+  },
+  {
+    "id": "school-049",
+    "genre": "school",
+    "text": "10月5日は「世界{教師|きょうし}デー」。世界中の先生をお{祝|いわ}いする日。",
+    "source": {
+      "url": "https://www.unesco.org/en/days/teachers",
+      "title": "World Teachers' Day",
+      "publisher": "UNESCO",
+      "checked": "2026-12-03",
+      "quote": "World Teachers’ Day is held annually on 5 October to celebrate all teachers around the globe."
+    }
+  },
+  {
+    "id": "school-050",
+    "genre": "school",
+    "text": "1月24日は、{国連|こくれん}が決めた「{教育|きょういく}の{国際|こくさい}デー」。",
+    "source": {
+      "url": "https://www.un.org/en/observances/education-day",
+      "title": "International Day of Education",
+      "publisher": "United Nations",
+      "checked": "2026-12-03",
+      "quote": "The United Nations General Assembly proclaimed 24 January as International Day of Education"
+    }
+  }
+]

@@ -1,7 +1,7 @@
 // 検索エンジン向けの静的ページを作る。
 // JS で雑学を出すトップページは、検索エンジンからは中身が見えないので、
 // 手書き雑学を1こずつ HTML に書き出し、ジャンルごとの一覧からリンクする。
-import { conclusion, esc, GENRES, genrePath, plain, postToXUrl, reportNo, ruby, triviaPath, X_LOGO } from "../../docs/js/shared.js";
+import { conclusion, esc, GENRES, genrePath, plain, postToXUrl, rarityTag, reportNo, ruby, triviaPath, X_LOGO } from "../../docs/js/shared.js";
 
 const SITE_NAME = "どうでもいい研究所";
 
@@ -45,8 +45,9 @@ ${canonical ? `<meta property="og:url" content="${esc(canonical)}">\n` : ""}<met
 ${body}
 </main>
 <footer class="site-foot">
-  <p class="phrase">ぜんぶの雑学に<wbr><span class="rb">出典<span class="rt" aria-hidden="true">しゅってん</span></span>があります。<wbr>生成AIは<wbr>使っていません。</p>
+  <p class="phrase">ぜんぶの雑学に<wbr><span class="rb">出典<span class="rt" aria-hidden="true">しゅってん</span></span>があります。</p>
   <p class="credit phrase">イラスト：<a href="https://www.irasutoya.com/">いらすとや</a>／<wbr>文字：M PLUS Rounded 1c</p>
+  <p class="ai-note phrase">雑学の「事実」は、<wbr>AIが作ったものでは<wbr>ありません。<wbr>ぜんぶ国や研究機関などの<wbr>資料にある事実で、<wbr>出典ページの原文を<wbr>1こずつ機械で<wbr>照らし合わせて<wbr>確かめています。<wbr>サイトの中で<wbr>AIは動いていません。</p>
 </footer>
 </div>
 </body>
@@ -66,7 +67,8 @@ export function triviaPage(t, { prev, next, siteUrl }) {
   const no = reportNo(t.id);
   const body = `
   <nav class="crumbs phrase" aria-label="現在地"><a href="../">研究所</a> › <a href="../${genrePath(t.genre)}">${esc(g.label)}</a> › 研究報告 No.${no}</nav>
-  <article class="card page-card">
+  <article class="card page-card${t.rarity && t.rarity !== "N" ? ` rare-${t.rarity.toLowerCase()}` : ""}">
+    ${t.rarity ? `<div class="card-rarity">${rarityTag(t.rarity)}</div>` : ""}
     <header class="card-head">
       <span class="card-no">研究報告 No.${no}</span>
       <span class="card-genre"><img src="../${g.icon}" alt="" width="20" height="20">${esc(g.label)}</span>
@@ -117,6 +119,60 @@ export function genrePage(genre, items, { siteUrl }) {
     title: `${plain(g.label)}の どうでもいい雑学 ${items.length}こ｜${SITE_NAME}`,
     description: `${plain(g.label)}の「へぇ〜、でもどうでもいい！」雑学を${items.length}こ。ぜんぶ出典つき。たとえば「${plain(items[0].text)}」`,
     path: genrePath(genre),
+    siteUrl,
+    body,
+    ogType: "website",
+  });
+}
+
+/** 雑学をさがすページ（さがすのは JS。JS がないときは一覧ページへ案内する） */
+export function searchPage({ siteUrl, total }) {
+  const body = `
+  <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › 雑学をさがす</nav>
+  <h1 class="page-title"><span class="phrase">雑学を<wbr>さがす <small>${total}こから</small></span></h1>
+  <form class="search-form" id="search-form" role="search" action="search.html">
+    <label for="q" class="search-label">ことばを入れてね（ひらがなでも見つかるぞ）</label>
+    <div class="search-row"><input type="search" id="q" name="q" autocomplete="off" placeholder="れい：きょうりゅう、ラーメン、気象庁"><button class="btn" type="submit">さがす</button></div>
+  </form>
+  <p class="search-status phrase" id="search-status" aria-live="polite">ことばを入れると、<wbr>ここに出るぞ。</p>
+  <ol class="genre-list search-results phrase" id="search-results"></ol>
+  <noscript><p class="phrase">さがすには JavaScript が<wbr>必要です。<wbr><a href="sources.html">出典元いちらん</a>や、<wbr>トップページの<wbr>ジャンル一覧からも<wbr>見られます。</p></noscript>
+  <p class="back phrase"><a href="sources.html">出典元いちらんへ</a></p>
+  <script type="module" src="../js/search.js"></script>`;
+  return layout({
+    title: `雑学をさがす｜${SITE_NAME}`,
+    description: `出典つきの「どうでもいい雑学」${total}こから、ことばでさがせます。`,
+    path: "w/search.html",
+    siteUrl,
+    body,
+    ogType: "website",
+  });
+}
+
+/** 出典元いちらん：どこの資料から、いくつ雑学を作ったか */
+export function sourcesPage(trivia, { siteUrl }) {
+  const by = new Map();
+  for (const t of trivia) {
+    const k = t.source.publisher.trim();
+    if (!by.has(k)) by.set(k, []);
+    by.get(k).push(t);
+  }
+  const groups = [...by.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "ja"));
+  const list = groups.map(([pub, items]) => `
+    <li><details><summary><span class="src-name">${esc(pub)}</span><span class="src-count">${items.length}こ</span></summary>
+      <ol class="genre-list phrase">${items.map((t) => `<li><a href="../${triviaPath(t.id)}">${ruby(t.text)}</a></li>`).join("")}</ol>
+    </details></li>`).join("");
+  const body = `
+  <nav class="crumbs" aria-label="現在地"><a href="../">研究所</a> › 出典元いちらん</nav>
+  <h1 class="page-title"><span class="phrase">出典元<wbr>いちらん <small>${groups.length}か所</small></span></h1>
+  <p class="page-lead phrase">ぜんぶの雑学は、<wbr>国や研究機関、<wbr>博物館などの<wbr>資料にある事実です。<wbr>出典ページの原文を<wbr>1こずつ機械で<wbr>照らし合わせて<wbr>確かめています。<wbr>名前をタップすると、<wbr>その資料から作った<wbr>雑学が見られます。</p>
+  <ol class="sources-list">${list}
+  </ol>
+  <p class="back phrase"><a href="search.html">雑学をさがす</a></p>`;
+  return layout({
+    title: `出典元いちらん（${groups.length}か所）｜${SITE_NAME}`,
+    description: `どうでもいい研究所の雑学${trivia.length}こは、ぜんぶ${groups.length}か所の公的機関・研究機関などの資料が出典です。`,
+    path: "w/sources.html",
     siteUrl,
     body,
     ogType: "website",

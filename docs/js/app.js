@@ -1,17 +1,24 @@
 // どうでもいい研究所 — 画面のうごき
 // 演出はブラウザの Web Animations API だけで作る（ライブラリなし）。点滅は使わない。
 import { randomComparison } from "./compare.js";
-import { GENRES as BASE_GENRES, conclusion, esc, plain, postToXUrl, reportNo, ruby, triviaPath } from "./shared.js";
+import { GENRES as BASE_GENRES, RARITIES, RARITY_KEYS, conclusion, drawRarity, esc, plain, postToXUrl, rarityTag, reportNo, ruby, triviaPath } from "./shared.js";
 
 const GENRES = { ...BASE_GENRES, compare: { label: "比べっこ", icon: "img/compare.webp" } };
 const KIND_LABEL = { length: "長さ", mass: "重さ", speed: "速さ", area: "広さ", energy: "エネルギー" };
-const COMPARE_SHARE = 0.4; // 比べっこを出す割合
+const COMPARE_SHARE = 0.4; // N（どうでもいい）が出たときに、比べっこを出す割合
 // 博士のセリフ。1行に入らないときに変な所で切れないよう、改行の位置を決めておく（\n）
 const SAYINGS = [
   "うむ！\n実にどうでもいい！", "けほっ…\nまた失敗…\u200Bいや、成功だ！", "これは学会で\n発表せねば。（しない）",
   "テストには\n出ないぞ。", "ふむ。\u200B明日だれかに\n話したまえ。", "すすけたが、\n出典はたしかだ。",
   "見たまえ！\nこの\u200B役に立たなさ！",
 ];
+// レア度が高いときの博士のセリフ（N と R はふだんのセリフ）
+const RARE_SAYINGS = {
+  R: ["ほう！\nこれはウケるぞ。", "だれかに\n話したくなるな。"],
+  SR: ["む、これは\n勉強になるぞ…", "しくみが\nわかってしまった…"],
+  SSR: ["なんと…\n役に立つ…\u200Bだと…!?", "ばかな…\u200B\nこの研究所で\n役に立つ報告が…!?"],
+};
+const ZUKAN_KEY = "dodemo-zukan"; // 見たことのある雑学の id（ずかん）
 // 博士の顔（いらすとや）
 const FACES = { idle: "img/hakase-smile.webp", hmm: "img/hakase-hmm.webp", fail: "img/hakase-fail.webp", laugh: "img/hakase-laugh.webp", cry: "img/hakase-cry.webp" };
 const REEL_H = 64; // .reel-item の高さ（CSS と同じ）
@@ -60,7 +67,7 @@ const EASE_BACK = "cubic-bezier(.34,1.56,.64,1)";
 const EASE_OUT = "cubic-bezier(.22,1,.36,1)";
 
 let data = null;
-let deck = [];
+const decks = {}; // レア度ごとの山札
 let busy = false;
 let current = null;
 
@@ -72,14 +79,39 @@ function shuffle(a) {
   return a;
 }
 
+// ガチャ：さきにレア度を決めてから、そのレア度の山札から1まいひく
 function nextResult() {
-  if (data.materials.length && Math.random() < COMPARE_SHARE) {
+  let rarity = drawRarity(Math.random());
+  if (rarity === "N" && data.materials.length && Math.random() < COMPARE_SHARE) {
     const c = randomComparison(data.materials);
-    if (c) return { type: "compare", genre: "compare", key: c.ids.join("×"), ...c };
+    if (c) return { type: "compare", genre: "compare", key: c.ids.join("×"), rarity: "N", ...c };
   }
-  if (deck.length === 0) deck = shuffle([...data.trivia]);
-  const t = deck.pop();
-  return { type: "trivia", genre: t.genre, key: t.id, text: t.text, sources: [t.source] };
+  if (!data.trivia.some((t) => t.rarity === rarity)) rarity = "N";
+  if (!decks[rarity]?.length) decks[rarity] = shuffle(data.trivia.filter((t) => t.rarity === rarity));
+  const t = decks[rarity].pop();
+  return { type: "trivia", genre: t.genre, key: t.id, rarity, text: t.text, sources: [t.source] };
+}
+
+// ---- ずかん（どのレア度を何こ見たか。保存できないブラウザでは、今回のあいだだけ数える）
+let zukanMemory = new Set();
+function loadZukan() {
+  try { return new Set(JSON.parse(localStorage.getItem(ZUKAN_KEY) ?? "[]")); } catch { return zukanMemory; }
+}
+function addZukan(id) {
+  const seen = loadZukan();
+  seen.add(id);
+  zukanMemory = seen;
+  try { localStorage.setItem(ZUKAN_KEY, JSON.stringify([...seen])); } catch { /* 保存できなくても動く */ }
+}
+function renderZukan() {
+  if (!data) return;
+  const seen = loadZukan();
+  const rows = RARITY_KEYS.map((k) => {
+    const all = data.trivia.filter((t) => t.rarity === k);
+    const got = all.filter((t) => seen.has(t.id)).length;
+    return `<li class="z-${k.toLowerCase()}"><b>${k}</b><span class="z-name">${RARITIES[k].name}</span><span class="z-count">${got}<small>／${all.length}</small></span><span class="z-rate">${RARITIES[k].rate}%</span></li>`;
+  });
+  $("zukan-list").innerHTML = rows.join("");
 }
 
 // ---- スロット
@@ -124,7 +156,10 @@ async function spinReels(finals) {
 
 // ---- 報告書カード
 function renderCard(r) {
-  $("card").classList.remove("empty");
+  const card = $("card");
+  card.classList.remove("empty", "rare-r", "rare-sr", "rare-ssr");
+  if (r.rarity !== "N") card.classList.add(`rare-${r.rarity.toLowerCase()}`);
+  $("card-rarity").innerHTML = rarityTag(r.rarity);
   $("card-no").textContent = `研究報告 No.${reportNo(r.key)}`;
   const g = GENRES[r.genre];
   const label = r.type === "compare" ? `比べっこ・${KIND_LABEL[r.kind]}` : g.label;
@@ -374,7 +409,7 @@ async function pull() {
     await play(card, [{ opacity: 0 }, { opacity: 1 }], { duration: 400 });
     card.getAnimations().forEach((a) => a.cancel());
     face("laugh");
-    say(pick(SAYINGS));
+    say(sayingFor(r));
   } else {
     say("けんきゅう中…");
     await spinReels(finals);
@@ -391,9 +426,11 @@ async function pull() {
     renderCard(r);
     await wait(1000); // 煙が晴れはじめたら、報告書が落ちてくる
     await dropCard(card);
-    face("laugh");
-    say(pick(SAYINGS));
+    face(r.rarity === "SSR" ? "hmm" : "laugh");
+    say(sayingFor(r));
   }
+  if (r.type === "trivia") addZukan(r.key);
+  renderZukan();
   $("card-actions").hidden = false;
   lever.classList.remove("pulled");
   lever.disabled = false;
@@ -401,6 +438,10 @@ async function pull() {
   if (card.getBoundingClientRect().top > window.innerHeight * 0.6) {
     card.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" });
   }
+}
+
+function sayingFor(r) {
+  return RARE_SAYINGS[r.rarity] ? pick(RARE_SAYINGS[r.rarity]) : pick(SAYINGS);
 }
 
 async function share() {
@@ -414,11 +455,36 @@ async function share() {
   } catch { /* キャンセルされたときは何もしない */ }
 }
 
+// 研究マシンが、指やマウスのほうへ磁石みたいに少しだけ引きよせられる。
+// はなすと、ぷるんと元にもどる。動きをへらす設定のときはしない。
+// （transform ではなく translate/rotate を使うので、ゆれのアニメーションとぶつからない）
+function magnet(el) {
+  const STRENGTH_X = 9, STRENGTH_Y = 8, TILT = 1.5;
+  const follow = (e) => {
+    if (reduceMotion()) return;
+    const r = el.getBoundingClientRect();
+    const dx = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (r.width / 2)));
+    const dy = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (r.height / 2)));
+    el.classList.add("magnet-on");
+    el.style.translate = `${(dx * STRENGTH_X).toFixed(1)}px ${(dy * STRENGTH_Y).toFixed(1)}px`;
+    el.style.rotate = `${(dx * TILT).toFixed(2)}deg`;
+  };
+  const release = () => {
+    el.classList.remove("magnet-on");
+    el.style.translate = "";
+    el.style.rotate = "";
+  };
+  el.addEventListener("pointermove", follow);
+  el.addEventListener("pointerdown", follow);
+  for (const ev of ["pointerleave", "pointerup", "pointercancel"]) el.addEventListener(ev, release);
+}
+
 async function init() {
   $("motion-toggle").addEventListener("click", toggleMotion);
   applyMotionUI();
   document.body.append($("smoke")); // ゆれる .page の外に出す（画面いっぱいに出すため）
   $("lever").addEventListener("click", pull);
+  magnet(document.querySelector(".machine"));
   $("again").addEventListener("click", () => { window.scrollTo({ top: 0, behavior: reduceMotion() ? "auto" : "smooth" }); pull(); });
   $("share").addEventListener("click", share);
   for (let i = 0; i < 3; i++) fillReel($(`reel${i}`), randomIcons(1));
@@ -427,6 +493,7 @@ async function init() {
     data = await res.json();
     $("count-trivia").textContent = data.trivia.length.toLocaleString("ja-JP");
     $("count-pairs").textContent = data.pairCount.toLocaleString("ja-JP");
+    renderZukan();
   } catch {
     face("cry");
     say("データが読めなかった…\nもう一度ひらいてみて。");

@@ -107,7 +107,11 @@ img { display: block; }
   display: flex; flex-direction: column; gap: 16px;
   background-image: radial-gradient(rgba(255,255,255,.18) 1.5px, transparent 1.6px);
   background-size: 12px 12px;
+  /* 磁石の動き：はなすと少し行きすぎてから、ぷるんと元にもどる */
+  transition: translate .45s cubic-bezier(.3, 1.6, .5, 1), rotate .45s cubic-bezier(.3, 1.6, .5, 1);
 }
+.machine.magnet-on { transition: translate .12s ease-out, rotate .12s ease-out; }
+.motion-calm .machine { translate: none !important; rotate: none !important; }
 .machine-label {
   font-weight: 800; font-size: 0.85rem; color: var(--white);
   display: flex; align-items: center; gap: 8px;
@@ -370,6 +374,7 @@ img { display: block; }
 .site-foot { margin: 32px 0 24px; font-size: 0.8rem; color: var(--ink-soft); text-align: center; line-height: 2.2; }
 .site-foot p { margin: 4px 0; }
 .credit { font-size: 0.75rem; }
+.ai-note { font-size: 0.68rem; opacity: 0.75; margin-top: 10px; line-height: 1.6; }
 
 /* ---------- 動きをへらす設定：ゆれ・煙・回転をやめて、ふわっと出すだけ ---------- */
 /* 「ひかえめ」のとき（スマホの「動きをへらす」設定、またはページの切りかえボタンで選んだとき）。
@@ -397,3 +402,78 @@ img { display: block; }
   .card-genre { font-size: 0.72rem; padding: 0 8px; }
   .card-genre img { display: none; }
 }
+
+/* ---------- レア度（役に立つほどレア）：点滅はしない。色とわくだけで見せる ---------- */
+.card-rarity { position: absolute; top: -14px; left: 14px; z-index: 2; }
+.card.empty .card-rarity { visibility: hidden; }
+.rarity-tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--white); color: var(--ink);
+  border: 2px solid var(--ink); border-radius: 999px;
+  padding: 1px 10px 1px 4px; font-size: 0.72rem; font-weight: 800; line-height: 1.5;
+  box-shadow: 2px 2px 0 var(--ink); white-space: nowrap;
+}
+.rarity-tag b {
+  background: #cfd6e0; border-radius: 999px; padding: 0 7px; font-size: 0.8rem; letter-spacing: 0.04em;
+}
+.rarity-r b { background: #9fe3d9; }
+.rarity-sr b { background: #b9c8ff; }
+.rarity-ssr b { background: linear-gradient(135deg, #ffe27a, #f5b800 55%, #ffe9a6); }
+.rarity-ssr { background: #fff6d6; }
+
+.card.rare-r { border-color: var(--lab); }
+.card.rare-sr { border-color: #4f6bd8; box-shadow: 4px 4px 0 #4f6bd8; }
+.card.rare-ssr {
+  border-color: #c99700; box-shadow: 4px 4px 0 #c99700, 0 0 0 6px #ffe9a6;
+  background-color: #fffbea;
+}
+.card.rare-ssr .card-no { color: #8a6500; }
+.page-card .card-rarity { top: -14px; }
+
+/* ずかん */
+.zukan {
+  background: var(--white); border: var(--line); border-radius: var(--r-card);
+  box-shadow: var(--shadow); padding: 14px 16px; margin-top: 24px;
+}
+.zukan h2 { margin: 0; font-size: 1.05rem; }
+.zukan-note { margin: 4px 0 10px; font-size: 0.78rem; opacity: 0.8; }
+.zukan-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.zukan-list li {
+  display: grid; grid-template-columns: 3.2em 1fr auto 3em; align-items: center; gap: 8px;
+  font-size: 0.85rem; border-bottom: 1px dashed #d6dde6; padding-bottom: 4px;
+}
+.zukan-list li:last-child { border-bottom: 0; }
+.zukan-list b { text-align: center; border-radius: 999px; background: #cfd6e0; font-size: 0.8rem; }
+.zukan-list .z-r b { background: #9fe3d9; }
+.zukan-list .z-sr b { background: #b9c8ff; }
+.zukan-list .z-ssr b { background: linear-gradient(135deg, #ffe27a, #f5b800 55%, #ffe9a6); }
+.z-count { font-weight: 800; font-variant-numeric: tabular-nums; }
+.z-count small { font-weight: 500; opacity: 0.7; }
+.z-rate { text-align: right; opacity: 0.7; font-variant-numeric: tabular-nums; }
+
+/* ---------- 雑学wiki：さがす・出典元いちらん ---------- */
+.wiki-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 14px; }
+.wiki-links a {
+  display: flex; align-items: center; justify-content: center; min-height: 48px;
+  background: var(--white); color: var(--ink); text-decoration: none; font-weight: 800;
+  border: var(--line); border-radius: var(--r-btn); box-shadow: 3px 3px 0 var(--ink); font-size: 0.92rem;
+}
+.search-form { margin: 8px 0 12px; }
+.search-label { display: block; font-size: 0.82rem; margin-bottom: 6px; }
+.search-row { display: flex; gap: 8px; }
+.search-row input {
+  flex: 1; min-width: 0; font: inherit; font-size: 1rem; padding: 10px 12px;
+  border: var(--line); border-radius: var(--r-btn); background: var(--white); color: var(--ink);
+}
+.search-row .btn { flex: none; }
+.search-status { font-size: 0.85rem; }
+.search-results .meta, .genre-list .meta { display: block; font-size: 0.72rem; opacity: 0.7; margin-top: 2px; }
+.search-results .rarity-tag { box-shadow: none; padding-right: 6px; font-size: 0.65rem; vertical-align: 2px; }
+.search-results .rarity-tag span { display: none; }
+.sources-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.sources-list details {
+  background: var(--white); border: 2px solid var(--ink); border-radius: 12px; padding: 8px 12px;
+}
+.sources-list summary { display: flex; justify-content: space-between; gap: 10px; cursor: pointer; font-weight: 800; }
+.src-name { overflow-wrap: anywhere; }
+.src-count { flex: none; font-variant-numeric: tabular-nums; opacity: 0.75; }

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "sky-001",
+    "genre": "sky",
+    "text": "ライト{兄弟|きょうだい}の{最初|さいしょ}の{飛行|ひこう}は1903年。たった12{秒|びょう}、36mだった。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "title": "1903 Wright Flyer",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "on December 17, 1903, making a 12-second flight, traveling 36 m (120 ft)"
+    }
+  },
+  {
+    "id": "sky-002",
+    "genre": "sky",
+    "text": "ライト{兄弟|きょうだい}は、どっちが先に{飛行機|ひこうき}に{乗|の}るかをコインで{決|き}めた。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "title": "1903 Wright Flyer",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "After winning the toss of a coin to determine which brother would make the first try"
+    }
+  },
+  {
+    "id": "sky-003",
+    "genre": "sky",
+    "text": "ライト{兄弟|きょうだい}は子どものころ、お父さんからゴムで飛ぶおもちゃのヘリコプターをもらった。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "title": "1903 Wright Flyer",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "In 1878 their father gave them a toy flying helicopter model powered by strands of twisted rubber"
+    }
+  },
+  {
+    "id": "sky-004",
+    "genre": "sky",
+    "text": "ライト{兄弟|きょうだい}の{初|はじ}めての{飛行機|ひこうき}には{車輪|しゃりん}がなく、そりのような{足|あし}がついていた。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "title": "1903 Wright Flyer",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "Non-wheeled, linear skids act as landing gear"
+    }
+  },
+  {
+    "id": "sky-005",
+    "genre": "sky",
+    "text": "ライト{兄弟|きょうだい}は{気象局|きしょうきょく}に聞いて、強い風がいつもふく{砂浜|すなはま}の町を{実験|じっけん}{場所|ばしょ}にえらんだ。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "title": "1903 Wright Flyer",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "An inquiry with the U.S. Weather Bureau identified Kitty Hawk, North Carolina, with its sandy, wide-open spaces and strong, steady winds as an optimal test site"
+    }
+  },
+  {
+    "id": "sky-006",
+    "genre": "sky",
+    "text": "ライト{兄弟|きょうだい}は1901年、{翼|つばさ}の{形|かたち}を{調|しら}べるために小さな{風洞|ふうどう}（風を送る{実験|じっけん}そうち）を自分たちで作った。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "title": "1903 Wright Flyer",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "They built a small wind tunnel in the fall of 1901"
+    }
+  },
+  {
+    "id": "sky-007",
+    "genre": "sky",
+    "text": "2021年、{火星|かせい}でヘリコプターが飛んだ。地球いがいの{惑星|わくせい}で{初|はじ}めて動力で飛んだ{航空機|こうくうき}だ。",
+    "source": {
+      "url": "https://www.nasa.gov/news-release/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/",
+      "title": "NASA’s Ingenuity Mars Helicopter Succeeds in Historic First Flight",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "April 19, 2021, during the first instance of powered, controlled flight on another planet"
+    }
+  },
+  {
+    "id": "sky-008",
+    "genre": "sky",
+    "text": "{火星|かせい}ヘリコプターの{初|はじ}めての{飛行|ひこう}は39.1{秒|びょう}。高さ3mまで上がった。",
+    "source": {
+      "url": "https://www.nasa.gov/news-release/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/",
+      "title": "NASA’s Ingenuity Mars Helicopter Succeeds in Historic First Flight",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "climbed to its prescribed maximum altitude of 10 feet (3 meters) and maintained a stable hover for 30 seconds. It then descended, touching back down on the surface of Mars after logging a total of 39.1 seconds of flight"
+    }
+  },
+  {
+    "id": "sky-009",
+    "genre": "sky",
+    "text": "{火星|かせい}ヘリコプターには、ライト{兄弟|きょうだい}の{飛行機|ひこうき}の{翼|つばさ}の{布|ぬの}が小さく切ってつけてあった。",
+    "source": {
+      "url": "https://www.nasa.gov/news-release/nasa-ingenuity-mars-helicopter-prepares-for-first-flight/",
+      "title": "NASA Ingenuity Mars Helicopter Prepares for First Flight",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "A small amount of the material that covered one of the wings of the Wright brothers’ aircraft, known as the Flyer, during the first flight is now aboard Ingenuity"
+    }
+  },
+  {
+    "id": "sky-010",
+    "genre": "sky",
+    "text": "{火星|かせい}ヘリコプターが飛んだ場所は「ライト{兄弟|きょうだい}{飛行場|ひこうじょう}」と名づけられた。",
+    "source": {
+      "url": "https://www.nasa.gov/news-release/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/",
+      "title": "NASA’s Ingenuity Mars Helicopter Succeeds in Historic First Flight",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "this first of many airfields on other worlds will now be known as Wright Brothers Field"
+    }
+  },
+  {
+    "id": "sky-011",
+    "genre": "sky",
+    "text": "{火星|かせい}ヘリコプターは5回まで飛ぶ{予定|よてい}だったのに、{約|やく}3年で72回も飛んだ。",
+    "source": {
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/",
+      "title": "Ingenuity Mars Helicopter",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "no more than five test flights in 30 days, the helicopter eventually completed 72 flights across nearly three years"
+    }
+  },
+  {
+    "id": "sky-012",
+    "genre": "sky",
+    "text": "地球で{約|やく}1.8kgの{火星|かせい}ヘリコプターは、{火星|かせい}では0.68kg分の{重|おも}さしかない。",
+    "source": {
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/",
+      "title": "Ingenuity Mars Helicopter",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "Weight 4 pounds on Earth (1.81 kilograms on Mars); 1.5 pounds on Mars (.68 kilograms)"
+    }
+  },
+  {
+    "id": "sky-013",
+    "genre": "sky",
+    "text": "ライト{兄弟|きょうだい}の{飛行機|ひこうき}の木のかけらは、アポロ11{号|ごう}で月まで行って帰ってきた。",
+    "source": {
+      "url": "https://www.nasa.gov/news-release/nasa-ingenuity-mars-helicopter-prepares-for-first-flight/",
+      "title": "NASA Ingenuity Mars Helicopter Prepares for First Flight",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "The Apollo 11 crew flew a different piece of the material, along with a small splinter of wood from the Wright Flyer, to the Moon and back"
+    }
+  },
+  {
+    "id": "sky-014",
+    "genre": "sky",
+    "text": "{気球|ききゅう}で{初|はじ}めて空を飛んだ生き物は、ヒツジとアヒルとニワトリ。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/experience-fait-versailles-le-19-sept-1783/nasm_A19680120000",
+      "title": "Expérience fait à Versailles le 19 Sept 1783",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "The first living creatures to fly, a duck, a rooster, and a sheep, ventured aloft in a wicker cage dangling beneath the balloon"
+    }
+  },
+  {
+    "id": "sky-015",
+    "genre": "sky",
+    "text": "アメリカの{管制|かんせい}は、1日に44,000{便|びん}{以上|いじょう}の{飛行機|ひこうき}を{案内|あんない}している（2024年度）。",
+    "source": {
+      "url": "https://www.faa.gov/air_traffic/by_the_numbers",
+      "title": "Air Traffic By The Numbers",
+      "publisher": "Federal Aviation Administration (FAA)",
+      "checked": "2026-12-03",
+      "quote": "provides service to more than 44,000 flights and more than 3 million airline passengers across more than 29 million square miles of airspace. With an airspace system as vast and complex as ours, it is helpful to have an easy-to-reference source for relevant facts and information. View the infographic below for a glimpse into ATO , or for more information, see Air Traffic by the Numbers ( PDF ) . * based on FY24 figures"
+    }
+  },
+  {
+    "id": "sky-016",
+    "genre": "sky",
+    "text": "リンドバーグの{飛行機|ひこうき}は前の{窓|まど}がなく、{潜望鏡|せんぼうきょう}か横の{窓|まど}でしか前が見えなかった。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/ryan-nyp-spirit-st-louis-charles-lindbergh/nasm_A19280021000",
+      "title": "Ryan NYP Spirit of St. Louis",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "The pilot could see forward only by means of a periscope or by turning the aircraft to look out of a side window"
+    }
+  },
+  {
+    "id": "sky-017",
+    "genre": "sky",
+    "text": "1927年、リンドバーグは1人でニューヨークからパリまで、33{時間|じかん}30分飛びつづけた。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/ryan-nyp-spirit-st-louis-charles-lindbergh/nasm_A19280021000",
+      "title": "Ryan NYP Spirit of St. Louis",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "Lindbergh took off for Paris alone, on the morning of May 20, 1927. Thirty-three hours, 30 minutes, and 3,610 miles later he landed safely at Le Bourget Field"
+    }
+  },
+  {
+    "id": "sky-018",
+    "genre": "sky",
+    "text": "ボーイング707のもとになった{試作機|しさくき}は、大ぜいの見物人の前で{機体|きたい}をくるっと横に回してみせた。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/boeing-367-80-jet-transport/nasm_A19730272000",
+      "title": "Boeing 367-80 Jet Transport",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "barrel-rolled the Dash 80 over the lake in full view of thousands of astonished spectators"
+    }
+  },
+  {
+    "id": "sky-019",
+    "genre": "sky",
+    "text": "1979年、人の力だけで飛ぶ{飛行機|ひこうき}が、イギリスとフランスの間の海をわたった。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/maccready-gossamer-albatross/nasm_A19810428000",
+      "title": "MacCready \"Gossamer Albatross\"",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "On June 12, 1979, the Gossamer Albatross, with Bryan Allen as pilot, became the first human-powered aircraft to fly across the English Channel"
+    }
+  },
+  {
+    "id": "sky-020",
+    "genre": "sky",
+    "text": "人力{飛行機|ひこうき}ゴッサマー・アルバトロスは{翼|つばさ}のはば28.6mなのに、{重|おも}さは31.8kgしかない。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/maccready-gossamer-albatross/nasm_A19810428000",
+      "title": "MacCready \"Gossamer Albatross\"",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "Wingspan: 28.6 m (93 ft 10 in) Length: 15.4 m (50 ft 6 in) Height: 5 m (16 ft 4 in) Weight, empty: 31.8 kg"
+    }
+  },
+  {
+    "id": "sky-021",
+    "genre": "sky",
+    "text": "ローターが1つの、{実用的|じつようてき}なヘリコプターが世界で{初|はじ}めて飛んだのは1939年。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/model-static-sikorsky-vs-300/nasm_A19600140000",
+      "title": "Model, Static, Sikorsky VS-300",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "the VS-300 was the first practical single-rotor helicopter in the world and the first successful American helicopter. Though it first flew on September 14, 1939"
+    }
+  },
+  {
+    "id": "sky-022",
+    "genre": "sky",
+    "text": "音より{速|はや}く飛んだ{初|はじ}めての{飛行機|ひこうき}には、パイロットの{奥|おく}さんの名前がついていた。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/bell-x-1/nasm_A19510007000",
+      "title": "Bell X-1 Glamorous Glennis",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife"
+    }
+  },
+  {
+    "id": "sky-023",
+    "genre": "sky",
+    "text": "1986年、{燃料|ねんりょう}を{一度|いちど}も足さずに世界を1周した{飛行機|ひこうき}がある。かかったのは9日間。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/rutan-voyager/nasm_A19880548000",
+      "title": "Rutan Voyager",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "On December 23, 1986, Voyager completed the first nonstop, non-refueled flight around the world. Voyager, a unique aircraft constructed almost entirely of lightweight graphite-honeycomb composite materials and laden with fuel, lifted from Edwards AFB, California at 8:01:44 a.m., Pacific Standard Time, on Dec. 14 1986, and returned 9 days later"
+    }
+  },
+  {
+    "id": "sky-024",
+    "genre": "sky",
+    "text": "世界1周{飛行機|ひこうき}ボイジャーは、{金属|きんぞく}を使わずに作られ、{機体|きたい}は425kgしかない。",
+    "source": {
+      "url": "https://airandspace.si.edu/collection-objects/rutan-voyager/nasm_A19880548000",
+      "title": "Rutan Voyager",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "checked": "2026-12-03",
+      "quote": "The entire airframe was constructed without using metal, and weighs only 425 kilograms"
+    }
+  },
+  {
+    "id": "sky-025",
+    "genre": "sky",
+    "text": "NASAの{超音速機|ちょうおんそくき}X-59には前の{窓|まど}がない。カメラの{画面|がめん}で前を見る。",
+    "source": {
+      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/nasas-x-59-completes-first-flight-prepares-for-more-flight-testing/",
+      "title": "NASA's X-59 Completes First Flight, Prepares for More Flight Testing",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "The cockpit sits mid-fuselage, with no forward-facing window. Instead, NASA developed an eXternal Vision System"
+    }
+  },
+  {
+    "id": "sky-026",
+    "genre": "sky",
+    "text": "X-59は、{超音速|ちょうおんそく}で飛んでも「ドーン」ではなく、小さな「トン」という音ですむように作られた。",
+    "source": {
+      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/nasas-x-59-completes-first-flight-prepares-for-more-flight-testing/",
+      "title": "NASA's X-59 Completes First Flight, Prepares for More Flight Testing",
+      "publisher": "NASA",
+      "checked": "2026-12-03",
+      "quote": "reducing loud sonic booms to sonic thumps barely audible on the ground"
+    }
+  },
+  {
+    "id": "sky-027",
+    "genre": "sky",
+    "text": "{飛行機雲|ひこうきぐも}は、けむりではない。ほとんどが{氷|こおり}のつぶでできている。",
+    "source": {
+      "url": "https://www.earthdata.nasa.gov/news/feature-articles/trail-contrails",
+      "title": "On the Trail of Contrails",
+      "publisher": "NASA Earthdata",
+      "checked": "2026-12-03",
+      "quote": "in reality they are mostly ice crystals"
+    }
+  },
+  {
+    "id": "sky-028",
+    "genre": "sky",
+    "text": "{飛行機|ひこうき}には4つの力がはたらく。もち上げる力、{重|おも}さ、前に進む力、空気のじゃまする力だ。",
+    "source": {
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "title": "Lift to Drag Ratio",
+      "publisher": "NASA Glenn Research Center",
+      "checked": "2026-12-03",
+      "quote": "There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag"
+    }
+  },
+  {
+    "id": "sky-029",
+    "genre": "sky",
+    "text": "{飛行機|ひこうき}は{向|む}かい風がふくと、{翼|つばさ}がもち上げる力（{揚力|ようりょく}）が大きくなる。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/kouku/2_kannsoku/23_draw/index8.html",
+      "title": "（参考）航空機の離着陸時における風との関わり",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "航空機は向かい風の増加によって揚力が大きくなり"
+    }
+  },
+  {
+    "id": "sky-030",
+    "genre": "sky",
+    "text": "{大型|おおがた}ジェット{機|き}は300トン{以上|いじょう}あっても、{翼|つばさ}の力で{浮|う}かんでいる。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/jaxas/no078/01.html",
+      "title": "対談「大空を飛躍する」",
+      "publisher": "宇宙航空研究開発機構（JAXA）",
+      "checked": "2026-12-03",
+      "quote": "大型ジェット機は搭乗者を入れて300トン以上の重さになりますが、その重さを揚力が浮かせますから"
+    }
+  },
+  {
+    "id": "sky-031",
+    "genre": "sky",
+    "text": "{翼|つばさ}の上がわのふくらみは「キャンバー」という。上向きの力を大きくするしかけだ。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/jaxas/no078/01.html",
+      "title": "対談「大空を飛躍する」",
+      "publisher": "宇宙航空研究開発機構（JAXA）",
+      "checked": "2026-12-03",
+      "quote": "これをキャンバーと呼ぶんです。翼のキャンバーによってより大きな上向きの揚力を発生させる"
+    }
+  },
+  {
+    "id": "sky-032",
+    "genre": "sky",
+    "text": "{揚力|ようりょく}はスピードの2{乗|じょう}に{比例|ひれい}する。{速|はや}さが2倍なら、もち上げる力は4倍。",
+    "source": {
+      "url": "https://www.aero.jaxa.jp/topics/column/0269.html",
+      "title": "飛行機の窓からの景色",
+      "publisher": "JAXA航空技術部門",
+      "checked": "2026-12-03",
+      "quote": "揚力は速度の2乗に比例する"
+    }
+  },
+  {
+    "id": "sky-033",
+    "genre": "sky",
+    "text": "空にも道がある。{高速道路|こうそくどうろ}にあたる空の道は「{航空路|こうくうろ}」という。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/jans/jobs/check_flight.html",
+      "title": "空の安全を守るツバサノシゴト（飛行検査のシゴト）",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "例えると高速道路にあたるのが「航空路」"
+    }
+  },
+  {
+    "id": "sky-034",
+    "genre": "sky",
+    "text": "空の道を{点検|てんけん}する{専用|せんよう}の{飛行機|ひこうき}が6{機|き}あり、日本中を飛び回っている。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/jans/jobs/check_flight.html",
+      "title": "空の安全を守るツバサノシゴト（飛行検査のシゴト）",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "６機の航空機で北は北海道から南は沖縄諸島までと日本中の空を飛び回りながら、全国にある空港や無線施設からの電波の受かり具合を確認し、空の道（航空路、飛行の方式）を点検する"
+    }
+  },
+  {
+    "id": "sky-035",
+    "genre": "sky",
+    "text": "空では、東へ{向|む}かう{飛行機|ひこうき}は1000フィートの{奇数倍|きすうばい}、西へは{偶数倍|ぐうすうばい}の高さを飛ぶ。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/haneda/archive/sp/column/control.html",
+      "title": "管制の取り組み - 羽田空港のこれから",
+      "publisher": "国土交通省",
+      "checked": "2026-12-03",
+      "quote": "主に東行きが1000フィートの奇数倍の高度を、西行きが偶数倍の高度を飛ぶ"
+    }
+  },
+  {
+    "id": "sky-036",
+    "genre": "sky",
+    "text": "{管制官|かんせいかん}とパイロットの話し{言葉|ことば}は、日本の空港でも{英語|えいご}がきほん。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/haneda/archive/sp/column/control.html",
+      "title": "管制の取り組み - 羽田空港のこれから",
+      "publisher": "国土交通省",
+      "checked": "2026-12-03",
+      "quote": "管制業務の共通語は英語。ですから管制塔内では、すべてのやりとりが原則英語で行われています"
+    }
+  },
+  {
+    "id": "sky-037",
+    "genre": "sky",
+    "text": "{羽田|はねだ}空港の{管制塔|かんせいとう}は高さ{約|やく}116mで、日本一高い{管制塔|かんせいとう}。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/haneda/archive/sp/column/control.html",
+      "title": "管制の取り組み - 羽田空港のこれから",
+      "publisher": "国土交通省",
+      "checked": "2026-12-03",
+      "quote": "羽田空港の管制塔は約116ｍと日本一高く"
+    }
+  },
+  {
+    "id": "sky-038",
+    "genre": "sky",
+    "text": "{羽田|はねだ}空港のD{滑走路|かっそうろ}の一部は、{多摩川|たまがわ}の水が流れるように{柱|はしら}の上にのっている。",
+    "source": {
+      "url": "https://www.pa.ktr.mlit.go.jp/haneda/haneda/01-gaiyou/saikakucho/saikakucho.pdf",
+      "title": "D滑走路プロジェクト概要",
+      "publisher": "国土交通省 関東地方整備局",
+      "checked": "2026-12-03",
+      "quote": "多摩川の通水性を確保するための桟橋構造"
+    }
+  },
+  {
+    "id": "sky-039",
+    "genre": "sky",
+    "text": "{羽田|はねだ}のD{滑走路|かっそうろ}に使った{鉄|てつ}は47万トン。東京タワー{約|やく}110本分。",
+    "source": {
+      "url": "https://www.pa.ktr.mlit.go.jp/haneda/haneda/01-gaiyou/saikakucho/saikakucho.pdf",
+      "title": "D滑走路プロジェクト概要",
+      "publisher": "国土交通省 関東地方整備局",
+      "checked": "2026-12-03",
+      "quote": "使用鋼材量は47万t（東京タワー約110基分相当）"
+    }
+  },
+  {
+    "id": "sky-040",
+    "genre": "sky",
+    "text": "日本の{飛行機|ひこうき}には、国が{決|き}めた「JA」から始まる{番号|ばんごう}がつく。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/koku_tk1_000038.html",
+      "title": "よくある質問（FAQ）航空機登録",
+      "publisher": "国土交通省 航空局",
+      "checked": "2026-12-03",
+      "quote": "「航空機の登録記号」は、新規登録時に国が付与する記号番号のことで、「ＪＡ〇〇〇〇」と表記されます"
+    }
+  },
+  {
+    "id": "sky-041",
+    "genre": "sky",
+    "text": "日本の{飛行機|ひこうき}の{番号|ばんごう}には、アルファベットのI・O・Sを使わない{決|き}まりがある。",
+    "source": {
+      "url": "https://www.mlit.go.jp/common/001080672.pdf",
+      "title": "登録記号取扱規則（抜粋）",
+      "publisher": "国土交通省",
+      "checked": "2026-12-03",
+      "quote": "ローマ字については「I」、「O」、「S」、「CC」、「JA」を含むものは使用できない"
+    }
+  },
+  {
+    "id": "sky-042",
+    "genre": "sky",
+    "text": "外で飛ばす100g{以上|いじょう}のドローンは、国への{登録|とうろく}が{必要|ひつよう}。",
+    "source": {
+      "url": "https://www.mlit.go.jp/koku/drone/",
+      "title": "無人航空機登録ポータルサイト",
+      "publisher": "国土交通省",
+      "checked": "2026-12-03",
+      "quote": "登録の対象となりますか？ A 屋外を飛行させる100g以上のすべてのドローン・ラジコン機が対象です"
+    }
+  },
+  {
+    "id": "sky-043",
+    "genre": "sky",
+    "text": "日本人が日本で{初|はじ}めて{飛行機|ひこうき}で飛んだ{記録|きろく}は、4分間で{約|やく}3km（1910年）。",
+    "source": {
+      "url": "https://www.ndl.go.jp/kaleido/entry/5/1.html",
+      "title": "第1章 日本人、初飛行へ（本の万華鏡 ようこそ、空へ）",
+      "publisher": "国立国会図書館",
+      "checked": "2026-12-03",
+      "quote": "1910(明治43)年12月19日、東京・代々木練兵場において、陸軍軍人で臨時軍用気球研究会の委員の徳川好敏と日野熊蔵が、日本人による国内初の動力付き飛行機での飛行に成功したことを報じている新聞記事です。最初に、徳川が海外派遣先のフランスで購入したアンリ・ファルマン式飛行機で試験飛行を行いました。初飛行の記録は、最高高度70ｍ、時速53ｋｍで、飛行距離約3ｋｍ、飛行時間4分でした"
+    }
+  },
+  {
+    "id": "sky-044",
+    "genre": "sky",
+    "text": "1931年、4人乗りの{飛行機|ひこうき}に「エア・ガール」が{乗|の}り、お客さんに{紅茶|こうちゃ}などを出した。",
+    "source": {
+      "url": "https://www.ndl.go.jp/kaleido/entry/5/2.html",
+      "title": "第2章 航空産業の発展・新記録への挑戦（本の万華鏡 ようこそ、空へ）",
+      "publisher": "国立国会図書館",
+      "checked": "2026-12-03",
+      "quote": "1931(昭和6)年4月に「エア・ガール」を4人乗りの飛行機に搭乗させ、乗客に軽食や紅茶などを提供しました"
+    }
+  },
+  {
+    "id": "sky-045",
+    "genre": "sky",
+    "text": "1937年、{飛行機|ひこうき}の{客室|きゃくしつ}{係|がかり}10人の{募集|ぼしゅう}に、2,000人{以上|いじょう}が{応募|おうぼ}した。",
+    "source": {
+      "url": "https://www.ndl.go.jp/kaleido/entry/5/2.html",
+      "title": "第2章 航空産業の発展・新記録への挑戦（本の万華鏡 ようこそ、空へ）",
+      "publisher": "国立国会図書館",
+      "checked": "2026-12-03",
+      "quote": "1937（昭和12年）10月には 日本航空輸送株式会社により本格的に実施されました。このときは神風号が東京-ロンドン間の国際記録を達成した直後ということもあり、10名の募集に対し2,000人以上の応募"
+    }
+  },
+  {
+    "id": "sky-046",
+    "genre": "sky",
+    "text": "日本で{初|はじ}めての{航空|こうくう}{切手|きって}は1929年。{芦ノ湖|あしのこ}の上を飛ぶ{飛行機|ひこうき}がえがかれた。",
+    "source": {
+      "url": "https://www.ndl.go.jp/kaleido/entry/5/2.html",
+      "title": "第2章 航空産業の発展・新記録への挑戦（本の万華鏡 ようこそ、空へ）",
+      "publisher": "国立国会図書館",
+      "checked": "2026-12-03",
+      "quote": "1929（昭和4）年10月6日には初の航空切手が発行されました。この切手には芦ノ湖上空を飛ぶ日本航空輸送機が描かれ"
+    }
+  },
+  {
+    "id": "sky-047",
+    "genre": "sky",
+    "text": "{夏目漱石|なつめそうせき}は{飛行機|ひこうき}ショーが中止になり、日記に「おどろくべき{無責任|むせきにん}なり」と書いた。",
+    "source": {
+      "url": "https://www.ndl.go.jp/kaleido/entry/5/3.html",
+      "title": "第3章 皆があこがれた飛行機（本の万華鏡 ようこそ、空へ）",
+      "publisher": "国立国会図書館",
+      "checked": "2026-12-03",
+      "quote": "5月25日の日記には「わざわざ案内をして理由もなく中止す。驚ろくべき無責任なり"
+    }
+  },
+  {
+    "id": "sky-048",
+    "genre": "sky",
+    "text": "日本で{初|はじ}めての{模型|もけい}{飛行機|ひこうき}の大会は、1911年に大阪の中之島{公園|こうえん}で開かれた。",
+    "source": {
+      "url": "https://www.ndl.go.jp/kaleido/entry/5/3.html",
+      "title": "第3章 皆があこがれた飛行機（本の万華鏡 ようこそ、空へ）",
+      "publisher": "国立国会図書館",
+      "checked": "2026-12-03",
+      "quote": "1911（明治44）年7月には大阪の中之島公園で日本初の模型飛行機の競技会が開かれ"
+    }
+  },
+  {
+    "id": "sky-049",
+    "genre": "sky",
+    "text": "{二宮忠八|にのみやちゅうはち}は1891年、ゴムを使った「カラス{型|がた}{飛行器|ひこうき}」を飛ばすのに{成功|せいこう}した。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R2-01507.html",
+      "title": "Hiko Jinja Shrine（飛行神社）",
+      "publisher": "観光庁 多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "固定翼のゴム製の「カラス型飛行器」を作り、1891年にその飛行に成功しました"
+    }
+  },
+  {
+    "id": "sky-050",
+    "genre": "sky",
+    "text": "{二宮忠八|にのみやちゅうはち}は、虫の名前がついた「{玉虫型|たまむしがた}{飛行器|ひこうき}」も作った。",
+    "source": {
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R2-01507.html",
+      "title": "Hiko Jinja Shrine（飛行神社）",
+      "publisher": "観光庁 多言語解説文データベース",
+      "checked": "2026-12-03",
+      "quote": "1893年に、尾翼がなく人が乗れる複葉機モデルである「玉虫型飛行器」を作りました"
+    }
+  }
+]

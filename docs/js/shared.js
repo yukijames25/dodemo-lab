@@ -17,6 +17,15 @@ export const GENRES = {
   money: { label: "おかね", icon: "img/money.webp" },
   history: { label: "れきし", icon: "img/history.webp" },
   sports: { label: "スポーツ", icon: "img/sports.webp" },
+  dino: { label: "きょうりゅう・\u200Bかせき", icon: "img/dino.webp" },
+  weather: { label: "てんき", icon: "img/weather.webp" },
+  earth: { label: "ちきゅう・\u200Bいし", icon: "img/earth.webp" },
+  energy: { label: "でんき・\u200Bエネルギー", icon: "img/energy.webp" },
+  sky: { label: "ひこうき", icon: "img/sky.webp" },
+  tech: { label: "ロボット・\u200Bコンピュータ", icon: "img/tech.webp" },
+  art: { label: "おんがく・\u200Bびじゅつ", icon: "img/art.webp" },
+  school: { label: "がっこう", icon: "img/school.webp" },
+  post: { label: "ゆうびん・\u200Bでんわ", icon: "img/post.webp" },
 };
 
 export const esc = (s) =>
@@ -62,6 +71,27 @@ export function conclusion(key) {
 }
 
 /** 手書き雑学1つぶんの静的ページの場所（サイトのルートからの相対パス） */
+// ---- レア度（ガチャ）：役に立つほどレア。rate は出る確率（%）
+export const RARITIES = {
+  N: { name: "どうでもいい", rate: 60 },
+  R: { name: "ウケる", rate: 25 },
+  SR: { name: "ためになる", rate: 12 },
+  SSR: { name: "役に立つ", rate: 3 },
+};
+export const RARITY_KEYS = Object.keys(RARITIES);
+/** 0以上1未満の数 u から、確率どおりにレア度を1つ決める */
+export function drawRarity(u) {
+  let acc = 0;
+  for (const k of RARITY_KEYS) {
+    acc += RARITIES[k].rate / 100;
+    if (u < acc) return k;
+  }
+  return "N";
+}
+/** カードの角につけるレア度の札 */
+export const rarityTag = (k) =>
+  `<span class="rarity-tag rarity-${k.toLowerCase()}"><b>${k}</b><span>${RARITIES[k].name}</span></span>`;
+
 export const triviaPath = (id) => `r/${id}.html`;
 export const genrePath = (genre) => `g/${genre}.html`;
 

@@ -75,6 +75,7 @@
     <section class="result" aria-live="polite">
       <div class="smoke" id="smoke" aria-hidden="true"></div>
       <article class="card empty" id="card">
+        <div class="card-rarity" id="card-rarity"></div>
         <header class="card-head">
           <span class="card-no" id="card-no">研究報告 No.----</span>
           <span class="card-genre" id="card-genre">まだない</span>
@@ -96,8 +97,15 @@
       </div>
     </section>
 
+    <section class="zukan" aria-labelledby="zukan-title">
+      <h2 id="zukan-title">ずかん</h2>
+      <p class="zukan-note phrase">役に立つ報告ほど<wbr>レアだぞ。<wbr>見た数／ぜんぶの数と、<wbr>出る確率。</p>
+      <ul class="zukan-list" id="zukan-list"></ul>
+    </section>
+
     <nav class="genre-nav" aria-label="ジャンルべつ 研究報告いちらん">
       <h2><span class="rb">研究<span class="rt" aria-hidden="true">けんきゅう</span></span>報告<wbr>いちらん</h2>
+      <p class="wiki-links"><a href="w/search.html">雑学をさがす</a><a href="w/sources.html">出典元いちらん</a></p>
       <ul>
         <li><a href="g/animal.html"><img src="img/animal.webp" alt="" width="40" height="40">どうぶつ</a></li>
         <li><a href="g/food.html"><img src="img/food.webp" alt="" width="40" height="40">たべもの</a></li>
@@ -114,6 +122,15 @@
         <li><a href="g/money.html"><img src="img/money.webp" alt="" width="40" height="40"><span class="phrase">おかね</span></a></li>
         <li><a href="g/history.html"><img src="img/history.webp" alt="" width="40" height="40"><span class="phrase">れきし</span></a></li>
         <li><a href="g/sports.html"><img src="img/sports.webp" alt="" width="40" height="40"><span class="phrase">スポーツ</span></a></li>
+        <li><a href="g/dino.html"><img src="img/dino.webp" alt="" width="40" height="40"><span class="phrase">きょうりゅう・<wbr>かせき</span></a></li>
+        <li><a href="g/weather.html"><img src="img/weather.webp" alt="" width="40" height="40"><span class="phrase">てんき</span></a></li>
+        <li><a href="g/earth.html"><img src="img/earth.webp" alt="" width="40" height="40"><span class="phrase">ちきゅう・<wbr>いし</span></a></li>
+        <li><a href="g/energy.html"><img src="img/energy.webp" alt="" width="40" height="40"><span class="phrase">でんき・<wbr>エネルギー</span></a></li>
+        <li><a href="g/sky.html"><img src="img/sky.webp" alt="" width="40" height="40"><span class="phrase">ひこうき</span></a></li>
+        <li><a href="g/tech.html"><img src="img/tech.webp" alt="" width="40" height="40"><span class="phrase">ロボット・<wbr>コンピュータ</span></a></li>
+        <li><a href="g/art.html"><img src="img/art.webp" alt="" width="40" height="40"><span class="phrase">おんがく・<wbr>びじゅつ</span></a></li>
+        <li><a href="g/school.html"><img src="img/school.webp" alt="" width="40" height="40"><span class="phrase">がっこう</span></a></li>
+        <li><a href="g/post.html"><img src="img/post.webp" alt="" width="40" height="40"><span class="phrase">ゆうびん・<wbr>でんわ</span></a></li>
       </ul>
     </nav>
   </main>
@@ -121,7 +138,8 @@
   <footer class="site-foot">
     <p class="phrase">ぜんぶの雑学に<wbr><span class="rb">出典<span class="rt" aria-hidden="true">しゅってん</span></span>があります。<br>数字は<wbr><span class="rb">出典<span class="rt" aria-hidden="true">しゅってん</span></span>のページで<wbr>確かめた日の<wbr>ものです。</p>
     <p>収録：<span id="count-trivia">-</span>この雑学 ＋ <span id="count-pairs">-</span>通りの比べっこ</p>
-    <p class="credit phrase">生成AIは<wbr>使っていません。<br>イラスト：<a href="https://www.irasutoya.com/">いらすとや</a>／<wbr>文字：M PLUS Rounded 1c</p>
+    <p class="credit phrase">イラスト：<a href="https://www.irasutoya.com/">いらすとや</a>／<wbr>文字：M PLUS Rounded 1c</p>
+    <p class="ai-note phrase">雑学の「事実」は、<wbr>AIが作ったものでは<wbr>ありません。<wbr>ぜんぶ国や研究機関などの<wbr>資料にある事実で、<wbr>出典ページの原文を<wbr>1こずつ機械で<wbr>照らし合わせて<wbr>確かめています。<wbr>サイトの中で<wbr>AIは動いていません。</p>
   </footer>
 </div>
 

@@ -1,0 +1,614 @@
+[
+  {
+    "id": "tech-001",
+    "genre": "tech",
+    "text": "1994年に{発表|はっぴょう}されたQRコード。名前の「QR」は「クイック・レスポンス（すばやい{反応|はんのう}）」から。",
+    "source": {
+      "url": "https://www.qrcode.com/history/",
+      "title": "QRコード道のり",
+      "publisher": "デンソーウェーブ（QRコード開発元）",
+      "checked": "2026-12-03",
+      "quote": "1994年、デンソーウェーブ（当時は現・株式会社デンソーの一事業部）はQRコードを発表した。QRコードという名前は、”クイック・レスポンス”に由来し"
+    }
+  },
+  {
+    "id": "tech-002",
+    "genre": "tech",
+    "text": "QRコードの{角|かど}にある目じるしの四角は、白黒のはばが1:1:3:1:1。{印刷物|いんさつぶつ}でいちばん使われていない{比|ひ}{率|りつ}だから。",
+    "source": {
+      "url": "https://www.qrcode.com/history/",
+      "title": "QRコード道のり",
+      "publisher": "デンソーウェーブ（QRコード開発元）",
+      "checked": "2026-12-03",
+      "quote": "とうとう印刷物の中で「一番使われていない比率」を突き止めた。それが1：1：3：1：1であった。かくして切り出しシンボルの白黒部分の幅の比率が決められた"
+    }
+  },
+  {
+    "id": "tech-003",
+    "genre": "tech",
+    "text": "QRコードを生み出した{開発|かいはつ}チームは、たった2人だった。",
+    "source": {
+      "url": "https://www.qrcode.com/history/",
+      "title": "QRコード道のり",
+      "publisher": "デンソーウェーブ（QRコード開発元）",
+      "checked": "2026-12-03",
+      "quote": "原は新たな2次元コードの開発に踏み切った。それもたった2人でである"
+    }
+  },
+  {
+    "id": "tech-004",
+    "genre": "tech",
+    "text": "QRコードは数字なら{約|やく}7000{字|じ}も入り、ほかのコードより10{倍|ばい}{以上|いじょう}速く読める。",
+    "source": {
+      "url": "https://www.qrcode.com/history/",
+      "title": "QRコード道のり",
+      "publisher": "デンソーウェーブ（QRコード開発元）",
+      "checked": "2026-12-03",
+      "quote": "数字で約7000文字、漢字の表現も可能という、大容量でありながら他のコードより10倍以上のスピードで読み取ることができるQRコードが誕生した"
+    }
+  },
+  {
+    "id": "tech-005",
+    "genre": "tech",
+    "text": "2002年、QRコードを読める{携帯|けいたい}電話が売り出されて、QRコードはいっきに広まった。",
+    "source": {
+      "url": "https://www.qrcode.com/history/",
+      "title": "QRコード道のり",
+      "publisher": "デンソーウェーブ（QRコード開発元）",
+      "checked": "2026-12-03",
+      "quote": "2002年にはQRコードが広く一般の人に広まることになる。そのきっかけはQRコードの読み取り機能を搭載した携帯電話が発売されたことである"
+    }
+  },
+  {
+    "id": "tech-006",
+    "genre": "tech",
+    "text": "{決|き}まりどおりに作ったQRコードは、だれでも{自由|じゆう}に使っていい。",
+    "source": {
+      "url": "https://www.qrcode.com/patent.html",
+      "title": "特許について",
+      "publisher": "デンソーウェーブ（QRコード開発元）",
+      "checked": "2026-12-03",
+      "quote": "JIS/ISOの規格に準拠したQRコードは誰でもご自由にお使いいただけます"
+    }
+  },
+  {
+    "id": "tech-007",
+    "genre": "tech",
+    "text": "スパコン「{富岳|ふがく}」は{富士山|ふじさん}の{別名|べつめい}。山の高さで、計算の{性能|せいのう}の高さを表している。",
+    "source": {
+      "url": "https://www.riken.jp/pr/news/2019/20190523_1/",
+      "title": "ポスト「京」の名称 「富岳（ふがく）」に決定",
+      "publisher": "理化学研究所",
+      "checked": "2026-12-03",
+      "quote": "「富岳」は\"富士山\"の異名で、富士山の高さがポスト「京」の性能の高さを表し"
+    }
+  },
+  {
+    "id": "tech-008",
+    "genre": "tech",
+    "text": "1{億|おく}2000万人が100年かかる計算を、スパコン「{富岳|ふがく}」は1{秒|びょう}で終わらせる。",
+    "source": {
+      "url": "https://www.r-ccs.riken.jp/outreach/intro-hpc/hellosc-fugaku/05.html",
+      "title": "第5回 これが「富岳」だ（ハロー！スパコン 富岳版）",
+      "publisher": "理化学研究所 計算科学研究センター",
+      "checked": "2026-12-03",
+      "quote": "1億2000万人が100年かかる計算を「富岳」は1秒でやってしまうわけです"
+    }
+  },
+  {
+    "id": "tech-009",
+    "genre": "tech",
+    "text": "スパコン「{富岳|ふがく}」が{置|お}かれた部屋の広さは、サッカーコートの半分くらい。",
+    "source": {
+      "url": "https://www.r-ccs.riken.jp/outreach/intro-hpc/hellosc-fugaku/05.html",
+      "title": "第5回 これが「富岳」だ（ハロー！スパコン 富岳版）",
+      "publisher": "理化学研究所 計算科学研究センター",
+      "checked": "2026-12-03",
+      "quote": "「富岳」は、サッカーコートの半分ぐらいの面積の広い部屋（計算機室）に置かれています"
+    }
+  },
+  {
+    "id": "tech-010",
+    "genre": "tech",
+    "text": "{富岳|ふがく}の部屋には、大きな{冷蔵庫|れいぞうこ}のような箱が{約|やく}400台もならんでいる。",
+    "source": {
+      "url": "https://www.r-ccs.riken.jp/outreach/intro-hpc/hellosc-fugaku/05.html",
+      "title": "第5回 これが「富岳」だ（ハロー！スパコン 富岳版）",
+      "publisher": "理化学研究所 計算科学研究センター",
+      "checked": "2026-12-03",
+      "quote": "計算機室には、とても大きな冷蔵庫のような箱（「筐体」と言います）が約400台もあります"
+    }
+  },
+  {
+    "id": "tech-011",
+    "genre": "tech",
+    "text": "スパコン「{富岳|ふがく}」は2020年6月、4つの世界ランキングすべてで1{位|い}になった。",
+    "source": {
+      "url": "https://www.r-ccs.riken.jp/fugaku/about/",
+      "title": "「富岳」とは",
+      "publisher": "理化学研究所 計算科学研究センター",
+      "checked": "2026-12-03",
+      "quote": "2020年6月時点で、演算速度性能を示す「TOP500」、実アプリケーションの実行性能を示す「HPCG」、AI性能を示す「HPL-AI」、そしてビッグデータ解析性能を示す「Graph500」の4部問で世界第一位を獲得しました"
+    }
+  },
+  {
+    "id": "tech-012",
+    "genre": "tech",
+    "text": "スパコン「{京|けい}」は2011年、世界で{初|はじ}めて1{秒|びょう}間に1{京|けい}回の計算をなしとげた。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/K_computer.html",
+      "title": "スーパーコンピュータ「京」（情報処理技術遺産）",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "2011年に世界で初めて10ペタFLOPS（1秒間に1京回の計算）の計算性能を達成し"
+    }
+  },
+  {
+    "id": "tech-013",
+    "genre": "tech",
+    "text": "{引退|いんたい}したスパコン「{京|けい}」の一部は、全国13か所の科学館などにおくられた。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/K_computer.html",
+      "title": "スーパーコンピュータ「京」（情報処理技術遺産）",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "撤去された「京」の一部は，理化学研究所計算科学研究センターの1階展示エリアに展示されているほか，全国13カ所の科学館等に寄贈され"
+    }
+  },
+  {
+    "id": "tech-014",
+    "genre": "tech",
+    "text": "世界で{最初|さいしょ}のスパコンは、1964年にアメリカでつくられた「CDC6600」。",
+    "source": {
+      "url": "https://www.r-ccs.riken.jp/outreach/intro-hpc/hellosc-fugaku/01.html",
+      "title": "第1回 スパコンとは（ハロー！スパコン 富岳版）",
+      "publisher": "理化学研究所 計算科学研究センター",
+      "checked": "2026-12-03",
+      "quote": "世界で最初のスパコンは、アメリカのCDC社が1964年につくった「CDC6600」です"
+    }
+  },
+  {
+    "id": "tech-015",
+    "genre": "tech",
+    "text": "今のCPUには、消しゴムくらいの広さに100{億|おく}{個|こ}ものトランジスタが入っている。",
+    "source": {
+      "url": "https://www.r-ccs.riken.jp/outreach/intro-hpc/hellosc-fugaku/08.html",
+      "title": "第8回 コンピュータの未来（ハロー！スパコン 富岳版）",
+      "publisher": "理化学研究所 計算科学研究センター",
+      "checked": "2026-12-03",
+      "quote": "1個のCPU（消しゴムほどの面積）の中に100億個ものトランジスタをつくりこむことさえ、できるようになりました"
+    }
+  },
+  {
+    "id": "tech-016",
+    "genre": "tech",
+    "text": "スパコン「{地球|ちきゅう}シミュレータ」は2002年6月に世界一になり、そのあと5回{続|つづ}けてトップだった。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/Earth_Simulator.html",
+      "title": "地球シミュレータ（情報処理技術遺産）",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "2002年6月にLINPACKベンチマークで実効性能35.86テラFLOPSを記録してスーパーコンピュータの計算性能の世界ランキングであるTOP500でトップを獲得し以後5期連続でトップの座を占める"
+    }
+  },
+  {
+    "id": "tech-017",
+    "genre": "tech",
+    "text": "リレーを{約|やく}350{個|こ}使った{計算機|けいさんき}「14-B」は、つくえの形で、重さが140kgもあった。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/14-B.html",
+      "title": "14-B（情報処理技術遺産）",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "形状は机形で，幅1080×奥行445×高さ780mmの大きさにリレーを約350個内蔵し，重量は140kgである"
+    }
+  },
+  {
+    "id": "tech-018",
+    "genre": "tech",
+    "text": "{電卓|でんたく}「CS-10A」は53万5千円。そのころの車とだいたい同じねだんだった。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/CS-10A.html",
+      "title": "CS-10A（情報処理技術遺産）",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "定価は53万5千円で，当時の大衆的な乗用車とだいたい同じ値段であった"
+    }
+  },
+  {
+    "id": "tech-019",
+    "genre": "tech",
+    "text": "{電卓|でんたく}「カシオミニ」は、売り出した{次|つぎ}の年に100万台をこえるほど売れた。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/casio_mini.html",
+      "title": "カシオミニ（情報処理技術遺産）",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "カシオミニは発売の翌年には販売台数が100万台を超える"
+    }
+  },
+  {
+    "id": "tech-020",
+    "genre": "tech",
+    "text": "{計算機|けいさんき}を作って売った{矢頭良一|やずりょういち}は、そのお金を{飛行機|ひこうき}の研究に使った。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/soroban.html",
+      "title": "自働算盤（情報処理技術遺産）",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "1台250円と高価であったが二百数十台が販売された．その売上金は矢頭の飛行機の研究に投入された"
+    }
+  },
+  {
+    "id": "tech-021",
+    "genre": "tech",
+    "text": "日本で{最初|さいしょ}に動いたコンピュータFUJICは、レンズの{設計|せっけい}の計算のために7年かけて作られた。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/heritage/FUJIC.html",
+      "title": "FUJIC（情報処理技術遺産）",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "我が国で最初に稼働した電子計算機である．富士写真フイルム（現・富士フイルム）の岡崎文次によって，レンズの設計計算のために7年の歳月をかけて開発され"
+    }
+  },
+  {
+    "id": "tech-022",
+    "genre": "tech",
+    "text": "コンピュータFUJICの目ひょうは、人の1000{倍|ばい}の速さ。できあがったら{約|やく}2000{倍|ばい}も速かった。",
+    "source": {
+      "url": "https://museum.ipsj.or.jp/en/heritage/FUJIC.html",
+      "title": "FUJIC (Information Processing Technology Heritage)",
+      "publisher": "情報処理学会 コンピュータ博物館",
+      "checked": "2026-12-03",
+      "quote": "The goal was to achieve a speed 1,000 times that of human calculation in lens design, but the achieved performance was actually about 2,000 times"
+    }
+  },
+  {
+    "id": "tech-023",
+    "genre": "tech",
+    "text": "アザラシ{型|がた}ロボット「パロ」は2002年、「{最|もっと}もセラピー{効果|こうか}があるロボット」としてギネス世界{記録|きろく}に{認定|にんてい}された。",
+    "source": {
+      "url": "https://www.aist.go.jp/aist_j/press_release/pr2004/pr20040917_2/pr20040917_2.html",
+      "title": "世界一の癒し効果、アザラシ型ロボット「パロ」、いよいよ実用化",
+      "publisher": "産業技術総合研究所",
+      "checked": "2026-12-03",
+      "quote": "「ギネス世界記録の認定証」 2002年2月に「最もセラピー効果があるロボット」として認定"
+    }
+  },
+  {
+    "id": "tech-024",
+    "genre": "tech",
+    "text": "ロボット「パロ」がアザラシの形なのは、犬やネコほど{身近|みぢか}でなく、かえって{受|う}け入れられやすいから。",
+    "source": {
+      "url": "https://www.aist.go.jp/aist_j/press_release/pr2004/pr20040917_2/pr20040917_2.html",
+      "title": "世界一の癒し効果、アザラシ型ロボット「パロ」、いよいよ実用化",
+      "publisher": "産業技術総合研究所",
+      "checked": "2026-12-03",
+      "quote": "犬や猫のようにあまり身近ではないため、かえって違和感なく人から受け入れられやすいアザラシ型のロボット「パロ」"
+    }
+  },
+  {
+    "id": "tech-025",
+    "genre": "tech",
+    "text": "ロボット「HRP-4C」は{身長|しんちょう}158cm。日本の{若|わか}い{女性|じょせい}の{平均|へいきん}を{参考|さんこう}に作られた。",
+    "source": {
+      "url": "https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090316/pr20090316.html",
+      "title": "人間に近い外観と動作性能を備えたロボットの開発に成功",
+      "publisher": "産業技術総合研究所",
+      "checked": "2026-12-03",
+      "quote": "HRP-4Cは、身長158cm、体重43kg（バッテリー含む）で、関節位置や寸法は日本人青年女性の平均値を参考に"
+    }
+  },
+  {
+    "id": "tech-026",
+    "genre": "tech",
+    "text": "{人間型|にんげんがた}ロボット「HRP-5P」は、{身長|しんちょう}182cm、{体重|たいじゅう}101kgの大がら。",
+    "source": {
+      "url": "https://www.aist.go.jp/aist_j/press_release/pr2018/pr20180927/pr20180927.html",
+      "title": "人間と同じ重労働が可能な人間型ロボット試作機HRP-5Pを開発",
+      "publisher": "産業技術総合研究所",
+      "checked": "2026-12-03",
+      "quote": "身長182 cm、体重101 kgの人間型ロボット"
+    }
+  },
+  {
+    "id": "tech-027",
+    "genre": "tech",
+    "text": "{宇宙|うちゅう}を動いて{撮影|さつえい}するロボット「Int-Ball」は、JAXA{初|はつ}の動き回るカメラ。",
+    "source": {
+      "url": "https://iss.jaxa.jp/kiboexp/news/170714_int_ball.html",
+      "title": "きぼう船内ドローン「Int-Ball」からの映像初公開！",
+      "publisher": "JAXA",
+      "checked": "2026-12-03",
+      "quote": "地上からの遠隔操作により宇宙空間を移動して撮影するJAXA初の移動型カメラである「JEM自律移動型船内カメラ（Int-Ball（イントボール））」"
+    }
+  },
+  {
+    "id": "tech-028",
+    "genre": "tech",
+    "text": "ロボット「Int-Ball」は、外がわも内がわも、ぜんぶ3Dプリンタで作られた。",
+    "source": {
+      "url": "https://fanfun.jaxa.jp/topics/detail/10536.html",
+      "title": "Int-Ballってなんだ？ 作った人に聞いてみよう！",
+      "publisher": "JAXA",
+      "checked": "2026-12-03",
+      "quote": "Int-Ball 地上品イメージ（フライト品とは異なるところがあります） 外側と内側の構造を全て3Dプリンタで製造したんだって"
+    }
+  },
+  {
+    "id": "tech-029",
+    "genre": "tech",
+    "text": "日本の時こくは、{約|やく}18台のセシウム原子時計などを使って決めている。",
+    "source": {
+      "url": "https://www.nict.go.jp/sts/jst.html",
+      "title": "日本標準時",
+      "publisher": "情報通信研究機構（NICT）",
+      "checked": "2026-12-03",
+      "quote": "UTC(NICT)と日本標準時(JST)は、現在、最大4台の水素メーザと約18台のセシウム原子時計、そして1台の ストロンチウム光格子時計 を用いて決定しています"
+    }
+  },
+  {
+    "id": "tech-030",
+    "genre": "tech",
+    "text": "1秒の長さは「セシウム原子が{反応|はんのう}する電波が9192631770回ゆれる時間」と決められている。",
+    "source": {
+      "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-second",
+      "title": "How Do You Measure a Second?",
+      "publisher": "NIST（アメリカ国立標準技術研究所）",
+      "checked": "2026-12-03",
+      "quote": "Because cesium atoms react to microwave radiation with a frequency of 9,192,631,770 cycles per second (hertz or Hz), the international standard unit of time, the second, is defined as the duration of 9,192,631,770 cycles"
+    }
+  },
+  {
+    "id": "tech-031",
+    "genre": "tech",
+    "text": "「{光格子|ひかりこうし}時計」は、300{億|おく}年に1秒しかくるわない時計。",
+    "source": {
+      "url": "https://www.riken.jp/pr/news/2022/20220930_2/index.html",
+      "title": "香取秀俊チームリーダーが2022年本田賞を受賞",
+      "publisher": "理化学研究所",
+      "checked": "2026-12-03",
+      "quote": "300億年に1秒しか狂わない光格子時計を発明"
+    }
+  },
+  {
+    "id": "tech-032",
+    "genre": "tech",
+    "text": "時計に1秒を足す「うるう秒」は、これまで27回。{全部|ぜんぶ}「足す」ほうで、引いたことはない。",
+    "source": {
+      "url": "https://jjy.nict.go.jp/mission/page1.html",
+      "title": "国際原子時・協定世界時とうるう秒",
+      "publisher": "情報通信研究機構（NICT）",
+      "checked": "2026-12-03",
+      "quote": "これまでに行われたうるう秒調整は、27回ありますが、すべて協定世界時（UTC）にうるう秒を挿入する調整であった"
+    }
+  },
+  {
+    "id": "tech-033",
+    "genre": "tech",
+    "text": "うるう秒の日、日本では「8時59分60秒」という、ふだんはない時こくが入る。",
+    "source": {
+      "url": "https://www.nict.go.jp/press/2016/07/08-1.html",
+      "title": "「うるう秒」挿入のお知らせ",
+      "publisher": "情報通信研究機構（NICT）",
+      "checked": "2026-12-03",
+      "quote": "午前8時59分59秒と 午前9時00分00秒の間に「8時59分60秒」を挿入します"
+    }
+  },
+  {
+    "id": "tech-034",
+    "genre": "tech",
+    "text": "{福島県|ふくしまけん}おおたかどや山にある{標準|ひょうじゅん}{電波|でんぱ}のアンテナは、高さ250mのかさの形。",
+    "source": {
+      "url": "https://www.nict.go.jp/sts/jjy.html",
+      "title": "JJY - 標準電波",
+      "publisher": "情報通信研究機構（NICT）",
+      "checked": "2026-12-03",
+      "quote": "おおたかどや山標準電波送信所 全景 空中線電力 ： 50kW （アンテナ効率約25%） 電波型式 ： A1B 送信周波数 ： 40kHz アンテナ施設 ： 地上高250m傘型 所在地 福島県田村市都路町"
+    }
+  },
+  {
+    "id": "tech-035",
+    "genre": "tech",
+    "text": "GPSで今いる{場所|ばしょ}を知るには、少なくとも4{機|き}の{衛星|えいせい}が{必要|ひつよう}。",
+    "source": {
+      "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-your-location-using-gps",
+      "title": "How Do You Measure Your Location Using GPS?",
+      "publisher": "NIST（アメリカ国立標準技術研究所）",
+      "checked": "2026-12-03",
+      "quote": "You need at least four satellites to get a fix on your position, though more is better"
+    }
+  },
+  {
+    "id": "tech-036",
+    "genre": "tech",
+    "text": "GPSの{衛星|えいせい}は、1日に2回、{地球|ちきゅう}をぐるりと回っている。",
+    "source": {
+      "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-your-location-using-gps",
+      "title": "How Do You Measure Your Location Using GPS?",
+      "publisher": "NIST（アメリカ国立標準技術研究所）",
+      "checked": "2026-12-03",
+      "quote": "The satellites circle the globe twice a day"
+    }
+  },
+  {
+    "id": "tech-037",
+    "genre": "tech",
+    "text": "GPSの{衛星|えいせい}には、それぞれ原子時計がいくつものっている。",
+    "source": {
+      "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-your-location-using-gps",
+      "title": "How Do You Measure Your Location Using GPS?",
+      "publisher": "NIST（アメリカ国立標準技術研究所）",
+      "checked": "2026-12-03",
+      "quote": "Each of these satellites has several atomic clocks aboard"
+    }
+  },
+  {
+    "id": "tech-038",
+    "genre": "tech",
+    "text": "{衛星|えいせい}「みちびき」は「8の字」をえがいて回り、北半球に{約|やく}13時間、南半球に{約|やく}11時間いる。",
+    "source": {
+      "url": "https://qzss.go.jp/overview/services/tech01_orbit.html",
+      "title": "みちびきの軌道",
+      "publisher": "内閣府 宇宙開発戦略推進事務局（みちびき公式サイト）",
+      "checked": "2026-12-03",
+      "quote": "みちびきの準天頂軌道は、南北非対称の「8の字軌道」になり、北半球に約13時間、南半球に約11時間留まり"
+    }
+  },
+  {
+    "id": "tech-039",
+    "genre": "tech",
+    "text": "{準天頂|じゅんてんちょう}{衛星|えいせい}「みちびき」は真上にずっといるわけではない。だから名前に「{準|じゅん}」がつく。",
+    "source": {
+      "url": "https://qzss.go.jp/overview/services/tech01_orbit.html",
+      "title": "みちびきの軌道",
+      "publisher": "内閣府 宇宙開発戦略推進事務局（みちびき公式サイト）",
+      "checked": "2026-12-03",
+      "quote": "完全な天頂（真上）の位置にずっと留まっているわけではありません。「準」天頂衛星システムの名称は、このことに由来しています"
+    }
+  },
+  {
+    "id": "tech-040",
+    "genre": "tech",
+    "text": "{衛星|えいせい}「みちびき」の1{号機|ごうき}は、2010年9月11日に打ち上げられた。",
+    "source": {
+      "url": "https://qzss.go.jp/overview/services/sv02_why.html",
+      "title": "みちびきの必要性",
+      "publisher": "内閣府 宇宙開発戦略推進事務局（みちびき公式サイト）",
+      "checked": "2026-12-03",
+      "quote": "みちびきは、2010年9月11日に初号機を打ち上げ"
+    }
+  },
+  {
+    "id": "tech-041",
+    "genre": "tech",
+    "text": "大学をつなぐネットワーク「JUNET」は、1984年10月に3つの大学で{実験|じっけん}が始まった。",
+    "source": {
+      "url": "https://www.nic.ad.jp/ja/basics/terms/junet.html",
+      "title": "インターネット用語1分解説～JUNETとは～",
+      "publisher": "日本ネットワークインフォメーションセンター（JPNIC）",
+      "checked": "2026-12-03",
+      "quote": "1984年10月に東京大学、東京工業大学、慶応義塾大学の3大学を結ぶネットワークとしてJUNETの実験が開始され"
+    }
+  },
+  {
+    "id": "tech-042",
+    "genre": "tech",
+    "text": "{慶應|けいおう}と東工大を電話線でつないだときの{通信|つうしん}は、20万円{弱|じゃく}でたった300bpsだった。",
+    "source": {
+      "url": "https://www.nic.ad.jp/ja/newsletter/No29/060.html",
+      "title": "インターネット 歴史の一幕／JUNETの誕生",
+      "publisher": "日本ネットワークインフォメーションセンター（JPNIC）",
+      "checked": "2026-12-03",
+      "quote": "20万円弱で300bpsという今となっては信じられない価格と通信速度ですが、予算をひねり出し慶応と東工大を接続しました"
+    }
+  },
+  {
+    "id": "tech-043",
+    "genre": "tech",
+    "text": "「3つ以上つながってはじめてネットワーク」というアドバイスで、1984年10月に東大もつながった。",
+    "source": {
+      "url": "https://www.nic.ad.jp/ja/newsletter/No29/060.html",
+      "title": "インターネット 歴史の一幕／JUNETの誕生",
+      "publisher": "日本ネットワークインフォメーションセンター（JPNIC）",
+      "checked": "2026-12-03",
+      "quote": "3つ以上つながってはじめてネットワークと言うのだよ」と言われ、1984年10月に東大を接続しました"
+    }
+  },
+  {
+    "id": "tech-044",
+    "genre": "tech",
+    "text": "日本のアドレスの{終|お}わりにつく「.jp」は、1989年4月から。その前は「.JUNET」だった。",
+    "source": {
+      "url": "https://www.nic.ad.jp/ja/dom/rekishi.html",
+      "title": "JPドメイン名の歴史",
+      "publisher": "日本ネットワークインフォメーションセンター（JPNIC）",
+      "checked": "2026-12-03",
+      "quote": "1989年4月に「.JUNET」から「.JP」への移行が行われました"
+    }
+  },
+  {
+    "id": "tech-045",
+    "genre": "tech",
+    "text": "2012年11月から、{都道府県|とどうふけん}の名前が入った「.jp」のアドレスも作れるようになった。",
+    "source": {
+      "url": "https://www.nic.ad.jp/ja/dom/rekishi.html",
+      "title": "JPドメイン名の歴史",
+      "publisher": "日本ネットワークインフォメーションセンター（JPNIC）",
+      "checked": "2026-12-03",
+      "quote": "2012年11月には都道府県型JPドメイン名と呼ばれる、 全国都道府県名のラベルを持ち第2レベルに登録する、 新しいJPドメイン名が新設されています"
+    }
+  },
+  {
+    "id": "tech-046",
+    "genre": "tech",
+    "text": "{英語|えいご}の「emoji」は、日本語の「{絵文字|えもじ}」がもとになったことば。",
+    "source": {
+      "url": "https://www.unicode.org/faq/emoji_dingbats.html",
+      "title": "Emoji & Pictographs FAQ",
+      "publisher": "Unicode Consortium",
+      "checked": "2026-12-03",
+      "quote": "The word emoji comes from the Japanese word 絵文字"
+    }
+  },
+  {
+    "id": "tech-047",
+    "genre": "tech",
+    "text": "文字の{国際|こくさい}ルールでは、絵文字がたくさんでも「emojis」でなく「emoji」と書く。日本語がもとだから。",
+    "source": {
+      "url": "https://www.unicode.org/faq/emoji_dingbats.html",
+      "title": "Emoji & Pictographs FAQ",
+      "publisher": "Unicode Consortium",
+      "checked": "2026-12-03",
+      "quote": "The Unicode Standard uses “emoji” as the plural form due to the Japanese origin of the word"
+    }
+  },
+  {
+    "id": "tech-048",
+    "genre": "tech",
+    "text": "パソコンの「マウス」は、コードがしっぽのようで、ネズミに見えたからついた名前。",
+    "source": {
+      "url": "https://www.computerhistory.org/revolution/input-output/14/350",
+      "title": "The Mouse - CHM Revolution",
+      "publisher": "Computer History Museum",
+      "checked": "2026-12-03",
+      "quote": "It just looked like a mouse with a tail, and we all called it that"
+    }
+  },
+  {
+    "id": "tech-049",
+    "genre": "tech",
+    "text": "{最初|さいしょ}のマウスの{試作品|しさくひん}は、木でできていた。",
+    "source": {
+      "url": "https://www.computerhistory.org/revolution/input-output/14/350",
+      "title": "The Mouse - CHM Revolution",
+      "publisher": "Computer History Museum",
+      "checked": "2026-12-03",
+      "quote": "Bill English built the original wooden Engelbart mouse prototype"
+    }
+  },
+  {
+    "id": "tech-050",
+    "genre": "tech",
+    "text": "{昔|むかし}のマウスは、コードの「しっぽ」が手首のほうから出ていた。",
+    "source": {
+      "url": "https://www.computerhistory.org/revolution/input-output/14/350",
+      "title": "The Mouse - CHM Revolution",
+      "publisher": "Computer History Museum",
+      "checked": "2026-12-03",
+      "quote": "The wire “tail” originally came out under the user’s wrist"
+    }
+  },
+  {
+    "id": "tech-051",
+    "genre": "tech",
+    "text": "世界{初|はつ}のお店用ビデオゲーム「コンピュータースペース」は、あまり売れなかったが、{未来|みらい}っぽい{箱|はこ}がほめられた。",
+    "source": {
+      "url": "https://www.computerhistory.org/revolution/computer-games/16/210/874",
+      "title": "Computer Space video game - CHM Revolution",
+      "publisher": "Computer History Museum",
+      "checked": "2026-12-03",
+      "quote": "Computer Space became the first commercial arcade video game. It pitted solo players against alien spaceships, or two competing players against each other. Although Computer Space sold poorly, it got high marks for its futuristic cabinet"
+    }
+  }
+]
