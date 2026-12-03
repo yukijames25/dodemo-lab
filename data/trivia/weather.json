@@ -814,5 +814,77 @@
       "checked": "2026-12-03",
       "quote": "伊勢崎 41.8 2025年8月5日"
     }
+  },
+  {
+    "id": "weather-069",
+    "genre": "weather",
+    "text": "ゴロゴロ聞こえたら、{鉄筋|てっきん}の建物や車・バス・電車の中へ。中は{比較的|ひかくてき}安全。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/toppuu/thunder4-3.html",
+      "title": "雷から身を守るには",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "鉄筋コンクリート建築、自動車（オープンカーは不可）、バス、列車の内部は比較的安全な空間です"
+    }
+  },
+  {
+    "id": "weather-070",
+    "genre": "weather",
+    "text": "{雷|かみなり}が鳴ったら、高い木の下で雨やどりはしない。木の{幹|みき}・{枝|えだ}・葉から2m{以上|いじょう}はなれよう。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/toppuu/thunder4-3.html",
+      "title": "雷から身を守るには",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "最低でも木の全ての幹、枝、葉から2m以上は離れてください"
+    }
+  },
+  {
+    "id": "weather-071",
+    "genre": "weather",
+    "text": "天気{予報|よほう}の「強い雨」は1時間に20mm{以上|いじょう}30mm{未満|みまん}。かさをさしていてもぬれるほどの雨。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/amehyo.html",
+      "title": "雨の強さと降り方",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "20以上～30未満 強い雨 どしゃ降り 傘をさしていてもぬれる"
+    }
+  },
+  {
+    "id": "weather-072",
+    "genre": "weather",
+    "text": "{降水|こうすい}{確率|かくりつ}30%は、その{予報|よほう}が100回出たら、{約|やく}30回は1mm{以上|いじょう}の雨や雪がふるという意味。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/yoho.html",
+      "title": "予報の名称に関する用語",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "降水確率30％とは、30％という予報が100回発表されたとき、その内のおよそ30回は１mm以上の降水があるという意味"
+    }
+  },
+  {
+    "id": "weather-073",
+    "genre": "weather",
+    "text": "天気{予報|よほう}で「夕方」というのは、15時ごろから18時ごろまでのこと。",
+    "source": {
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html",
+      "title": "時に関する用語",
+      "publisher": "気象庁",
+      "checked": "2026-12-03",
+      "quote": "夕方 15時頃から18時頃まで。"
+    }
+  },
+  {
+    "id": "weather-074",
+    "genre": "weather",
+    "text": "「{熱中症|ねっちゅうしょう}{警戒|けいかい}アラート」は、暑さ{指数|しすう}が33になると予想されたときに出る。出たら、すずしい部屋ですごそう。",
+    "source": {
+      "url": "https://www.wbgt.env.go.jp/about_alert.php",
+      "title": "熱中症警戒情報とは",
+      "publisher": "環境省",
+      "checked": "2026-12-03",
+      "quote": "翌日・当日の日最高暑さ指数（WBGT）が33（予測値）に達する場合に発表"
+    }
   }
 ]

@@ -538,5 +538,77 @@
       "checked": "2026-12-03",
       "quote": "The new polymer notes last at least two-and-a-half times as long as their paper equivalents"
     }
+  },
+  {
+    "id": "money-046",
+    "genre": "money",
+    "text": "家に来たセールスの人と{契約|けいやく}したときは、書面を受け取った日から8日間、クーリング・オフで取り消せる。",
+    "source": {
+      "url": "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html",
+      "title": "クーリング・オフ",
+      "publisher": "国民生活センター",
+      "checked": "2026-12-03",
+      "quote": "特定商取引法におけるクーリング・オフができる取引と期間 8日間 訪問販売"
+    }
+  },
+  {
+    "id": "money-047",
+    "genre": "money",
+    "text": "ネット通販などの{通信|つうしん}{販売|はんばい}には、クーリング・オフはない。返品できるかは、お店の決まりを{確|たし}かめよう。",
+    "source": {
+      "url": "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html",
+      "title": "クーリング・オフ",
+      "publisher": "国民生活センター",
+      "checked": "2026-12-03",
+      "quote": "通信販売には、クーリング・オフ制度はありません。 返品の可否や条件についての特約がある場合には、特約に従うことになります"
+    }
+  },
+  {
+    "id": "money-048",
+    "genre": "money",
+    "text": "お{札|さつ}が{燃|も}えて{灰|はい}になったら、形をくずさないように入れ物に入れて日本銀行へ。本物か調べてもらえる。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c09.htm",
+      "title": "傷んだお金、燃えて灰になってしまったお札や溶けてしまった硬貨は、どこに持ち込めばいいですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "なるべく原形を崩さないよう、灰などの細かい部分も集め、適当な容器に入れて持ち込むようにしてください"
+    }
+  },
+  {
+    "id": "money-049",
+    "genre": "money",
+    "text": "{記念|きねん}{硬貨|こうか}も、ふつうのお金と同じように使える。でも{自動販売機|じどうはんばいき}では使えないことがある。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c21.htm",
+      "title": "記念貨幣は実際に使うことができますか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "記念貨幣も、通常の貨幣と同様に、使用することができます。ただし、記念貨幣は、いろいろな素材で作られていたり、大きさが異なったりするため、自動販売機などでは使えないことがあります"
+    }
+  },
+  {
+    "id": "money-050",
+    "genre": "money",
+    "text": "工作のためでも、{硬貨|こうか}をわざと{傷|きず}つけたり、とかしたりするのは{法律|ほうりつ}で{禁止|きんし}されている。",
+    "source": {
+      "url": "https://www.mint.go.jp/faq-list/faq_coin",
+      "title": "よくあるご質問（貨幣）",
+      "publisher": "造幣局",
+      "checked": "2026-12-03",
+      "quote": "貨幣（硬貨）は、その目的にかかわらず、故意に損傷したり鋳つぶすことは、貨幣損傷等取締法により禁止されています"
+    }
+  },
+  {
+    "id": "money-051",
+    "genre": "money",
+    "text": "{聖徳太子|しょうとくたいし}の1万円{札|さつ}のような古いお{札|さつ}は、日本銀行で今のお{札|さつ}と取りかえてもらえる。",
+    "source": {
+      "url": "https://www.boj.or.jp/about/education/oshiete/money/c07.htm",
+      "title": "これまでに発行されたお札のうち、現在使えるお札はどれですか？",
+      "publisher": "日本銀行",
+      "checked": "2026-12-03",
+      "quote": "既に発行されなくなり、流通に不便な銀行券（例えば肖像画が聖徳太子の一万円券など）については、日本銀行の本支店で現在発行されている銀行券と引き換えることができます"
+    }
   }
 ]
